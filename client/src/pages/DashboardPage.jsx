@@ -12,6 +12,7 @@ import confetti from 'canvas-confetti';
 import { useAuth } from '../context/AuthContext';
 import { useAssessment } from '../context/AssessmentContext';
 import { DEGREE_CATEGORIES } from '../data/degreesData';
+import { allTraits } from '../data/traitsData';
 
 const AVATAR_PRESETS = [
   { label: 'Portrait 1', url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=250&auto=format&fit=crop&q=80' },
@@ -285,7 +286,7 @@ export default function DashboardPage() {
                   className="px-3.5 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs font-semibold transition-colors flex items-center gap-1.5 shadow-2xs"
                 >
                   <Sliders className="w-3.5 h-3.5" />
-                  <span>18-Trait Assessment</span>
+                  <span>36-Trait Assessment</span>
                 </Link>
               </div>
             </div>
@@ -368,7 +369,7 @@ export default function DashboardPage() {
               }`}
             >
               <Layers className="w-4 h-4" />
-              <span>18-Trait Cognitive Diagnostic</span>
+              <span>36-Trait Industry Diagnostic</span>
             </button>
 
             <button
@@ -565,7 +566,7 @@ export default function DashboardPage() {
                   className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs font-semibold transition-colors"
                 >
                   <Compass className="w-4 h-4" />
-                  <span>Browse 42+ Master Careers</span>
+                  <span>Browse 82+ Master Careers</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -797,13 +798,16 @@ export default function DashboardPage() {
                   <div>
                     <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200 px-3 py-0.5 rounded-md">
                       <CheckCircle2 className="w-3.5 h-3.5" />
-                      18-Trait Psychometric Completed
+                      36-Trait Psychometric Completed
                     </span>
                     <h3 className="text-xl sm:text-2xl font-black text-stone-900 mt-2.5">
-                      Dominant Cognitive Profile: <span className="text-stone-900 underline decoration-stone-300">{assessmentResult.dominantTrait}</span>
+                      Dominant Industry Signal:{' '}
+                      <span className="text-stone-900 underline decoration-stone-300">
+                        {allTraits.find(t => t.key.toLowerCase() === (assessmentResult.dominantTrait || '').toLowerCase())?.label || assessmentResult.dominantTrait}
+                      </span>
                     </h3>
                     <p className="text-xs sm:text-sm text-stone-500 mt-1 max-w-lg leading-relaxed">
-                      Evaluated through multi-axis cognitive, analytical, interpersonal, and systematic problem-solving vectors.
+                      Evaluated across 36 industry-wise &amp; cognitive dimensions to surface your Top 10 best-matched careers.
                     </p>
                   </div>
                   <div className="text-left sm:text-right shrink-0 border-t sm:border-t-0 pt-4 sm:pt-0 w-full sm:w-auto border-stone-100">
@@ -823,7 +827,7 @@ export default function DashboardPage() {
                     </Link>
                   </div>
                   <div className="space-y-3">
-                    {assessmentResult.topCareers?.slice(0, 5).map((career, i) => (
+                    {(assessmentResult.topCareers || []).slice(0, 10).map((career, i) => (
                       <div
                         key={career.id}
                         className="p-4 rounded-xl bg-stone-50 border border-stone-200/80 hover:border-stone-400 transition-colors flex items-center justify-between gap-4"
@@ -858,13 +862,13 @@ export default function DashboardPage() {
                 </div>
                 <h3 className="text-lg font-bold text-stone-900">No Assessment Recorded Yet</h3>
                 <p className="text-xs sm:text-sm text-stone-500 mt-1.5 max-w-md mx-auto leading-relaxed">
-                  Complete the 18-trait psychometric assessment to compute your cognitive vectors and personalized career alignments.
+                  Complete the 36-trait industry assessment to compute your cognitive vectors and discover your Top 10 career matches.
                 </p>
                 <Link
                   to="/assessment"
                   className="mt-6 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-white text-xs font-semibold transition-colors"
                 >
-                  <span>Launch 18-Trait Assessment</span>
+                  <span>Launch 36-Trait Assessment</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>

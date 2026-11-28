@@ -4,7 +4,7 @@ import {
   Search, ArrowRight, Bookmark, BookmarkCheck, 
   Scale, Filter, X, SlidersHorizontal, LayoutGrid, List,
   Cpu, TrendingUp, HeartPulse, Palette, Rocket, Leaf, Shield, Check,
-  Sparkles, Layers, Play, MessageSquare, DollarSign
+  Sparkles, Layers, Play, MessageSquare, DollarSign, Wrench, GraduationCap
 } from 'lucide-react';
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
@@ -12,14 +12,16 @@ import { useAssessment } from '../context/AssessmentContext';
 // Category Icons Mapping (Airbnb Category Carousel)
 const CATEGORY_META = {
   'All': { icon: Sparkles, label: 'All Careers' },
-  'Technology & AI': { icon: Cpu, label: 'Technology & AI' },
-  'Finance & Business': { icon: TrendingUp, label: 'Finance & Business' },
-  'Healthcare & Life Sciences': { icon: HeartPulse, label: 'Healthcare & Life Sciences' },
-  'Design & Creative': { icon: Palette, label: 'Design & Creative' },
-  'Aviation & Aerospace': { icon: Rocket, label: 'Aviation & Aerospace' },
-  'Civil Services & Law': { icon: Scale, label: 'Civil Services & Law' },
-  'Engineering & Green Tech': { icon: Leaf, label: 'Engineering & Green' },
-  'Government & Public Policy': { icon: Shield, label: 'Public Governance' },
+  'Technology & AI': { icon: Cpu, label: 'Software & AI' },
+  'Engineering & Manufacturing': { icon: Wrench, label: 'Core Engineering' },
+  'Engineering & Green Tech': { icon: Leaf, label: 'Green Tech & Agri' },
+  'Government & Public Policy': { icon: Shield, label: 'Govt & Defence' },
+  'Civil Services & Law': { icon: Scale, label: 'Law & Judiciary' },
+  'Finance & Business': { icon: TrendingUp, label: 'Finance & Corp' },
+  'Healthcare & Life Sciences': { icon: HeartPulse, label: 'Medical & Bio' },
+  'Aviation & Aerospace': { icon: Rocket, label: 'Aviation & Space' },
+  'Design & Creative': { icon: Palette, label: 'Design & Media' },
+  'Education & Research': { icon: GraduationCap, label: 'Academic & R&D' },
   'Government & Public Service': { icon: Shield, label: 'Public Governance' },
 };
 
@@ -114,13 +116,13 @@ export default function CareersPage() {
         <div className="max-w-3xl mb-8">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-semibold mb-3">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-600 animate-pulse" />
-            <span>Master Directory • 42 Verified Pathways</span>
+            <span>Master Directory • {careersData.length} Verified Industry Pathways</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-1">
-            Explore 42+ high-growth specializations
+            Explore {careersData.length}+ jobs across Govt, Engineering &amp; Private sectors
           </h1>
           <p className="text-slate-600 text-sm mt-2 leading-relaxed">
-            Search by skill, salary benchmark, or industry. Every dossier includes verified compensation brackets, 4-phase semester syllabi, and in-app video roadmaps.
+            Filter by industry branch, government vs. private sector, skills, or compensation benchmark. Every dossier includes 4-phase semester syllabi and verified courseware.
           </p>
         </div>
 
@@ -166,19 +168,23 @@ export default function CareersPage() {
 
           <div className="hidden md:block w-px h-8 bg-slate-200" />
 
-          {/* Work Style Segment */}
-          <div className="flex items-center gap-2 px-4 py-2 w-full md:w-52">
+          {/* Work Style & Sector Segment */}
+          <div className="flex items-center gap-2 px-4 py-2 w-full md:w-60">
             <Sparkles className="w-4 h-4 text-slate-400 shrink-0" />
             <div className="w-full">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Work Style</span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Sector / Work Style</span>
               <select
                 value={workStyleFilter}
                 onChange={(e) => setWorkStyleFilter(e.target.value)}
                 className="w-full text-xs sm:text-sm font-semibold text-slate-900 bg-transparent focus:outline-none cursor-pointer"
               >
-                <option value="all">All Styles</option>
+                <option value="all">All Sectors &amp; Styles</option>
+                <option value="Government-Sector">Government, PSU &amp; UPSC</option>
+                <option value="Private-Sector">Private Corporate &amp; Tech</option>
+                <option value="Core-Engineering">Core Engineering &amp; Mfg</option>
+                <option value="Healthcare">Healthcare &amp; Clinical</option>
                 <option value="Remote-Friendly">Remote-Friendly</option>
-                <option value="High-Growth">High-Growth (30%+)</option>
+                <option value="High-Growth">High-Growth</option>
                 <option value="Global-Mobility">Global Mobility</option>
                 <option value="Research-Heavy">Research &amp; R&amp;D</option>
               </select>

@@ -1,6 +1,7 @@
 // ==============================================================================
-// CLEARPATH - Master Career Catalog (42+ Diverse High-Impact Careers)
-// With 3-tier resource architecture: YouTube Hub, University Courses, & Aesop Editorial Dossiers
+// CLEARPATH - Master Career Catalog (82 Verified Industry-Wide Pathways)
+// Covering Software/AI, Core Engineering, Govt/Defence/Law, Aviation/Space/Marine,
+// Healthcare/Bio, Finance/Actuarial, Creative/Culinary, and AgTech/Clean Energy
 // ==============================================================================
 
 const defaultCareers = [
@@ -144,15 +145,15 @@ const defaultCareers = [
     ],
     "weights": {
       "Ai": 10,
+      "technology": 9,
       "logic": 9,
-      "technology": 10,
-      "building": 7,
-      "creativity": 6
+      "building": 6
     },
     "workStyle": [
+      "Private-Sector",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Remote-Friendly",
+      "Research-Heavy"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -308,14 +309,14 @@ const defaultCareers = [
     "weights": {
       "technology": 10,
       "logic": 9,
-      "building": 9,
-      "creativity": 7,
-      "communication": 6
+      "building": 8,
+      "creativity": 6,
+      "product_strategy": 6
     },
     "workStyle": [
+      "Private-Sector",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Remote-Friendly"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -460,15 +461,14 @@ const defaultCareers = [
     ],
     "weights": {
       "technology": 10,
-      "building": 9,
-      "logic": 8,
-      "administration": 6,
-      "communication": 5
+      "electrical_vlsi": 6,
+      "building": 8,
+      "logic": 8
     },
     "workStyle": [
+      "Private-Sector",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Remote-Friendly"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -611,16 +611,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "technology": 10,
+      "cyber_quantum": 10,
+      "technology": 9,
       "logic": 9,
-      "building": 8,
-      "government": 7,
-      "communication": 5
+      "defence_security": 5
     },
     "workStyle": [
+      "Private-Sector",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -754,14 +753,14 @@ const defaultCareers = [
     "weights": {
       "Ai": 9,
       "logic": 10,
-      "technology": 9,
-      "finance": 7,
-      "building": 6
+      "technology": 8,
+      "quant_actuarial": 7,
+      "finance": 6
     },
     "workStyle": [
+      "Private-Sector",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Remote-Friendly"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -892,16 +891,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "technology": 10,
-      "logic": 9,
-      "building": 8,
-      "finance": 8,
-      "creativity": 5
+      "cyber_quantum": 10,
+      "technology": 9,
+      "finance": 7,
+      "logic": 9
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Remote-Friendly",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1026,16 +1024,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "technology": 9,
-      "creativity": 10,
-      "building": 9,
+      "spatial_gaming": 10,
+      "creativity": 9,
+      "technology": 8,
       "logic": 8,
-      "Ai": 6
+      "film_audio": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Remote-Friendly",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1159,16 +1157,17 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "technology": 9,
+      "mechanical_auto": 10,
+      "electrical_vlsi": 9,
       "building": 10,
-      "logic": 9,
       "Ai": 7,
-      "creativity": 5
+      "logic": 9
     },
     "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Research-Heavy"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1311,15 +1310,15 @@ const defaultCareers = [
     ],
     "weights": {
       "creativity": 10,
-      "technology": 8,
+      "product_strategy": 8,
       "communication": 7,
-      "helping": 6,
-      "logic": 5
+      "technology": 6,
+      "spatial_gaming": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Remote-Friendly",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1437,15 +1436,15 @@ const defaultCareers = [
     ],
     "weights": {
       "content": 10,
-      "creativity": 10,
+      "film_audio": 8,
+      "creativity": 9,
       "communication": 9,
-      "technology": 6,
-      "leadership": 7
+      "product_strategy": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Remote-Friendly",
+      "High-Growth"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1577,16 +1576,15 @@ const defaultCareers = [
     ],
     "weights": {
       "Avation": 10,
+      "drones_mobility": 7,
       "logic": 8,
-      "technology": 8,
-      "travel": 9,
       "leadership": 8,
       "sports": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Global-Mobility",
+      "Private-Sector",
+      "High-Growth"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1702,16 +1700,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "Avation": 10,
-      "technology": 9,
-      "building": 8,
-      "travel": 8,
-      "logic": 7
+      "drones_mobility": 10,
+      "Avation": 9,
+      "mechanical_auto": 8,
+      "electrical_vlsi": 7,
+      "building": 8
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Core-Engineering",
+      "Private-Sector",
+      "High-Growth"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1835,16 +1833,14 @@ const defaultCareers = [
     ],
     "weights": {
       "government": 10,
-      "administration": 10,
+      "law_judiciary": 8,
+      "public_finance_govt": 8,
       "leadership": 9,
-      "helping": 9,
-      "communication": 8,
-      "logic": 7
+      "communication": 8
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Government-Sector",
+      "Leadership-Track"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -1963,17 +1959,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "government": 10,
+      "defence_security": 10,
       "leadership": 10,
+      "government": 8,
       "sports": 9,
-      "administration": 8,
-      "Avation": 6,
-      "logic": 7
+      "Avation": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Government-Sector",
+      "Leadership-Track"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -2097,16 +2091,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "administration": 10,
-      "communication": 10,
+      "law_judiciary": 10,
+      "communication": 9,
       "logic": 9,
-      "leadership": 8,
-      "finance": 7
+      "finance": 7,
+      "leadership": 7
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -2233,15 +2226,15 @@ const defaultCareers = [
     ],
     "weights": {
       "medical": 10,
-      "helping": 10,
+      "neuro_psych": 7,
+      "biotech_genomics": 7,
       "logic": 8,
-      "nature": 6,
       "leadership": 7
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Healthcare",
+      "Private-Sector",
+      "Government-Sector"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -2349,16 +2342,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
+      "forensic_allied": 9,
       "sports": 10,
-      "medical": 9,
-      "helping": 9,
-      "building": 6,
+      "medical": 8,
+      "neuro_psych": 6,
       "communication": 7
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Healthcare",
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -2482,15 +2475,15 @@ const defaultCareers = [
     ],
     "weights": {
       "finance": 10,
+      "accounting_audit": 8,
+      "quant_actuarial": 8,
       "logic": 9,
-      "leadership": 8,
-      "communication": 7,
-      "building": 5
+      "leadership": 8
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Global-Mobility",
+      "High-Growth"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -2609,15 +2602,14 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "finance": 10,
+      "accounting_audit": 10,
+      "finance": 9,
+      "public_finance_govt": 7,
       "logic": 9,
-      "administration": 9,
-      "building": 4,
-      "communication": 7
+      "law_judiciary": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
+      "Private-Sector",
       "Career-Stability"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
@@ -2735,15 +2727,15 @@ const defaultCareers = [
     ],
     "weights": {
       "nature": 10,
-      "building": 9,
-      "technology": 8,
-      "logic": 8,
-      "helping": 7
+      "electrical_vlsi": 8,
+      "mechanical_auto": 8,
+      "building": 8,
+      "logic": 8
     },
     "workStyle": [
+      "Core-Engineering",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -2854,16 +2846,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "technology": 9,
-      "building": 10,
-      "logic": 8,
-      "nature": 8,
-      "creativity": 6
+      "mechanical_auto": 10,
+      "electrical_vlsi": 9,
+      "chemical_materials": 7,
+      "building": 9,
+      "nature": 7
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Core-Engineering",
+      "Private-Sector",
+      "High-Growth"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -2987,16 +2979,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "medical": 9,
+      "biotech_genomics": 10,
+      "medical": 8,
+      "chemical_materials": 7,
       "logic": 9,
-      "nature": 8,
-      "technology": 8,
-      "building": 7
+      "nature": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Research-Heavy",
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -3121,16 +3113,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "leadership": 10,
+      "product_strategy": 10,
+      "leadership": 9,
       "communication": 9,
-      "logic": 8,
       "technology": 7,
-      "creativity": 7
+      "creativity": 6
     },
     "workStyle": [
+      "Private-Sector",
       "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Remote-Friendly"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -3253,16 +3245,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "communication": 9,
+      "product_strategy": 9,
+      "content": 8,
       "creativity": 8,
-      "logic": 8,
-      "leadership": 7,
-      "finance": 7
+      "communication": 8,
+      "finance": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Remote-Friendly",
+      "High-Growth"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -3379,16 +3371,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
+      "film_audio": 10,
       "creativity": 10,
-      "communication": 9,
+      "content": 8,
       "leadership": 8,
-      "building": 7,
-      "technology": 6
+      "communication": 8
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -3505,16 +3496,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "building": 10,
+      "civil_arch": 10,
       "creativity": 9,
+      "building": 9,
       "nature": 8,
-      "logic": 8,
-      "technology": 7
+      "logic": 7
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Core-Engineering",
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -3630,16 +3621,14 @@ const defaultCareers = [
       }
     ],
     "weights": {
+      "fashion_luxury": 10,
       "creativity": 10,
-      "communication": 8,
-      "building": 7,
-      "leadership": 6,
-      "nature": 5
+      "communication": 7,
+      "product_strategy": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -3755,16 +3744,16 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "nature": 10,
-      "medical": 8,
-      "logic": 8,
-      "technology": 6,
-      "creativity": 5
+      "marine_ocean": 10,
+      "nature": 9,
+      "biotech_genomics": 7,
+      "medical": 6,
+      "logic": 8
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Research-Heavy",
+      "Government-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -3788,7 +3777,7 @@ const defaultCareers = [
   {
     "id": "wildlife_forest_conservationist",
     "name": "Wildlife Biologist & Indian Forest Service Officer (IFS)",
-    "category": "Government & Public Service",
+    "category": "Government & Public Policy",
     "icon": "Trees",
     "tagline": "Protect megafauna biodiversity, manage national parks, and combat wildlife poaching",
     "description": "Guards primary forests, tracks endangered tigers and elephants, leads anti-poaching squads, and conducts community forest restoration across national parks and biosphere reserves.",
@@ -3877,16 +3866,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
+      "agriculture_forest": 10,
       "nature": 10,
-      "leadership": 9,
-      "helping": 8,
-      "logic": 7,
-      "building": 6
+      "government": 9,
+      "leadership": 8,
+      "defence_security": 5
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Government-Sector",
+      "Research-Heavy"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -4002,16 +3990,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "medical": 8,
-      "helping": 8,
+      "sports": 10,
+      "forensic_allied": 8,
+      "medical": 7,
       "logic": 7,
-      "leadership": 8,
-      "building": 6
+      "teaching": 7
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -4128,16 +4115,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "creativity": 10,
-      "technology": 8,
+      "film_audio": 10,
+      "creativity": 9,
+      "electrical_vlsi": 6,
       "building": 7,
-      "logic": 7,
-      "communication": 6
+      "spatial_gaming": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Remote-Friendly"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -4161,7 +4147,7 @@ const defaultCareers = [
   {
     "id": "pr_crisis_communications",
     "name": "Public Relations Director & Crisis Communications Strategist",
-    "category": "Government & Public Service",
+    "category": "Finance & Business",
     "icon": "Megaphone",
     "tagline": "Safeguard corporate reputation, steer press narratives, and manage global media crises",
     "description": "Advises Fortune 500 CEOs, unicorn founders, and public figures through corporate scandals, high-stakes press conferences, and strategic global brand image management.",
@@ -4254,16 +4240,15 @@ const defaultCareers = [
       }
     ],
     "weights": {
+      "content": 9,
       "communication": 10,
-      "leadership": 9,
-      "logic": 8,
-      "helping": 7,
-      "creativity": 7
+      "product_strategy": 8,
+      "leadership": 8,
+      "government": 6
     },
     "workStyle": [
-      "High-Growth",
-      "Professional-Impact",
-      "Career-Stability"
+      "Private-Sector",
+      "Leadership-Track"
     ],
     "degreePath": "Bachelor's Degree in Related Field / Specialized Certifications",
     "editorial": {
@@ -4314,7 +4299,7 @@ const defaultCareers = [
     "workStyle": [
       "Research-Heavy",
       "Global-Mobility",
-      "High-Impact"
+      "High-Growth"
     ],
     "degreePath": "B.Tech Engineering Physics / M.S. Quantum Information / Ph.D. Physics",
     "editorial": {
@@ -4420,11 +4405,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
+      "cyber_quantum": 10,
       "logic": 10,
-      "Ai": 10,
-      "technology": 9,
-      "building": 7,
-      "creativity": 7
+      "Ai": 8,
+      "electrical_vlsi": 7,
+      "teaching": 6
     }
   },
   {
@@ -4455,9 +4440,9 @@ const defaultCareers = [
       "Linear Models"
     ],
     "workStyle": [
-      "High-Pressure",
-      "Top-Compensation",
-      "Meritocratic"
+      "Private-Sector",
+      "High-Growth",
+      "Global-Mobility"
     ],
     "degreePath": "B.Tech CSE / Mathematics & Computing (IIT/BITS) or M.S. Quantitative Finance",
     "editorial": {
@@ -4563,11 +4548,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "logic": 10,
+      "quant_actuarial": 10,
       "finance": 10,
-      "technology": 9,
-      "administration": 6,
-      "leadership": 6
+      "logic": 10,
+      "Ai": 7,
+      "technology": 7
     }
   },
   {
@@ -4597,9 +4582,9 @@ const defaultCareers = [
       "Aerodynamics"
     ],
     "workStyle": [
-      "Mission-Critical",
-      "National-Pride",
-      "Engineering-Rigor"
+      "Core-Engineering",
+      "Government-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "B.Tech Aerospace / Mechanical / Electronics Engineering",
     "editorial": {
@@ -4705,11 +4690,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "Avation": 10,
-      "building": 10,
-      "logic": 9,
-      "technology": 8,
-      "leadership": 6
+      "space_astro": 10,
+      "mechanical_auto": 9,
+      "Avation": 8,
+      "electrical_vlsi": 7,
+      "building": 9
     }
   },
   {
@@ -4739,9 +4724,9 @@ const defaultCareers = [
       "DSM-5 Diagnostic Coding"
     ],
     "workStyle": [
-      "Human-Centric",
-      "Deep-Fulfillment",
-      "Independent-Practice"
+      "Healthcare",
+      "Private-Sector",
+      "Research-Heavy"
     ],
     "degreePath": "B.A./B.Sc Psychology + M.Sc Clinical Psychology + M.Phil / Psy.D (RCI Recognized)",
     "editorial": {
@@ -4847,11 +4832,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "medical": 10,
-      "helping": 10,
+      "neuro_psych": 10,
+      "medical": 8,
       "communication": 9,
-      "logic": 7,
-      "leadership": 6
+      "teaching": 7,
+      "logic": 7
     }
   },
   {
@@ -4881,9 +4866,8 @@ const defaultCareers = [
       "Arbitration"
     ],
     "workStyle": [
-      "High-Prestige",
-      "Intellectual-Rigor",
-      "Corporate-Influence"
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "B.A. LL.B / B.Tech LL.B (NLU) + LL.M in Intellectual Property & Tech Law",
     "editorial": {
@@ -4988,11 +4972,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "administration": 10,
-      "communication": 10,
+      "law_judiciary": 10,
+      "cyber_quantum": 6,
+      "communication": 9,
       "logic": 9,
-      "leadership": 8,
-      "technology": 7
+      "technology": 6
     }
   },
   {
@@ -5023,9 +5007,9 @@ const defaultCareers = [
       "GLTF / USDZ 3D Pipelines"
     ],
     "workStyle": [
-      "Creative-Technical",
-      "Cutting-Edge",
-      "High-Impact"
+      "Private-Sector",
+      "High-Growth",
+      "Remote-Friendly"
     ],
     "degreePath": "B.Tech Computer Science / Interactive Media / Game Design",
     "editorial": {
@@ -5131,11 +5115,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "technology": 10,
-      "creativity": 10,
-      "building": 8,
-      "logic": 8,
-      "content": 7
+      "spatial_gaming": 10,
+      "creativity": 9,
+      "technology": 9,
+      "film_audio": 7,
+      "building": 7
     }
   },
   {
@@ -5167,9 +5151,10 @@ const defaultCareers = [
       "FPGA"
     ],
     "workStyle": [
-      "Hardware-Intellect",
-      "High-Demand",
-      "Long-Term Stability"
+      "Core-Engineering",
+      "Private-Sector",
+      "Global-Mobility",
+      "High-Growth"
     ],
     "degreePath": "B.Tech Electronics & Communication (ECE) / M.Tech VLSI Design",
     "editorial": {
@@ -5275,11 +5260,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "building": 10,
+      "electrical_vlsi": 10,
       "logic": 10,
-      "technology": 9,
-      "administration": 5,
-      "creativity": 5
+      "building": 9,
+      "chemical_materials": 6,
+      "technology": 7
     }
   },
   {
@@ -5309,9 +5294,8 @@ const defaultCareers = [
       "Customs & Port Logistics"
     ],
     "workStyle": [
-      "High-Scale",
-      "Global-Trade",
-      "Strategic-Operations"
+      "Private-Sector",
+      "Global-Mobility"
     ],
     "degreePath": "B.Tech / BBA + MBA in Supply Chain / Operations (IIM / SPJIMR)",
     "editorial": {
@@ -5417,11 +5401,11 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "administration": 10,
-      "logic": 9,
-      "finance": 8,
-      "leadership": 8,
-      "travel": 7
+      "drones_mobility": 10,
+      "product_strategy": 9,
+      "finance": 7,
+      "logic": 8,
+      "leadership": 8
     }
   },
   {
@@ -5451,9 +5435,8 @@ const defaultCareers = [
       "Investigative Interviewing"
     ],
     "workStyle": [
-      "Civic-Impact",
-      "Truth-Seeking",
-      "Creative-Analytical"
+      "Private-Sector",
+      "Remote-Friendly"
     ],
     "degreePath": "B.A. Journalism / B.Tech CSE + Post-Graduate Diploma in Data Journalism",
     "editorial": {
@@ -5561,9 +5544,9 @@ const defaultCareers = [
     "weights": {
       "content": 10,
       "communication": 10,
-      "logic": 9,
-      "government": 8,
-      "creativity": 8
+      "government": 7,
+      "logic": 8,
+      "law_judiciary": 6
     }
   },
   {
@@ -5593,25 +5576,25 @@ const defaultCareers = [
       "Hydroponics / Aeroponics"
     ],
     "workStyle": [
-      "Field-Tech Hybrid",
-      "Environmental-Impact",
-      "High-Growth"
+      "Core-Engineering",
+      "High-Growth",
+      "Research-Heavy"
     ],
-    "degreePath": "B.Sc Agriculture / B.Tech Agricultural & Food Engineering / Biotechnology",
+    "degreePath": "B.Tech Agricultural Engineering / B.Sc Agriculture + Precision GIS",
     "editorial": {
-      "dailyReality": "Analyzing multispectral drone NDVI scans to pinpoint crop pest infestations at dawn; testing an automated nutrient doser in a 10-acre climate-controlled greenhouse at 2pm.",
-      "cognitiveDemands": "Synthesis of biological living systems with electronic sensor telemetry and agronomic business reality.",
-      "culturalImpact": "Feeds humanity while slashing water consumption by 90% and eliminating toxic chemical runoff into rivers.",
+      "dailyReality": "Reviewing satellite NDVI crop stress telemetry at dawn, calibrating autonomous drone sprayers, and engineering sensor-driven hydroponic greenhouses that maximize food yield using 80% less freshwater.",
+      "cognitiveDemands": "Ecological systems thinking, geospatial IoT diagnostics, biological patience, and resilient field problem solving.",
+      "culturalImpact": "Safeguards global food sovereignty and soil biodiversity amid shifting climate patterns.",
       "mastersLibrary": [
         {
-          "title": "The Third Plate: Field Notes on the Future of Food",
-          "author": "Dan Barber",
-          "desc": "A revelatory culinary and ecological look at the soil health revolution."
+          "title": "The Omnivore's Dilemma",
+          "author": "Michael Pollan",
+          "desc": "Industrial agriculture vs ecological food systems."
         },
         {
-          "title": "Precision Agriculture Technology for Crop Farming",
-          "author": "Qin Zhang",
-          "desc": "The definitive engineering manual on GPS-guided tractors, sensor grids, and yield mapping."
+          "title": "Introduction to Precision Agriculture",
+          "author": "J.V. Stafford",
+          "desc": "Sensor networks, autonomous equipment, and agronomic modeling."
         }
       ]
     },
@@ -5701,11 +5684,5507 @@ const defaultCareers = [
       }
     ],
     "weights": {
-      "nature": 10,
+      "agriculture_forest": 10,
+      "nature": 9,
+      "drones_mobility": 8,
+      "building": 8,
+      "biotech_genomics": 7
+    }
+  },
+  {
+    "id": "mechanical_design_engineer",
+    "name": "Mechanical & Thermal CAD Design Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "Cog",
+    "tagline": "Engineer precision turbines, automotive chassis, CNC machinery, and thermal systems",
+    "description": "Designs complex mechanical assemblies, performs finite element stress and computational fluid dynamics (CFD) simulations, and oversees DFM manufacturing for aerospace, automotive, and energy machines.",
+    "averageSalaryInr": "₹7 - ₹26 LPA",
+    "averageSalaryUsd": "$82,000 - $145,000",
+    "growthRate": "14% (Steady Industrial Demand)",
+    "topEmployers": [
+      "Tata Motors",
+      "Bosch",
+      "Larsen & Toubro",
+      "Siemens",
+      "Caterpillar",
+      "Mahindra"
+    ],
+    "skills": [
+      "SolidWorks / CATIA",
+      "ANSYS FEA & CFD",
+      "Thermodynamics",
+      "GD&T",
+      "CNC Manufacturing",
+      "Material Mechanics"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Statics, Dynamics & Thermodynamics",
+        "duration": "4 Months",
+        "topics": [
+          "Engineering Mechanics",
+          "Strength of Materials",
+          "Fluid Dynamics & Heat Transfer",
+          "Engineering Drawing & GD&T"
+        ]
+      },
+      {
+        "phase": "Phase 2: 3D CAD & Digital Prototyping",
+        "duration": "4 Months",
+        "topics": [
+          "SolidWorks / PTC Creo Assemblies",
+          "Sheet Metal & Surfacing",
+          "Design for Manufacturing (DFM)",
+          "3D Printing Tolerances"
+        ]
+      },
+      {
+        "phase": "Phase 3: CAE, FEA & Thermal Simulation",
+        "duration": "4 Months",
+        "topics": [
+          "ANSYS Structural FEA",
+          "Thermal & CFD Flow Analysis",
+          "Vibration & Fatigue Life",
+          "Mechatronic Actuators"
+        ]
+      },
+      {
+        "phase": "Phase 4: Industrial Capstone & Portfolio",
+        "duration": "Ongoing",
+        "topics": [
+          "Automotive / Drone Subsystem Design",
+          "Six Sigma Quality Standards",
+          "ASME Certification Prep"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "mechanical design engineer roadmap solidworks ansys career",
+    "featuredVideos": [
+      {
+        "title": "Mechanical & Thermal CAD Design Engineer Complete 2026 Roadmap",
+        "query": "mechanical design engineer roadmap solidworks ansys career roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Mechanical & Thermal CAD Design Engineer",
+        "query": "Mechanical & Thermal CAD Design Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Introduction to Engineering Mechanics & Design",
+        "platform": "Coursera / Georgia Tech",
+        "url": "https://www.coursera.org/learn/engineering-mechanics-statics",
+        "provider": "Georgia Institute of Technology",
+        "freeOption": true
+      },
+      {
+        "name": "Finite Element Method & CAD Modeling",
+        "platform": "NPTEL (Govt of India)",
+        "url": "https://nptel.ac.in/",
+        "provider": "IIT Madras / IIT Bombay",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "American Society of Mechanical Engineers (ASME)",
+        "url": "https://www.asme.org/",
+        "type": "Engineering Body",
+        "desc": "Global technical standards, boilers, piping, and design codes."
+      },
+      {
+        "title": "Wikipedia: Mechanical Engineering",
+        "url": "https://en.wikipedia.org/wiki/Mechanical_engineering",
+        "type": "Encyclopedia",
+        "desc": "Overview of kinematics, robotics, and energy systems."
+      }
+    ],
+    "weights": {
+      "mechanical_auto": 10,
       "building": 9,
-      "technology": 8,
       "logic": 8,
-      "helping": 7
+      "electrical_vlsi": 5,
+      "chemical_materials": 6
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Tech / B.E. Mechanical Engineering",
+    "editorial": {
+      "dailyReality": "Refining multi-part 3D CAD assemblies in SolidWorks, running high-mesh ANSYS thermal stress simulations before steel is ever cut, and walking factory test floors with machinists to validate micrometer tolerances.",
+      "cognitiveDemands": "Spatial three-dimensional visualization, deep intuition for physical forces and heat transfer, uncompromising safety discipline.",
+      "culturalImpact": "Every physical machine from wind turbines and surgical robots to high-speed locomotives exists because mechanical engineers solved friction, stress, and energy conversion.",
+      "mastersLibrary": [
+        {
+          "title": "Shigley's Mechanical Engineering Design",
+          "author": "Richard G. Budynas",
+          "desc": "The gold-standard reference for machine components, stress, and fatigue."
+        },
+        {
+          "title": "To Engineer Is Human",
+          "author": "Henry Petroski",
+          "desc": "The role of failure analysis in structural and mechanical breakthroughs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "civil_structural_engineer",
+    "name": "Civil & Mega-Infrastructure Structural Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "Building2",
+    "tagline": "Design earthquake-resilient skyscrapers, cable-stayed bridges, tunnels & metro rail",
+    "description": "Calculates seismic loads, concrete and steel structural integrity, geotechnical foundation stability, and smart BIM infrastructure workflows powering expressways, dams, ports, and urban metros.",
+    "averageSalaryInr": "₹6 - ₹24 LPA",
+    "averageSalaryUsd": "$78,000 - $140,000",
+    "growthRate": "16% (Massive Infra Spend)",
+    "topEmployers": [
+      "Larsen & Toubro",
+      "Tata Projects",
+      "AECOM",
+      "Arup",
+      "NHAI",
+      "CPWD"
+    ],
+    "skills": [
+      "STAAD.Pro / ETABS",
+      "AutoCAD & Revit BIM",
+      "Seismic Design (IS 1893)",
+      "Geotechnical Soil",
+      "Reinforced Concrete",
+      "Steel Structures"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Structural Mechanics & Soil",
+        "duration": "4 Months",
+        "topics": [
+          "Structural Analysis & Bending Moments",
+          "Soil Mechanics & Foundation Engg",
+          "Surveying & GIS Mapping",
+          "Concrete Technology"
+        ]
+      },
+      {
+        "phase": "Phase 2: Structural Design Codes & CAD",
+        "duration": "4 Months",
+        "topics": [
+          "RCC Design (IS 456 / ACI)",
+          "Steel Trusses & Bridges",
+          "AutoCAD Civil 3D",
+          "Quantity Estimation & BOQ"
+        ]
+      },
+      {
+        "phase": "Phase 3: BIM, ETABS & Seismic Analysis",
+        "duration": "4 Months",
+        "topics": [
+          "ETABS High-Rise Seismic Modeling",
+          "STAAD.Pro Bridge Load Paths",
+          "Revit 4D BIM Coordination",
+          "Green Concrete & LEED"
+        ]
+      },
+      {
+        "phase": "Phase 4: Site Execution / UPSC ESE Track",
+        "duration": "Ongoing",
+        "topics": [
+          "Metro / Expressway Site Internship",
+          "Project Planning (Primavera P6)",
+          "IES / GATE Civil Exam Strategy"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "civil structural engineer staad pro etabs bim roadmap",
+    "featuredVideos": [
+      {
+        "title": "Civil & Mega-Infrastructure Structural Engineer Complete 2026 Roadmap",
+        "query": "civil structural engineer staad pro etabs bim roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Civil & Mega-Infrastructure Structural Engineer",
+        "query": "Civil & Mega-Infrastructure Structural Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Autodesk Revit & BIM Fundamentals",
+        "platform": "Coursera / Autodesk",
+        "url": "https://www.coursera.org/learn/autodesk-revit-architecture",
+        "provider": "Autodesk Official",
+        "freeOption": true
+      },
+      {
+        "name": "Reinforced Concrete & Earthquake Engineering",
+        "platform": "NPTEL / Swayam",
+        "url": "https://swayam.gov.in/",
+        "provider": "IIT Roorkee & IIT Kanpur",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Institution of Civil Engineers (ICE)",
+        "url": "https://www.ice.org.uk/",
+        "type": "Global Institution",
+        "desc": "International standards on transport, water, and structural resilience."
+      },
+      {
+        "title": "Wikipedia: Structural Engineering",
+        "url": "https://en.wikipedia.org/wiki/Structural_engineering",
+        "type": "Encyclopedia",
+        "desc": "Principles of load paths, wind flutter, and earthquake damping."
+      }
+    ],
+    "weights": {
+      "civil_arch": 10,
+      "building": 9,
+      "logic": 8,
+      "leadership": 7,
+      "mechanical_auto": 5
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
+      "Government-Sector"
+    ],
+    "degreePath": "B.Tech / B.E. Civil Engineering (M.Tech Structural optional)",
+    "editorial": {
+      "dailyReality": "Balancing wind tunnel damping coefficients on ETABS structural models in the morning, reviewing deep-pile borehole reports with geotechnical geologists, and inspecting rebar cage steel at a bustling metro viaduct site.",
+      "cognitiveDemands": "Equilibrium visualization, probabilistic load safety margin rigor, calm field coordination across contractors.",
+      "culturalImpact": "Shapes physical civilization for centuries — reliable clean water corridors, storm-proof coastal ports, and rapid rail connecting nations.",
+      "mastersLibrary": [
+        {
+          "title": "Structures: Or Why Things Don't Fall Down",
+          "author": "J.E. Gordon",
+          "desc": "Classic intuitive exploration of tension, compression, and arches."
+        },
+        {
+          "title": "Why Buildings Stand Up",
+          "author": "Mario Salvadori",
+          "desc": "Engineering stories from Roman domes to modern suspension spans."
+        }
+      ]
+    }
+  },
+  {
+    "id": "electrical_power_systems_engineer",
+    "name": "Electrical Power Grid & High-Voltage Systems Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "Zap",
+    "tagline": "Architect smart national HVDC power grids, substations & renewable synchronization",
+    "description": "Designs high-voltage transmission networks, industrial power electronics, protection relays, and microgrid frequency stabilization integrating solar/wind gigawatts cleanly.",
+    "averageSalaryInr": "₹7 - ₹28 LPA",
+    "averageSalaryUsd": "$85,000 - $150,000",
+    "growthRate": "21% (Grid Modernization)",
+    "topEmployers": [
+      "PowerGrid Corp (PGCIL)",
+      "Siemens Energy",
+      "ABB",
+      "Schneider Electric",
+      "NTPC",
+      "GE Vernova"
+    ],
+    "skills": [
+      "ETAP / PSS/E",
+      "MATLAB Simulink",
+      "Power Electronics",
+      "Switchgear & Relays",
+      "HVDC Transmission",
+      "PLC SCADA"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Circuit Theory & Electromagnetics",
+        "duration": "4 Months",
+        "topics": [
+          "Network Analysis & Phasors",
+          "Electrical Machines (Transformers)",
+          "Control Systems Engineering",
+          "Analog/Digital Electronics"
+        ]
+      },
+      {
+        "phase": "Phase 2: Power Systems & Grid Protection",
+        "duration": "4 Months",
+        "topics": [
+          "Power Generation & Transmission",
+          "Fault Analysis & Protection Relays",
+          "High Voltage Engineering",
+          "Smart Metering"
+        ]
+      },
+      {
+        "phase": "Phase 3: Simulation & Power Electronics",
+        "duration": "4 Months",
+        "topics": [
+          "MATLAB / Simulink Inverters",
+          "ETAP Load Flow & Arc Flash",
+          "BESS Battery Grid Integration",
+          "IEEE Grid Codes"
+        ]
+      },
+      {
+        "phase": "Phase 4: Substations & PSU/Core Roles",
+        "duration": "Ongoing",
+        "topics": [
+          "Substation Commissioning",
+          "GATE Electrical / IES Prep",
+          "Industrial Microgrid Design"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "electrical power systems engineer etap matlab career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Electrical Power Grid & High-Voltage Systems Engineer Complete 2026 Roadmap",
+        "query": "electrical power systems engineer etap matlab career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Electrical Power Grid & High-Voltage Systems Engineer",
+        "query": "Electrical Power Grid & High-Voltage Systems Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Electric Power Systems & Smart Grids",
+        "platform": "Coursera / Univ at Buffalo",
+        "url": "https://www.coursera.org/learn/electric-power-systems",
+        "provider": "SUNY Buffalo",
+        "freeOption": true
+      },
+      {
+        "name": "Power Electronics & Drives",
+        "platform": "edX / CU Boulder",
+        "url": "https://www.edx.org/",
+        "provider": "University of Colorado Boulder",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "IEEE Power & Energy Society",
+        "url": "https://www.ieee-pes.org/",
+        "type": "Standards Apex",
+        "desc": "Standards for grid stability, inverters, and smart transformers."
+      },
+      {
+        "title": "Central Electricity Authority (CEA India)",
+        "url": "https://cea.nic.in/",
+        "type": "National Authority",
+        "desc": "Indian national grid planning, transmission corridors, and renewables policy."
+      }
+    ],
+    "weights": {
+      "electrical_vlsi": 10,
+      "building": 9,
+      "logic": 8,
+      "nature": 7,
+      "mechanical_auto": 5
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Government-Sector",
+      "Private-Sector"
+    ],
+    "degreePath": "B.Tech / B.E. Electrical & Electronics Engineering",
+    "editorial": {
+      "dailyReality": "Running millisecond transient stability checks on ETAP grid models, configuring differential relay protection logic for 400kV substations, and synchronizing clean solar farms seamlessly onto national transmission arteries.",
+      "cognitiveDemands": "Complex phasor mathematics, real-time fault isolation clarity, respect for high-voltage safety.",
+      "culturalImpact": "Keeps hospitals, rail networks, cities, and hyperscale data centers powered continuously without blackouts.",
+      "mastersLibrary": [
+        {
+          "title": "Power System Analysis and Design",
+          "author": "J. Duncan Glover",
+          "desc": "Comprehensive analysis of power flow, faults, and grid dynamics."
+        },
+        {
+          "title": "The Grid",
+          "author": "Gretchen Bakke",
+          "desc": "How the most complex machine ever built must transform for renewables."
+        }
+      ]
+    }
+  },
+  {
+    "id": "chemical_process_engineer",
+    "name": "Chemical Process & Catalysis Systems Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "FlaskConical",
+    "tagline": "Scale green hydrogen refineries, carbon capture, specialty polymers & battery chemistry",
+    "description": "Transforms lab chemistry into safe, continuous industrial-scale production reactors—designing distillation columns, hydrogen electrolyzers, sustainable plastics, and pharma active ingredients.",
+    "averageSalaryInr": "₹7.5 - ₹30 LPA",
+    "averageSalaryUsd": "$88,000 - $155,000",
+    "growthRate": "15% (Green Hydrogen & Specialty Chem)",
+    "topEmployers": [
+      "Reliance Industries",
+      "ONGC",
+      "BASF",
+      "Dow Chemical",
+      "UPL",
+      "Shell"
+    ],
+    "skills": [
+      "Aspen HYSYS / Aspen Plus",
+      "Thermodynamics",
+      "Reaction Kinetics",
+      "Heat & Mass Transfer",
+      "HAZOP Safety",
+      "Process Control"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Mass Balance & Thermo",
+        "duration": "4 Months",
+        "topics": [
+          "Chemical Process Calculations",
+          "Chemical Engineering Thermodynamics",
+          "Fluid Mechanics & Pumps",
+          "Stoichiometry"
+        ]
+      },
+      {
+        "phase": "Phase 2: Transport & Reaction Engineering",
+        "duration": "4 Months",
+        "topics": [
+          "Heat & Mass Transfer Operations",
+          "Distillation & Absorption Columns",
+          "Chemical Reaction Kinetics",
+          "Catalysis"
+        ]
+      },
+      {
+        "phase": "Phase 3: Aspen Simulation & Plant Safety",
+        "duration": "4 Months",
+        "topics": [
+          "Aspen HYSYS Plant Flowsheets",
+          "P&ID Piping & Instrumentation",
+          "HAZOP Process Safety",
+          "Process Control Loops"
+        ]
+      },
+      {
+        "phase": "Phase 4: Clean Fuel & Pharma Track",
+        "duration": "Ongoing",
+        "topics": [
+          "Green Hydrogen Electrolyzers",
+          "Carbon Capture Engineering",
+          "GATE Chemical / Refinery Ops"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "chemical process engineer aspen hysys career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Chemical Process & Catalysis Systems Engineer Complete 2026 Roadmap",
+        "query": "chemical process engineer aspen hysys career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Chemical Process & Catalysis Systems Engineer",
+        "query": "Chemical Process & Catalysis Systems Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Thermodynamics & Chemical Process Simulation",
+        "platform": "Coursera / UMBC",
+        "url": "https://www.coursera.org/",
+        "provider": "University of Michigan / NPTEL",
+        "freeOption": true
+      },
+      {
+        "name": "Process Safety & Hazard Management",
+        "platform": "AIChE Academy",
+        "url": "https://www.aiche.org/",
+        "provider": "American Institute of Chemical Engineers",
+        "freeOption": false
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "AIChE Global Chemical Engineering Portal",
+        "url": "https://www.aiche.org/",
+        "type": "Global Apex",
+        "desc": "Process safety, catalysis research, and industrial chemistry standards."
+      },
+      {
+        "title": "Wikipedia: Chemical Engineering",
+        "url": "https://en.wikipedia.org/wiki/Chemical_engineering",
+        "type": "Encyclopedia",
+        "desc": "Unit operations, reactor design, and industrial process scaling."
+      }
+    ],
+    "weights": {
+      "chemical_materials": 10,
+      "building": 8,
+      "logic": 9,
+      "nature": 7,
+      "biotech_genomics": 6
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
+      "Government-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Tech / B.E. Chemical Engineering",
+    "editorial": {
+      "dailyReality": "Balancing enthalpy and kinetic selectivity inside Aspen Plus refinery models, conducting HAZOP valve safety audits on P&ID schematics, and optimizing green ammonia synthesis at industrial plants.",
+      "cognitiveDemands": "Conservation law intuition, coupled differential equation agility, zero-compromise process safety awareness.",
+      "culturalImpact": "Converts raw Earth minerals, water, and biomass into clean medicines, fertilizers, batteries, and low-carbon fuels.",
+      "mastersLibrary": [
+        {
+          "title": "Elementary Principles of Chemical Processes",
+          "author": "Richard M. Felder",
+          "desc": "Foundational bible of mass and energy balances."
+        },
+        {
+          "title": "Elements of Chemical Reaction Engineering",
+          "author": "H. Scott Fogler",
+          "desc": "Kinetic modeling and industrial catalyst reactor design."
+        }
+      ]
+    }
+  },
+  {
+    "id": "metallurgical_materials_scientist",
+    "name": "Metallurgical & Advanced Materials Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "Layers",
+    "tagline": "Create lightweight aerospace titanium superalloys, silicon wafers & solid-state batteries",
+    "description": "Investigates atomic crystal lattices, composite carbon fibers, battery cathode chemistry, and radiation-resistant alloys powering jet turbines, fusion reactors, and microchips.",
+    "averageSalaryInr": "₹7 - ₹26 LPA",
+    "averageSalaryUsd": "$85,000 - $148,000",
+    "growthRate": "18% (Semiconductor & EV Battery Materials)",
+    "topEmployers": [
+      "Tata Steel",
+      "DRDO MIDHANI",
+      "SAIL",
+      "Saint-Gobain",
+      "Applied Materials",
+      "Boeing"
+    ],
+    "skills": [
+      "Phase Diagrams",
+      "SEM / XRD Characterization",
+      "Superalloys & Composites",
+      "Corrosion Science",
+      "Solid-State Batteries",
+      "Failure Analysis"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Crystal Physics & Thermodynamics",
+        "duration": "4 Months",
+        "topics": [
+          "Atomic Bonding & Crystal Defects",
+          "Phase Diagrams (Iron-Carbon)",
+          "Materials Thermodynamics",
+          "Mechanical Testing"
+        ]
+      },
+      {
+        "phase": "Phase 2: Metallurgy & Heat Treatment",
+        "duration": "4 Months",
+        "topics": [
+          "Ferrous & Non-Ferrous Alloys",
+          "Heat Treatment & Tempering",
+          "Extractive Metallurgy",
+          "Corrosion Control"
+        ]
+      },
+      {
+        "phase": "Phase 3: Nanomaterials & Battery Tech",
+        "duration": "4 Months",
+        "topics": [
+          "SEM, TEM & XRD Microscopy",
+          "Carbon Fiber Composites",
+          "Lithium / Sodium Cathode Materials",
+          "Additive Alloy 3D Printing"
+        ]
+      },
+      {
+        "phase": "Phase 4: R&D & Aerospace Certification",
+        "duration": "Ongoing",
+        "topics": [
+          "Failure Fracture Mechanics",
+          "Computational Materials (DFT)",
+          "DRDO / ISRO Material Testing"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "metallurgical materials science engineer career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Metallurgical & Advanced Materials Engineer Complete 2026 Roadmap",
+        "query": "metallurgical materials science engineer career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Metallurgical & Advanced Materials Engineer",
+        "query": "Metallurgical & Advanced Materials Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Materials Science: 10 Things Every Engineer Should Know",
+        "platform": "Coursera / UC Davis",
+        "url": "https://www.coursera.org/learn/materials-science",
+        "provider": "UC Davis",
+        "freeOption": true
+      },
+      {
+        "name": "Solid State Physics & Materials",
+        "platform": "MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/",
+        "provider": "MIT",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "ASM International (Materials Information Society)",
+        "url": "https://www.asminternational.org/",
+        "type": "Standards Apex",
+        "desc": "Authoritative alloy phase handbooks and microstructure atlases."
+      },
+      {
+        "title": "Wikipedia: Materials Science",
+        "url": "https://en.wikipedia.org/wiki/Materials_science",
+        "type": "Encyclopedia",
+        "desc": "Semiconductors, biomaterials, polymers, and metallurgy overview."
+      }
+    ],
+    "weights": {
+      "chemical_materials": 10,
+      "mechanical_auto": 7,
+      "space_astro": 6,
+      "building": 9,
+      "logic": 8
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Research-Heavy",
+      "Government-Sector",
+      "Private-Sector"
+    ],
+    "degreePath": "B.Tech / B.E. Metallurgical & Materials Engineering",
+    "editorial": {
+      "dailyReality": "Examining titanium turbine grain boundaries under scanning electron microscopes, formulating solid-state lithium electrolytes in gloveboxes, and verifying tensile fracture resistance after cryogenic cooling.",
+      "cognitiveDemands": "Microstructure-to-macroproperty intuition, crystallographic visualization, methodical experimental rigor.",
+      "culturalImpact": "Every technological age — Stone, Bronze, Iron, Silicon — is literally named after the triumphs of materials scientists.",
+      "mastersLibrary": [
+        {
+          "title": "Materials Science and Engineering: An Introduction",
+          "author": "William D. Callister",
+          "desc": "Classic crystal, alloy, ceramic, and polymer reference."
+        },
+        {
+          "title": "Stuff Matters",
+          "author": "Mark Miodownik",
+          "desc": "Poetic tour inside steel, glass, silicon, and carbon."
+        }
+      ]
+    }
+  },
+  {
+    "id": "industrial_automation_plc",
+    "name": "Industrial Automation, PLC & Smart Factory Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "Cpu",
+    "tagline": "Orchestrate Industry 4.0 robotic assembly lines, PLC SCADA & zero-defect factories",
+    "description": "Programs Siemens/Rockwell PLCs, SCADA supervisory grids, collaborative factory cobots, and automated machine vision inspection systems running high-speed semiconductor, automotive, and FMCG gigafactories.",
+    "averageSalaryInr": "₹7 - ₹25 LPA",
+    "averageSalaryUsd": "$82,000 - $142,000",
+    "growthRate": "24% (Industry 4.0 Surge)",
+    "topEmployers": [
+      "Siemens",
+      "Rockwell Automation",
+      "Fanuc Robotics",
+      "ABB",
+      "ITC",
+      "Foxconn"
+    ],
+    "skills": [
+      "PLC Ladder Logic",
+      "SCADA / HMI",
+      "Fanuc / KUKA Robotics",
+      "Industrial IoT (IIoT)",
+      "Pneumatics & Hydraulics",
+      "Machine Vision"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Controls, Sensors & Actuators",
+        "duration": "3 Months",
+        "topics": [
+          "Relay Logic & Contactor Circuits",
+          "Pneumatic & Hydraulic Valves",
+          "Proximity & Optical Sensors",
+          "VFD Motor Drives"
+        ]
+      },
+      {
+        "phase": "Phase 2: PLC Programming & HMI",
+        "duration": "4 Months",
+        "topics": [
+          "Siemens TIA Portal / Allen-Bradley",
+          "Ladder Logic & Structured Text",
+          "WinCC HMI Dashboards",
+          "PID Closed-Loop Control"
+        ]
+      },
+      {
+        "phase": "Phase 3: SCADA & Robotic Cell Integration",
+        "duration": "4 Months",
+        "topics": [
+          "SCADA Plant Supervision",
+          "OPC-UA & Modbus Protocols",
+          "KUKA / ABB Arm Pick-and-Place",
+          "Vision Quality Cameras"
+        ]
+      },
+      {
+        "phase": "Phase 4: Digital Twins & Gigafactories",
+        "duration": "Ongoing",
+        "topics": [
+          "Industry 4.0 Predictive Maintenance",
+          "Lean Six Sigma Manufacturing",
+          "Commissioning Field Trips"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "plc scada industrial automation engineer career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Industrial Automation, PLC & Smart Factory Engineer Complete 2026 Roadmap",
+        "query": "plc scada industrial automation engineer career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Industrial Automation, PLC & Smart Factory Engineer",
+        "query": "Industrial Automation, PLC & Smart Factory Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Factory Automation & PLC Programming",
+        "platform": "Udemy / Siemens Academy",
+        "url": "https://www.coursera.org/search?query=industrial%20automation",
+        "provider": "Industrial Controls Guild",
+        "freeOption": true
+      },
+      {
+        "name": "Introduction to Control Systems",
+        "platform": "edX / TU Delft",
+        "url": "https://www.edx.org/",
+        "provider": "Delft University of Technology",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "International Society of Automation (ISA)",
+        "url": "https://www.isa.org/",
+        "type": "Industry Apex",
+        "desc": "Global automation standards (ISA-95, ISA-88) and cybersecurity."
+      },
+      {
+        "title": "Wikipedia: Programmable Logic Controller",
+        "url": "https://en.wikipedia.org/wiki/Programmable_logic_controller",
+        "type": "Encyclopedia",
+        "desc": "Real-time deterministic factory control architecture."
+      }
+    ],
+    "weights": {
+      "mechanical_auto": 9,
+      "electrical_vlsi": 9,
+      "building": 9,
+      "technology": 7,
+      "logic": 8
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
+      "High-Growth"
+    ],
+    "degreePath": "B.Tech Instrumentation / Electrical / Mechatronics",
+    "editorial": {
+      "dailyReality": "Commissioning multi-axis welding cobots on a gigafactory floor, debugging deterministic ladder scan times on TIA Portal, and watching thousands of precision units roll off synchronized conveyors.",
+      "cognitiveDemands": "Real-time state-machine debugging, electro-pneumatic troubleshooting under downtime pressure.",
+      "culturalImpact": "Turns scarce human designs into abundant, affordable, ultra-safe everyday technology for billions of citizens.",
+      "mastersLibrary": [
+        {
+          "title": "Automating Manufacturing Systems with PLCs",
+          "author": "Hugh Jack",
+          "desc": "Practical handbook of ladder logic, SCADA, and sensors."
+        },
+        {
+          "title": "The Goal",
+          "author": "Eliyahu M. Goldratt",
+          "desc": "Theory of constraints and throughput optimization in factories."
+        }
+      ]
+    }
+  },
+  {
+    "id": "telecom_5g_rf_engineer",
+    "name": "Telecommunications, 5G/6G & Optical Fiber Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "Radio",
+    "tagline": "Engineer low-latency 5G/6G towers, satellite backhaul & submarine fiber backbones",
+    "description": "Designs RF phased-array antennas, 5G OpenRAN core packet networks, and subsea dense wavelength fiber optics linking entire continents at Terabit speeds.",
+    "averageSalaryInr": "₹8 - ₹30 LPA",
+    "averageSalaryUsd": "$90,000 - $165,000",
+    "growthRate": "19% (6G & Satellite Telecom)",
+    "topEmployers": [
+      "Qualcomm",
+      "Nokia",
+      "Ericsson",
+      "Reliance Jio",
+      "Cisco",
+      "Starlink"
+    ],
+    "skills": [
+      "5G NR / LTE Protocols",
+      "RF Antenna HFSS",
+      "Optical Fiber DWDM",
+      "Linux Networking",
+      "MIMO Signal Processing",
+      "C / Python"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Signals, Systems & EM Waves",
+        "duration": "4 Months",
+        "topics": [
+          "Fourier & DSP Transforms",
+          "Electromagnetic Wave Propagation",
+          "Digital Modulation (QAM/OFDM)",
+          "TCP/IP Core"
+        ]
+      },
+      {
+        "phase": "Phase 2: Cellular 4G/5G Architecture",
+        "duration": "4 Months",
+        "topics": [
+          "5G NR Frame Structure",
+          "RAN vs Core Packet Routing",
+          "Sub-6GHz & mmWave Spectrum",
+          "Link Budget Calculation"
+        ]
+      },
+      {
+        "phase": "Phase 3: RF Design & Cloud OpenRAN",
+        "duration": "4 Months",
+        "topics": [
+          "Ansys HFSS Antenna Array",
+          "Massive MIMO Beamforming",
+          "Kubernetes Cloud-Native Telecom",
+          "Submarine DWDM Optics"
+        ]
+      },
+      {
+        "phase": "Phase 4: 6G & LEO Satellite Links",
+        "duration": "Ongoing",
+        "topics": [
+          "Non-Terrestrial Satellite Networks",
+          "Wireshark Protocol Debug",
+          "3GPP Specification Mastery"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "5g telecom rf engineer career roadmap openran",
+    "featuredVideos": [
+      {
+        "title": "Telecommunications, 5G/6G & Optical Fiber Engineer Complete 2026 Roadmap",
+        "query": "5g telecom rf engineer career roadmap openran roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Telecommunications, 5G/6G & Optical Fiber Engineer",
+        "query": "Telecommunications, 5G/6G & Optical Fiber Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Wireless Communications for Everybody",
+        "platform": "Coursera / Yonsei",
+        "url": "https://www.coursera.org/learn/wireless-communications",
+        "provider": "Yonsei University",
+        "freeOption": true
+      },
+      {
+        "name": "5G Technology & Architecture Specialization",
+        "platform": "Qualcomm Wireless Academy",
+        "url": "https://academy.qualcomm.com/",
+        "provider": "Qualcomm",
+        "freeOption": false
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "3GPP Global Mobile Standards",
+        "url": "https://www.3gpp.org/",
+        "type": "Protocol Standard",
+        "desc": "Official 5G/6G technical specifications and release schedules."
+      },
+      {
+        "title": "TRAI (Telecom Regulatory Authority of India)",
+        "url": "https://www.trai.gov.in/",
+        "type": "National Regulator",
+        "desc": "Spectrum auctions, quality-of-service rules, and broadband mandates."
+      }
+    ],
+    "weights": {
+      "electrical_vlsi": 10,
+      "technology": 8,
+      "logic": 9,
+      "space_astro": 6,
+      "building": 7
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Tech Electronics & Communication (ECE)",
+    "editorial": {
+      "dailyReality": "Modeling millimeter-wave beamforming nulls in HFSS, inspecting packet jitter across virtualized OpenRAN base stations, and verifying undersea optical repeater margins.",
+      "cognitiveDemands": "Complex Fourier domain intuition, electromagnetic interference diagnostics, protocol rigor.",
+      "culturalImpact": "Weaves the invisible wireless and photonic nervous system allowing remote telemedicine, commerce, and education worldwide.",
+      "mastersLibrary": [
+        {
+          "title": "Wireless Communications",
+          "author": "Andrea Goldsmith",
+          "desc": "Rigorous foundations of MIMO, fading channels, and capacity limits."
+        },
+        {
+          "title": "5G NR: The Next Generation Wireless Access Technology",
+          "author": "Erik Dahlman",
+          "desc": "Authoritative architectural walk through 5G air interfaces."
+        }
+      ]
+    }
+  },
+  {
+    "id": "psu_gate_executive_engineer",
+    "name": "PSU Executive Engineer (ONGC / NTPC / IOCL via GATE)",
+    "category": "Engineering & Manufacturing",
+    "icon": "Factory",
+    "tagline": "Lead India's Maharatna public energy, oil, power & heavy infrastructure plants",
+    "description": "Commands high-impact national engineering operations across Maharatna Public Sector Undertakings—combining permanent job stability, executive housing, and national asset stewardship.",
+    "averageSalaryInr": "₹14 - ₹28 LPA (+ PSU Perks)",
+    "averageSalaryUsd": "$60,000 - $110,000 Equivalent PPP",
+    "growthRate": "15% (Strategic National Infra)",
+    "topEmployers": [
+      "ONGC",
+      "NTPC",
+      "IOCL",
+      "GAIL",
+      "BHEL",
+      "PowerGrid"
+    ],
+    "skills": [
+      "Core GATE Engineering",
+      "Plant Operations",
+      "Project Commissioning",
+      "Public Procurement",
+      "Rotating Machinery",
+      "Safety & Quality"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Core Engineering Subject Mastery",
+        "duration": "4 Months",
+        "topics": [
+          "Engineering Math & General Aptitude",
+          "Core Discipline Foundations",
+          "Previous 20 Years GATE Analysis"
+        ]
+      },
+      {
+        "phase": "Phase 2: Advanced Problem Solving",
+        "duration": "5 Months",
+        "topics": [
+          "Multi-Concept Numerical Accuracy",
+          "Virtual Calculator Speed Drills",
+          "Subject-Wise Test Series"
+        ]
+      },
+      {
+        "phase": "Phase 3: All-India Rank Simulation",
+        "duration": "3 Months",
+        "topics": [
+          "30 Full-Length GATE Mock Tests",
+          "Error Notebook Calibration",
+          "Targeting Top 500 AIR"
+        ]
+      },
+      {
+        "phase": "Phase 4: PSU GD & Technical Panel",
+        "duration": "2 Months",
+        "topics": [
+          "Technical Depth Defense",
+          "HR Behavioral Alignment",
+          "Group Discussion Leadership"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "gate exam psu executive engineer ongc ntpc preparation strategy",
+    "featuredVideos": [
+      {
+        "title": "PSU Executive Engineer (ONGC / NTPC / IOCL via GATE) Complete 2026 Roadmap",
+        "query": "gate exam psu executive engineer ongc ntpc preparation strategy roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a PSU Executive Engineer (ONGC / NTPC / IOCL via GATE)",
+        "query": "PSU Executive Engineer (ONGC / NTPC / IOCL via GATE) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "GATE Core Engineering Video Archive",
+        "platform": "NPTEL / IITs",
+        "url": "https://gate.iitk.ac.in/",
+        "provider": "IIT Faculty Consortium",
+        "freeOption": true
+      },
+      {
+        "name": "Energy Infrastructure & Plant Operations",
+        "platform": "Swayam (Govt of India)",
+        "url": "https://swayam.gov.in/",
+        "provider": "Ministry of Education",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Department of Public Enterprises (DPE)",
+        "url": "https://dpe.gov.in/",
+        "type": "Govt Directorate",
+        "desc": "Maharatna & Navratna PSU governance charters and pay commissions."
+      },
+      {
+        "title": "Wikipedia: Public Sector Undertakings in India",
+        "url": "https://en.wikipedia.org/wiki/Public_sector_undertakings_in_India",
+        "type": "Encyclopedia",
+        "desc": "History and role of India's flagship engineering corporations."
+      }
+    ],
+    "weights": {
+      "mechanical_auto": 9,
+      "electrical_vlsi": 9,
+      "civil_arch": 9,
+      "chemical_materials": 9,
+      "government": 8,
+      "building": 8
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Core-Engineering",
+      "Career-Stability"
+    ],
+    "degreePath": "B.Tech / B.E. (ME / EE / CE / CH / EC) + High GATE Score",
+    "editorial": {
+      "dailyReality": "Leading technical shifts across offshore ONGC rigs or 3,000MW NTPC power turbines, managing multi-crore engineering maintenance budgets while enjoying unmatched civic stability and township community.",
+      "cognitiveDemands": "Exhaustive conceptual accuracy under GATE competitive pressure, reliable operational supervision.",
+      "culturalImpact": "Ensures an entire subcontinent enjoys reliable electricity, transport fuel, gas pipelines, and domestic manufacturing muscle.",
+      "mastersLibrary": [
+        {
+          "title": "Made Easy / Standard GATE Handbooks",
+          "author": "Faculty Compendium",
+          "desc": "Concise engineering formulas across core disciplines."
+        },
+        {
+          "title": "The Power Makers",
+          "author": "Maury Klein",
+          "desc": "How visionaries built continental energy and manufacturing grids."
+        }
+      ]
+    }
+  },
+  {
+    "id": "nuclear_fusion_energy_engineer",
+    "name": "Nuclear Reactor & Clean Fusion Systems Engineer",
+    "category": "Engineering & Green Tech",
+    "icon": "Atom",
+    "tagline": "Engineer zero-carbon fission SMRs, fusion plasma tokamaks & nuclear propulsion",
+    "description": "Designs Small Modular Reactors (SMRs), radiation shielding, neutron core transport, and superconducting magnetic confinement tokamaks (ITER) providing clean baseload energy.",
+    "averageSalaryInr": "₹9 - ₹32 LPA",
+    "averageSalaryUsd": "$98,000 - $175,000",
+    "growthRate": "26% (AI Data Center Power Demand)",
+    "topEmployers": [
+      "BARC",
+      "NPCIL",
+      "ITER France",
+      "Commonwealth Fusion",
+      "TerraPower",
+      "Westinghouse"
+    ],
+    "skills": [
+      "Neutron Transport",
+      "Thermal-Hydraulics",
+      "MCNP / OpenMC",
+      "Plasma Physics",
+      "Radiation Protection",
+      "High-Temp Metallurgy"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Nuclear Physics & Thermo",
+        "duration": "4 Months",
+        "topics": [
+          "Quantum & Atomic Physics",
+          "Radioactive Decay & Cross-Sections",
+          "Two-Phase Thermal Hydraulics",
+          "Differential Equations"
+        ]
+      },
+      {
+        "phase": "Phase 2: Reactor Kinetics & Core Design",
+        "duration": "4 Months",
+        "topics": [
+          "Neutron Diffusion Equations",
+          "Control Rod Reactivity",
+          "Moderator & Coolant Cycles",
+          "Radiation Shielding"
+        ]
+      },
+      {
+        "phase": "Phase 3: Computational Core Modeling",
+        "duration": "4 Months",
+        "topics": [
+          "Monte Carlo Particle Transport (OpenMC)",
+          "Tokamak Magnetic Confinement",
+          "SMR Passive Cooling",
+          "Nuclear Waste Transmutation"
+        ]
+      },
+      {
+        "phase": "Phase 4: National R&D (BARC / Global)",
+        "duration": "Ongoing",
+        "topics": [
+          "BARC OCES / DGFS Fellowship Prep",
+          "IAEA Safety Standards",
+          "Fusion Materials Research"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "nuclear fusion reactor engineer smr barc career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Nuclear Reactor & Clean Fusion Systems Engineer Complete 2026 Roadmap",
+        "query": "nuclear fusion reactor engineer smr barc career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Nuclear Reactor & Clean Fusion Systems Engineer",
+        "query": "Nuclear Reactor & Clean Fusion Systems Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Nuclear Reactor Physics & Engineering",
+        "platform": "MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/nuclear-science-and-engineering/",
+        "provider": "MIT NSE Department",
+        "freeOption": true
+      },
+      {
+        "name": "Nuclear Energy & Fusion Basics",
+        "platform": "edX / DelftX",
+        "url": "https://www.edx.org/",
+        "provider": "Delft University",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "International Atomic Energy Agency (IAEA)",
+        "url": "https://www.iaea.org/",
+        "type": "UN Nuclear Body",
+        "desc": "Global reactor safety standards, SMR deployments, and fusion portals."
+      },
+      {
+        "title": "Bhabha Atomic Research Centre (BARC)",
+        "url": "https://www.barc.gov.in/",
+        "type": "National Apex R&D",
+        "desc": "India's premier nuclear research, thorium reactors, and medical isotopes."
+      }
+    ],
+    "weights": {
+      "nature": 10,
+      "chemical_materials": 9,
+      "mechanical_auto": 8,
+      "electrical_vlsi": 7,
+      "logic": 10
+    },
+    "workStyle": [
+      "Research-Heavy",
+      "Government-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Tech Mechanical/Chemical/Physics + M.Tech Nuclear / BARC OCES",
+    "editorial": {
+      "dailyReality": "Running Monte Carlo neutron flux simulations to shave thermal hotspots off next-generation modular cores, reviewing cryo-superconducting coils, and guarding triple-redundant passive safety barriers.",
+      "cognitiveDemands": "Mathematical rigor across coupled physics, extreme regulatory precision, zero tolerance for complacency.",
+      "culturalImpact": "Unlocks clean energy density a million times higher than fossil fuels to power humanity and decarbonize heavy industry.",
+      "mastersLibrary": [
+        {
+          "title": "Introduction to Nuclear Engineering",
+          "author": "John R. Lamarsh",
+          "desc": "Foundational text on neutron fission kinetics and shielding."
+        },
+        {
+          "title": "The Star Builders",
+          "author": "Arthur Turrell",
+          "desc": "The global scientific race to build commercial nuclear fusion on Earth."
+        }
+      ]
+    }
+  },
+  {
+    "id": "environmental_carbon_auditor",
+    "name": "Carbon Markets Strategist & ESG Climate Auditor",
+    "category": "Engineering & Green Tech",
+    "icon": "Leaf",
+    "tagline": "Price carbon credits, verify net-zero supply chains & structure climate finance",
+    "description": "Calculates Scope 1-3 industrial greenhouse emissions, structures verifiable forestry & renewable carbon credits under UNFCCC/Verra standards, and guides Fortune 500 decarbonization.",
+    "averageSalaryInr": "₹9 - ₹30 LPA",
+    "averageSalaryUsd": "$85,000 - $155,000",
+    "growthRate": "32% (Mandatory Global ESG Audits)",
+    "topEmployers": [
+      "McKinsey Sustainability",
+      "EY Climate Advisory",
+      "Verra",
+      "Gold Standard",
+      "Reliance New Energy"
+    ],
+    "skills": [
+      "GHG Protocol Scope 1-3",
+      "Life Cycle Assessment (LCA)",
+      "Carbon Credit Structuring",
+      "ESG Financial Reporting",
+      "GIS Biomass Mapping"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Climate Science & Policy",
+        "duration": "3 Months",
+        "topics": [
+          "Atmospheric Carbon Cycles",
+          "Paris Agreement & Article 6",
+          "CBAM Carbon Border Taxes",
+          "GRI & BRSR Frameworks"
+        ]
+      },
+      {
+        "phase": "Phase 2: Carbon Accounting & LCA",
+        "duration": "4 Months",
+        "topics": [
+          "GHG Protocol Scope 1, 2 & 3",
+          "SimaPro Life Cycle Assessment",
+          "Supply Chain Decarbonization",
+          "Water Footprint"
+        ]
+      },
+      {
+        "phase": "Phase 3: Carbon Markets & Verification",
+        "duration": "3 Months",
+        "topics": [
+          "Verra VCS & Gold Standard",
+          "MRV Satellite Monitoring",
+          "Green Bond Finance",
+          "ISO 14064 Auditor Training"
+        ]
+      },
+      {
+        "phase": "Phase 4: Strategy Portfolio & Advisory",
+        "duration": "Ongoing",
+        "topics": [
+          "Corporate Net-Zero Roadmap Design",
+          "Sustainability Analyst Certifications"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "esg sustainability carbon markets career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Carbon Markets Strategist & ESG Climate Auditor Complete 2026 Roadmap",
+        "query": "esg sustainability carbon markets career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Carbon Markets Strategist & ESG Climate Auditor",
+        "query": "Carbon Markets Strategist & ESG Climate Auditor day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "ESG & Climate Investing Specialization",
+        "platform": "Coursera / CFA Institute",
+        "url": "https://www.coursera.org/",
+        "provider": "UN Environment / Yale",
+        "freeOption": true
+      },
+      {
+        "name": "Corporate Sustainability & Carbon Accounting",
+        "platform": "edX / NYU Stern",
+        "url": "https://www.edx.org/",
+        "provider": "NYU Stern",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "GHG Protocol Global Standards",
+        "url": "https://ghgprotocol.org/",
+        "type": "Measurement Apex",
+        "desc": "World's most widely used greenhouse gas accounting guidelines."
+      },
+      {
+        "title": "UNFCCC Carbon Market Mechanism",
+        "url": "https://unfccc.int/",
+        "type": "Treaty Authority",
+        "desc": "UN climate negotiations and international carbon trading rules."
+      }
+    ],
+    "weights": {
+      "nature": 10,
+      "agriculture_forest": 7,
+      "accounting_audit": 8,
+      "finance": 7,
+      "product_strategy": 7
+    },
+    "workStyle": [
+      "Private-Sector",
+      "High-Growth",
+      "Global-Mobility",
+      "Remote-Friendly"
+    ],
+    "degreePath": "B.Tech Environmental / Economics / MBA Sustainability",
+    "editorial": {
+      "dailyReality": "Auditing Scope 3 steel and maritime emissions inside supplier ledgers, validating mangrove reforestation pixels via satellite lidar, and advising CFOs on green bond capex allocation.",
+      "cognitiveDemands": "Forensic accounting blended with ecological earth science and diplomatic corporate persuasion.",
+      "culturalImpact": "Aligns capitalist balance sheets directly with planetary survival boundaries.",
+      "mastersLibrary": [
+        {
+          "title": "Speed & Scale",
+          "author": "John Doerr",
+          "desc": "Measurable OKR blueprint for solving the global climate crisis."
+        },
+        {
+          "title": "Net Positive",
+          "author": "Paul Polman",
+          "desc": "How resilient companies thrive by solving planetary problems."
+        }
+      ]
+    }
+  },
+  {
+    "id": "indian_engineering_services_ies",
+    "name": "Indian Engineering Services (UPSC ESE / IES Officer)",
+    "category": "Government & Public Policy",
+    "icon": "Flag",
+    "tagline": "Command India's highest Class-1 central engineering ministries (Railways, CPWD, Defence)",
+    "description": "Recruited via the prestigious UPSC Engineering Services Exam to serve as Group-A Gazetted Officers leading Indian Railways, Central Water Commission, Border Roads, and Ministry of Defence engineering.",
+    "averageSalaryInr": "₹12 - ₹28 LPA (+ Govt Bungalow & Gazetted Perks)",
+    "averageSalaryUsd": "$65,000 - $125,000 Equivalent PPP",
+    "growthRate": "Elite National Service Authority",
+    "topEmployers": [
+      "Indian Railways (IRSE/IRSME)",
+      "Central Public Works (CPWD)",
+      "MES Defence",
+      "Central Water Commission",
+      "Ministry of Power"
+    ],
+    "skills": [
+      "UPSC ESE Technical",
+      "Civil/Mech/Elec/EC Mastery",
+      "Public Tender Law",
+      "Disaster Engineering",
+      "Ethical Leadership"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Core Engineering & GS Foundation",
+        "duration": "5 Months",
+        "topics": [
+          "ESE GS (Ethics, Project Mgmt, ICT)",
+          "Engineering Mathematics",
+          "Complete Core B.Tech Fundamentals"
+        ]
+      },
+      {
+        "phase": "Phase 2: Prelims Objective Rigor",
+        "duration": "4 Months",
+        "topics": [
+          "UPSC ESE Paper 1 & 2 PYQs",
+          "Speed & Formula Recall",
+          "Accuracy Above 75%"
+        ]
+      },
+      {
+        "phase": "Phase 3: Mains Conventional Writing",
+        "duration": "4 Months",
+        "topics": [
+          "Long-Form Technical Derivations",
+          "Structured Engineering Diagrams",
+          "Timed 3-Hour Answer Practice"
+        ]
+      },
+      {
+        "phase": "Phase 4: UPSC Personality Test",
+        "duration": "2 Months",
+        "topics": [
+          "DAF Engineering Project Defense",
+          "Administrative Situation Judgment",
+          "Policy Awareness"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "upsc ese ies officer salary powers preparation strategy",
+    "featuredVideos": [
+      {
+        "title": "Indian Engineering Services (UPSC ESE / IES Officer) Complete 2026 Roadmap",
+        "query": "upsc ese ies officer salary powers preparation strategy roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Indian Engineering Services (UPSC ESE / IES Officer)",
+        "query": "Indian Engineering Services (UPSC ESE / IES Officer) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "NPTEL Complete Engineering Foundations",
+        "platform": "NPTEL (IIT Consortium)",
+        "url": "https://nptel.ac.in/",
+        "provider": "IIT Faculty",
+        "freeOption": true
+      },
+      {
+        "name": "Public Infrastructure Project Management",
+        "platform": "Coursera / Univ of Adelaide",
+        "url": "https://www.coursera.org/",
+        "provider": "Project Management Institute",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Union Public Service Commission (UPSC)",
+        "url": "https://upsc.gov.in/",
+        "type": "Constitutional Body",
+        "desc": "Official UPSC ESE examination notifications, syllabus, and timelines."
+      },
+      {
+        "title": "Wikipedia: Indian Engineering Services",
+        "url": "https://en.wikipedia.org/wiki/Indian_Engineering_Services",
+        "type": "Encyclopedia",
+        "desc": "Cadres, functional ministries, and executive powers of IES officers."
+      }
+    ],
+    "weights": {
+      "government": 10,
+      "civil_arch": 8,
+      "mechanical_auto": 8,
+      "electrical_vlsi": 8,
+      "leadership": 9,
+      "defence_security": 6
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Core-Engineering",
+      "Career-Stability"
+    ],
+    "degreePath": "B.Tech / B.E. (CE / ME / EE / E&T) + UPSC ESE Qualification",
+    "editorial": {
+      "dailyReality": "Inspecting high-speed rail electrification corridors, approving structural safety on strategic border tunnels, and coordinating directly with District Collectors and Ministries to execute mega public works.",
+      "cognitiveDemands": "Deep technical mastery under UPSC Mains writing rigor combined with public administration ethics.",
+      "culturalImpact": "Builds the permanent sovereign spine of India — highways, rail bridges, clean water grids, and defence bases.",
+      "mastersLibrary": [
+        {
+          "title": "Manual on Public Works Execution (CPWD)",
+          "author": "Govt of India",
+          "desc": "Standards for public procurement, structural audit, and tenders."
+        },
+        {
+          "title": "Nehru's Temples of Modern India (Infra History)",
+          "author": "Historical Archives",
+          "desc": "The nation-building legacy of dams, grids, and rail."
+        }
+      ]
+    }
+  },
+  {
+    "id": "rbi_sebi_regulatory_officer",
+    "name": "RBI Grade B / SEBI Financial Regulatory Officer",
+    "category": "Government & Public Policy",
+    "icon": "Landmark",
+    "tagline": "Govern India's monetary policy, rupee stability, fintech regulation & stock exchanges",
+    "description": "Serves as central bank manager or securities regulator at the Reserve Bank of India (RBI) or SEBI—shaping interest rates, UPI digital payment rails, bank governance, and insider trading enforcement.",
+    "averageSalaryInr": "₹18 - ₹36 LPA (+ Mumbai RBI Quarters)",
+    "averageSalaryUsd": "$85,000 - $150,000 Equivalent PPP",
+    "growthRate": "Premiere Central Bank Career",
+    "topEmployers": [
+      "Reserve Bank of India (RBI)",
+      "SEBI",
+      "NABARD",
+      "IRDAI",
+      "IMF (Deputation)"
+    ],
+    "skills": [
+      "Macroeconomics",
+      "Monetary Policy",
+      "Securities & Banking Law",
+      "Fintech Regulation",
+      "Econometrics",
+      "Descriptive Writing"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Quant, Reasoning & Phase-1",
+        "duration": "4 Months",
+        "topics": [
+          "Quantitative Aptitude",
+          "Data Interpretation",
+          "RBI Circulars & Economic Survey",
+          "Reasoning"
+        ]
+      },
+      {
+        "phase": "Phase 2: Economic & Social Issues (ESI)",
+        "duration": "4 Months",
+        "topics": [
+          "Monetary vs Fiscal Policy",
+          "GDP, Inflation & Balance of Payments",
+          "Poverty & Social Infrastructure"
+        ]
+      },
+      {
+        "phase": "Phase 3: Finance, Markets & Management",
+        "duration": "4 Months",
+        "topics": [
+          "Derivatives, Bonds & Basel-III Norms",
+          "RBI Fintech Sandbox Regulations",
+          "Corporate Governance & Ethics"
+        ]
+      },
+      {
+        "phase": "Phase 4: Descriptive Typing & Interview",
+        "duration": "2 Months",
+        "topics": [
+          "Analytical Essay Typing Drills",
+          "Mock Interview with Ex-RBI Directors"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "rbi grade b officer salary life sebi preparation roadmap",
+    "featuredVideos": [
+      {
+        "title": "RBI Grade B / SEBI Financial Regulatory Officer Complete 2026 Roadmap",
+        "query": "rbi grade b officer salary life sebi preparation roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a RBI Grade B / SEBI Financial Regulatory Officer",
+        "query": "RBI Grade B / SEBI Financial Regulatory Officer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Financial Markets & Central Banking",
+        "platform": "Coursera / Yale Univ",
+        "url": "https://www.coursera.org/learn/financial-markets-global",
+        "provider": "Prof. Robert Shiller (Yale)",
+        "freeOption": true
+      },
+      {
+        "name": "Monetary Economics & Macroeconomics",
+        "platform": "Swayam / IGNOU / IITs",
+        "url": "https://swayam.gov.in/",
+        "provider": "Ministry of Education",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Reserve Bank of India (RBI) Portal",
+        "url": "https://www.rbi.org.in/",
+        "type": "Central Bank",
+        "desc": "Monetary policy statements, repo rates, and banking circulars."
+      },
+      {
+        "title": "Securities & Exchange Board of India (SEBI)",
+        "url": "https://www.sebi.gov.in/",
+        "type": "Market Regulator",
+        "desc": "Stock market regulations, mutual fund rules, and enforcement."
+      }
+    ],
+    "weights": {
+      "public_finance_govt": 10,
+      "government": 9,
+      "finance": 8,
+      "quant_actuarial": 6,
+      "logic": 8,
+      "communication": 8
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Career-Stability",
+      "Leadership-Track"
+    ],
+    "degreePath": "Bachelor's / Master's (Economics / Finance / B.Tech) + RBI Grade B",
+    "editorial": {
+      "dailyReality": "Analyzing inflation pass-through before a Monetary Policy Committee briefing, inspecting systemic capital buffers of major banks, and drafting regulatory guardrails for global CBDC digital currency.",
+      "cognitiveDemands": "Macroeconomic intuition, crisp analytical writing under pressure, incorruptible fiduciary ethics.",
+      "culturalImpact": "Protects millions of depositors, stabilizes national currency, and powers the world's fastest real-time payment ecosystem.",
+      "mastersLibrary": [
+        {
+          "title": "Fault Lines",
+          "author": "Raghuram Rajan",
+          "desc": "Former RBI Governor on systemic global banking fragility."
+        },
+        {
+          "title": "I Do What I Do",
+          "author": "Raghuram Rajan",
+          "desc": "Insider speeches and decisions governing central banking in India."
+        }
+      ]
+    }
+  },
+  {
+    "id": "state_pcs_sdm_officer",
+    "name": "State Civil Services Officer (SDM / DSP / Treasury)",
+    "category": "Government & Public Policy",
+    "icon": "Shield",
+    "tagline": "Administer subdivisions as Sub-Divisional Magistrate, Deputy SP & Revenue Head",
+    "description": "Selected through State Public Service Commissions (UPPSC, RAS, BPSC, MPSC, etc.) to lead land revenue justice, local policing (DSP), municipal welfare schemes, and grassroots crisis administration.",
+    "averageSalaryInr": "₹9 - ₹22 LPA (+ Official Vehicle, Guard & Residence)",
+    "averageSalaryUsd": "High Civic Authority & Respect",
+    "growthRate": "Steady Promotion to IAS Cadre",
+    "topEmployers": [
+      "State Governments (UP/MH/RJ/TN/KA/WB)",
+      "Revenue & Magistracy",
+      "State Police Service"
+    ],
+    "skills": [
+      "Constitutional Polity",
+      "State History & Economy",
+      "Magisterial Procedure",
+      "Public Crisis Handling",
+      "Analytical Essay Writing"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: NCERT & State GK Foundations",
+        "duration": "4 Months",
+        "topics": [
+          "Indian Polity (Laxmikanth)",
+          "Geography & History",
+          "State-Specific Economy & Culture"
+        ]
+      },
+      {
+        "phase": "Phase 2: Prelims GS + CSAT",
+        "duration": "4 Months",
+        "topics": [
+          "Current Affairs & Schemes",
+          "Objective MCQ Elimination Strategy",
+          "CSAT Qualifying Rigor"
+        ]
+      },
+      {
+        "phase": "Phase 3: Descriptive Mains Papers",
+        "duration": "5 Months",
+        "topics": [
+          "GS Papers I–IV + State Paper",
+          "Ethics Case Studies",
+          "Regional & English Essay Mastery"
+        ]
+      },
+      {
+        "phase": "Phase 4: Commission Interview",
+        "duration": "2 Months",
+        "topics": [
+          "District Issue Problem Solving",
+          "Mock Personality Panels",
+          "Law & Order Judgment"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "state pcs sdm dsp powers preparation roadmap",
+    "featuredVideos": [
+      {
+        "title": "State Civil Services Officer (SDM / DSP / Treasury) Complete 2026 Roadmap",
+        "query": "state pcs sdm dsp powers preparation roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a State Civil Services Officer (SDM / DSP / Treasury)",
+        "query": "State Civil Services Officer (SDM / DSP / Treasury) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Indian Constitution & Public Policy Foundations",
+        "platform": "Swayam / NLU Delhi",
+        "url": "https://swayam.gov.in/",
+        "provider": "Govt of India",
+        "freeOption": true
+      },
+      {
+        "name": "Public Administration & Ethics",
+        "platform": "Coursera / Leiden",
+        "url": "https://www.coursera.org/",
+        "provider": "Global Governance Faculty",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "National Portal of India (Citizen Governance)",
+        "url": "https://www.india.gov.in/",
+        "type": "Govt Apex",
+        "desc": "Directory of state administrations, land reforms, and schemes."
+      },
+      {
+        "title": "Wikipedia: State Civil Services India",
+        "url": "https://en.wikipedia.org/wiki/State_Civil_Services",
+        "type": "Encyclopedia",
+        "desc": "Ranks, magisterial roles, and IAS promotion pathways."
+      }
+    ],
+    "weights": {
+      "government": 10,
+      "leadership": 9,
+      "law_judiciary": 7,
+      "public_finance_govt": 7,
+      "communication": 8,
+      "defence_security": 6
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Leadership-Track",
+      "Career-Stability"
+    ],
+    "degreePath": "Any Graduate Degree + State PSC (SDM / DSP Rank)",
+    "editorial": {
+      "dailyReality": "Holding morning jan-sunwai public grievance hearings, issuing magisterial orders during floods or elections, verifying rural electrification milestones, and maintaining civic peace across an entire subdivision.",
+      "cognitiveDemands": "Immediate conflict resolution under crowd pressure, administrative empathy, encyclopedic grasp of local governance laws.",
+      "culturalImpact": "Serves as the immediate human face of constitutional justice and welfare delivery for lakhs of families.",
+      "mastersLibrary": [
+        {
+          "title": "Indian Polity",
+          "author": "M. Laxmikanth",
+          "desc": "Essential reference for constitutional governance and articles."
+        },
+        {
+          "title": "From the Desk of an SDM",
+          "author": "Administrative Memoirs",
+          "desc": "Real stories of grassroots transformation at the subdivision level."
+        }
+      ]
+    }
+  },
+  {
+    "id": "isro_drdo_scientist",
+    "name": "ISRO / DRDO Defence & Space Research Scientist",
+    "category": "Government & Public Policy",
+    "icon": "Rocket",
+    "tagline": "Develop indigenous launch vehicles, radar hypersonics & strategic national science",
+    "description": "Recruited via ISRO ICRB / DRDO RAC into India's premier sovereign space and defense laboratories—architecting Gaganyaan human spaceflight, Tejas avionics, quantum radar, and indigenous satellites.",
+    "averageSalaryInr": "₹11 - ₹26 LPA (+ Central Research Scientist Perks)",
+    "averageSalaryUsd": "Prestige + Frontier Lab Infrastructure",
+    "growthRate": "Scientist-SC to Distinguished Scientist",
+    "topEmployers": [
+      "ISRO (VSSC / SAC / URSC)",
+      "DRDO",
+      "NAL Bangalore",
+      "HAL R&D",
+      "Department of Space"
+    ],
+    "skills": [
+      "Control Theory",
+      "Flight/Thermal Analysis",
+      "Embedded RTOS C/C++",
+      "RF & Radar Systems",
+      "High-Temp Propulsion",
+      "Scientific Rigor"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Core Discipline Mastery (GATE/ICRB)",
+        "duration": "4 Months",
+        "topics": [
+          "Strength of Materials / Signals / OS",
+          "Fluid Mechanics & Heat Transfer",
+          "Numerical Precision"
+        ]
+      },
+      {
+        "phase": "Phase 2: Specialized Research Skills",
+        "duration": "4 Months",
+        "topics": [
+          "Embedded Flight C & FPGA VHDL",
+          "Orbital Navigation Kalman Filters",
+          "RF Antenna & Radar Processing"
+        ]
+      },
+      {
+        "phase": "Phase 3: ICRB / GATE Exam Execution",
+        "duration": "4 Months",
+        "topics": [
+          "Previous Year ISRO/DRDO Question Banks",
+          "Speed Under 90-Minute Windows",
+          "Conceptual Clarity"
+        ]
+      },
+      {
+        "phase": "Phase 4: Scientist Interview Defense",
+        "duration": "2 Months",
+        "topics": [
+          "Whiteboard Derivation Mastery",
+          "B.Tech Capstone Defense",
+          "5 Core Favorite Subjects Deep Dive"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "isro scientist sc icrb drdo rac preparation roadmap",
+    "featuredVideos": [
+      {
+        "title": "ISRO / DRDO Defence & Space Research Scientist Complete 2026 Roadmap",
+        "query": "isro scientist sc icrb drdo rac preparation roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a ISRO / DRDO Defence & Space Research Scientist",
+        "query": "ISRO / DRDO Defence & Space Research Scientist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Spacecraft Dynamics & Control",
+        "platform": "NPTEL / IIT Bombay & Madras",
+        "url": "https://nptel.ac.in/",
+        "provider": "IIT Aerospace Faculty",
+        "freeOption": true
+      },
+      {
+        "name": "Radar & Digital Signal Processing",
+        "platform": "MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/",
+        "provider": "MIT",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "ISRO Careers & ICRB Recruitment",
+        "url": "https://www.isro.gov.in/",
+        "type": "Space Agency",
+        "desc": "Missions, payload architectures, and Scientist-SC updates."
+      },
+      {
+        "title": "DRDO Recruitment & Assessment Centre",
+        "url": "https://www.drdo.gov.in/",
+        "type": "Defence R&D",
+        "desc": "Indigenous missile, drone, naval sonar, and armor programs."
+      }
+    ],
+    "weights": {
+      "space_astro": 10,
+      "defence_security": 9,
+      "government": 9,
+      "electrical_vlsi": 8,
+      "mechanical_auto": 8,
+      "logic": 9
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Research-Heavy",
+      "Core-Engineering"
+    ],
+    "degreePath": "B.Tech / M.Tech (ECE / ME / CS / Aerospace) or IIST Graduate",
+    "editorial": {
+      "dailyReality": "Reviewing flight telemetry vibration plots in cleanrooms at Sriharikota, validating Kalman attitude filters at URSC Bangalore, and solving frontier aerospace challenges with frugal sovereign ingenuity.",
+      "cognitiveDemands": "Whiteboard fundamental derivation ability, long-horizon patience across multi-year mission lifecycles.",
+      "culturalImpact": "Proves a nation can reach the lunar south pole and protect its sovereignty with world-class indigenous science.",
+      "mastersLibrary": [
+        {
+          "title": "Wings of Fire",
+          "author": "Dr. A.P.J. Abdul Kalam",
+          "desc": "The foundational story of India's indigenous SLV-3 and missile missions."
+        },
+        {
+          "title": "Rocket Science for the Rest of Us",
+          "author": "Ben Gilliland",
+          "desc": "Orbital mechanics, staging, and propulsion fundamentals."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ssc_cgl_central_officer",
+    "name": "Central Revenue, Income Tax & MEA Officer (SSC CGL)",
+    "category": "Government & Public Policy",
+    "icon": "FileCheck",
+    "tagline": "Serve in Ministry of External Affairs (ASO MEA), Income Tax, CBI & Customs",
+    "description": "Cleared through the Staff Selection Commission CGL examination to take central executive command in Income Tax enforcement, GST Customs intelligence, Ministry of External Affairs diplomatic postings, and CAG audit.",
+    "averageSalaryInr": "₹8 - ₹18 LPA (+ Central Govt Medical & Overseas MEA Perks)",
+    "averageSalaryUsd": "High Foreign Posting Allowances (MEA)",
+    "growthRate": "Consistent Central Pay Promotions",
+    "topEmployers": [
+      "Income Tax Dept (CBDT)",
+      "Ministry of External Affairs",
+      "Central Bureau of Investigation (CBI)",
+      "CBIC Customs",
+      "CAG"
+    ],
+    "skills": [
+      "Quantitative Speed Math",
+      "English Grammar & Comprehension",
+      "Current Economics & Polity",
+      "Typing Precision",
+      "Investigative Audit"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Core Quant & Grammar Foundations",
+        "duration": "4 Months",
+        "topics": [
+          "Arithmetic & Advanced Geometry",
+          "Vocabulary, Idioms & Reading",
+          "Logical Reasoning"
+        ]
+      },
+      {
+        "phase": "Phase 2: General Awareness & Static GK",
+        "duration": "3 Months",
+        "topics": [
+          "Constitutional Articles & Budgets",
+          "History, Science & Current Affairs",
+          "Union Schemes"
+        ]
+      },
+      {
+        "phase": "Phase 3: Tier-II Speed & Mock Endurance",
+        "duration": "3 Months",
+        "topics": [
+          "Computer Knowledge Section",
+          "Typing Speed Test (27+ WPM)",
+          "100 Full Tier-II Mocks"
+        ]
+      },
+      {
+        "phase": "Phase 4: Post Preference & Department Track",
+        "duration": "1 Month",
+        "topics": [
+          "ASO MEA vs Income Tax Inspector Selection",
+          "Physical Verification Prep (CBI/Customs)"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "ssc cgl income tax inspector aso mea preparation strategy",
+    "featuredVideos": [
+      {
+        "title": "Central Revenue, Income Tax & MEA Officer (SSC CGL) Complete 2026 Roadmap",
+        "query": "ssc cgl income tax inspector aso mea preparation strategy roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Central Revenue, Income Tax & MEA Officer (SSC CGL)",
+        "query": "Central Revenue, Income Tax & MEA Officer (SSC CGL) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Taxation Law & Public Accounting",
+        "platform": "Swayam (Govt of India)",
+        "url": "https://swayam.gov.in/",
+        "provider": "Ministry of Education",
+        "freeOption": true
+      },
+      {
+        "name": "Statistical Data & Quantitative Analysis",
+        "platform": "Khan Academy / Coursera",
+        "url": "https://www.khanacademy.org/math",
+        "provider": "Khan Academy",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Staff Selection Commission (SSC Official)",
+        "url": "https://ssc.gov.in/",
+        "type": "Federal Commission",
+        "desc": "Official CGL examination syllabus, cutoffs, and Group B/C notifications."
+      },
+      {
+        "title": "Central Board of Direct Taxes (Income Tax India)",
+        "url": "https://www.incometaxindia.gov.in/",
+        "type": "Revenue Agency",
+        "desc": "National tax statutes, enforcement structures, and compliance guides."
+      }
+    ],
+    "weights": {
+      "public_finance_govt": 10,
+      "government": 9,
+      "accounting_audit": 8,
+      "logic": 7,
+      "communication": 7
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Career-Stability"
+    ],
+    "degreePath": "Any Recognized Bachelor's Degree + SSC CGL Top Rank",
+    "editorial": {
+      "dailyReality": "Executing diplomatic file clearances inside the Ministry of External Affairs with foreign embassies worldwide, or auditing suspicious financial trails to safeguard national tax revenue.",
+      "cognitiveDemands": "Lightning numerical accuracy under competitive time limits, calm procedural compliance.",
+      "culturalImpact": "Maintains the fiscal integrity, diplomatic administration, and anti-corruption enforcement of federal ministries.",
+      "mastersLibrary": [
+        {
+          "title": "Quantitative Aptitude for Competitive Exams",
+          "author": "R.S. Aggarwal",
+          "desc": "Foundational speed mathematics discipline."
+        },
+        {
+          "title": "Pax Indica",
+          "author": "Shashi Tharoor",
+          "desc": "Inside India's Ministry of External Affairs and global diplomacy."
+        }
+      ]
+    }
+  },
+  {
+    "id": "judicial_services_magistrate",
+    "name": "Judicial Magistrate & Civil Judge (PCS-J Judiciary)",
+    "category": "Civil Services & Law",
+    "icon": "Gavel",
+    "tagline": "Adjudicate civil and criminal justice in constitutional district courts",
+    "description": "Appointed via State Judicial Services (PCS-J) examinations after a law degree to preside over criminal trials, civil property disputes, bail hearings, and constitutional rights protection as a Judge.",
+    "averageSalaryInr": "₹12 - ₹28 LPA (+ Judicial Allowances, Security & Residence)",
+    "averageSalaryUsd": "High Constitutional Authority",
+    "growthRate": "Elevation Path to High Court Bench",
+    "topEmployers": [
+      "State High Courts & District Judiciary",
+      "Supreme Court Registry",
+      "Legal Aid Tribunals"
+    ],
+    "skills": [
+      "Bharatiya Nyaya Sanhita (BNS)",
+      "Civil & Criminal Procedure",
+      "Evidence Law & Bare Acts",
+      "Judgment Writing",
+      "Constitutional Interpretation"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: LL.B Foundation & Bare Acts",
+        "duration": "6 Months",
+        "topics": [
+          "Constitution of India",
+          "Contract Act & Property Transfer",
+          "Tort Law & Jurisprudence"
+        ]
+      },
+      {
+        "phase": "Phase 2: Criminal & Procedural Mastery",
+        "duration": "6 Months",
+        "topics": [
+          "BNS, BNSS & Bharatiya Sakshya Adhiniyam",
+          "Civil Procedure Code (CPC)",
+          "Limitation & Family Laws"
+        ]
+      },
+      {
+        "phase": "Phase 3: Judgment Writing & Answer Speed",
+        "duration": "4 Months",
+        "topics": [
+          "Framing Issues & Charges",
+          "Judicial Order & Judgment Drafting",
+          "Local State Acts"
+        ]
+      },
+      {
+        "phase": "Phase 4: High Court Viva-Voce Panel",
+        "duration": "2 Months",
+        "topics": [
+          "Landmark Supreme Court Judgments",
+          "Judicial Demeanor & Ethics"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "judicial services pcs j civil judge preparation roadmap",
+    "featuredVideos": [
+      {
+        "title": "Judicial Magistrate & Civil Judge (PCS-J Judiciary) Complete 2026 Roadmap",
+        "query": "judicial services pcs j civil judge preparation roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Judicial Magistrate & Civil Judge (PCS-J Judiciary)",
+        "query": "Judicial Magistrate & Civil Judge (PCS-J Judiciary) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Constitutional Law & Jurisprudence",
+        "platform": "Swayam / NLU Consortium",
+        "url": "https://swayam.gov.in/",
+        "provider": "National Law Universities",
+        "freeOption": true
+      },
+      {
+        "name": "An Introduction to American & International Law",
+        "platform": "Coursera / UPenn",
+        "url": "https://www.coursera.org/",
+        "provider": "University of Pennsylvania",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Supreme Court of India Portal",
+        "url": "https://www.sci.gov.in/",
+        "type": "Apex Court",
+        "desc": "Constitutional judgments, e-Courts tracking, and judicial circulars."
+      },
+      {
+        "title": "India Code (Official Bare Acts Repository)",
+        "url": "https://www.indiacode.nic.in/",
+        "type": "Legislative Archive",
+        "desc": "Every enacted central statute and amended code in full."
+      }
+    ],
+    "weights": {
+      "law_judiciary": 10,
+      "government": 9,
+      "communication": 9,
+      "logic": 9,
+      "leadership": 8
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Career-Stability",
+      "Leadership-Track"
+    ],
+    "degreePath": "LL.B / B.A. LL.B + Bar Enrolment + State Judiciary Exam",
+    "editorial": {
+      "dailyReality": "Listening attentively to opposing evidence from the elevated judicial bench, separating factual truth from courtroom rhetoric, and authoring reasoned judgments that protect human liberty and property rights.",
+      "cognitiveDemands": "Impartial emotional equilibrium, encyclopedic mastery of statutory bare acts, forensic weighing of witness evidence.",
+      "culturalImpact": "Without independent judicial magistrates, constitutional democracy remains paper rather than living justice.",
+      "mastersLibrary": [
+        {
+          "title": "Before Memory Fades",
+          "author": "Fali S. Nariman",
+          "desc": "Memoirs and ethics of landmark Indian constitutional advocacy."
+        },
+        {
+          "title": "Letters to a Law Student",
+          "author": "Nicholas J. McBride",
+          "desc": "How to read cases, construct legal logic, and reason with rigor."
+        }
+      ]
+    }
+  },
+  {
+    "id": "foreign_service_diplomat",
+    "name": "Foreign Policy Diplomat & Global Affairs Strategist",
+    "category": "Government & Public Policy",
+    "icon": "Globe",
+    "tagline": "Negotiate bilateral treaties, trade corridors & embassy security worldwide",
+    "description": "Serves as Indian Foreign Service (IFS) Diplomat or geopolitical think-tank fellow (UN/ORF)—drafting trade accords, protecting citizens overseas, and navigating great-power diplomacy.",
+    "averageSalaryInr": "₹14 - ₹40 LPA (Includes Tax-Free Foreign Allowances)",
+    "averageSalaryUsd": "$90,000 - $180,000",
+    "growthRate": "Ambassador & Multilateral Envoy Track",
+    "topEmployers": [
+      "Ministry of External Affairs (IFS)",
+      "United Nations",
+      "Observer Research Foundation",
+      "World Bank"
+    ],
+    "skills": [
+      "International Relations",
+      "Foreign Languages",
+      "Trade Diplomacy",
+      "Crisis Evacuation",
+      "Strategic Writing",
+      "Cultural Fluencies"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: World History & Geopolitics",
+        "duration": "4 Months",
+        "topics": [
+          "Modern Geopolitical History",
+          "International Trade & WTO",
+          "Security Alliances (Quad, BRICS)"
+        ]
+      },
+      {
+        "phase": "Phase 2: UPSC CSE / IR Fellowship Prep",
+        "duration": "6 Months",
+        "topics": [
+          "GS Polity & International Relations",
+          "Political Science / IR Optional",
+          "Critical Geopolitical Essays"
+        ]
+      },
+      {
+        "phase": "Phase 3: Language & Diplomatic Protocol",
+        "duration": "4 Months",
+        "topics": [
+          "Mandarin / French / Arabic / Spanish Fluency",
+          "Vienna Convention Diplomatic Law",
+          "Treaty Drafting"
+        ]
+      },
+      {
+        "phase": "Phase 4: Foreign Service Institute Training",
+        "duration": "Ongoing",
+        "topics": [
+          "Consular Crisis Management",
+          "Multilateral UN Negotiation"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "indian foreign service ifs diplomat career salary life",
+    "featuredVideos": [
+      {
+        "title": "Foreign Policy Diplomat & Global Affairs Strategist Complete 2026 Roadmap",
+        "query": "indian foreign service ifs diplomat career salary life roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Foreign Policy Diplomat & Global Affairs Strategist",
+        "query": "Foreign Policy Diplomat & Global Affairs Strategist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Global Diplomacy & International Relations",
+        "platform": "Coursera / Univ of London",
+        "url": "https://www.coursera.org/learn/global-diplomacy",
+        "provider": "SOAS University of London",
+        "freeOption": true
+      },
+      {
+        "name": "Geopolitics & Foreign Policy",
+        "platform": "edX / Sciences Po",
+        "url": "https://www.edx.org/",
+        "provider": "Sciences Po Paris",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Ministry of External Affairs (MEA India)",
+        "url": "https://www.mea.gov.in/",
+        "type": "Diplomatic Apex",
+        "desc": "Treaties, diplomatic missions worldwide, and foreign policy briefs."
+      },
+      {
+        "title": "Chatham House / International Affairs",
+        "url": "https://www.chathamhouse.org/",
+        "type": "Policy Think Tank",
+        "desc": "Independent analysis of international security and trade."
+      }
+    ],
+    "weights": {
+      "government": 10,
+      "communication": 10,
+      "leadership": 9,
+      "law_judiciary": 7,
+      "content": 8,
+      "public_finance_govt": 6
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Global-Mobility",
+      "Leadership-Track"
+    ],
+    "degreePath": "Bachelor's / Master's (IR / Economics / Any Stream) + UPSC CSE (IFS)",
+    "editorial": {
+      "dailyReality": "Drafting confidential diplomatic cables from an embassy in Tokyo or Geneva, negotiating semiconductor mineral supply corridors, and orchestrating emergency citizen evacuations across continents.",
+      "cognitiveDemands": "Strategic empathy, cultural versatility, subtle linguistic precision where a single word shifts a treaty.",
+      "culturalImpact": "Prevents conflict, unlocks cross-border prosperity, and represents a nation's values on the global stage.",
+      "mastersLibrary": [
+        {
+          "title": "Diplomacy",
+          "author": "Henry Kissinger",
+          "desc": "Sweeping historical analysis of statecraft and balance of power."
+        },
+        {
+          "title": "The India Way",
+          "author": "Dr. S. Jaishankar",
+          "desc": "Strategic perspective on navigating an uncertain multipolar world."
+        }
+      ]
+    }
+  },
+  {
+    "id": "marine_naval_architect",
+    "name": "Marine Engineer & Naval Architect",
+    "category": "Aviation & Aerospace",
+    "icon": "Anchor",
+    "tagline": "Design autonomous cargo ships, submarines, offshore wind hulls & mega-ports",
+    "description": "Combines hydrodynamics, marine diesel/hybrid propulsion, hull strength analysis, and naval architecture to build and operate ocean vessels, defense submarines, and deep-water offshore rigs.",
+    "averageSalaryInr": "₹9 - ₹40 LPA (Tax-Free International Sailing Options)",
+    "averageSalaryUsd": "$90,000 - $175,000",
+    "growthRate": "18% (Green Ammonia Shipping)",
+    "topEmployers": [
+      "Maersk",
+      "Cochin Shipyard",
+      "Mazagon Dock Shipbuilders",
+      "Indian Navy Technical",
+      "Wärtsilä"
+    ],
+    "skills": [
+      "Naval Hydrodynamics",
+      "Maxsurf / AutoSHIP CAD",
+      "Marine Diesel & LNG Engines",
+      "Finite Hull Stability",
+      "Offshore Platforms"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Hydrodynamics & Thermodynamics",
+        "duration": "4 Months",
+        "topics": [
+          "Buoyancy & Ship Stability Math",
+          "Marine Fluid Mechanics",
+          "Thermodynamics & Boilers"
+        ]
+      },
+      {
+        "phase": "Phase 2: Hull Design & Naval CAD",
+        "duration": "4 Months",
+        "topics": [
+          "Ship Lines Plan & Maxsurf",
+          "Marine Steel Corrosion",
+          "Propeller Cavitation Physics"
+        ]
+      },
+      {
+        "phase": "Phase 3: Propulsion & Green Maritime",
+        "duration": "4 Months",
+        "topics": [
+          "High-Power Marine Diesels",
+          "Ammonia / Hydrogen Ship Fuels",
+          "Submarine Ballast & Stealth"
+        ]
+      },
+      {
+        "phase": "Phase 4: IMU / Sea Time & Class Certification",
+        "duration": "Ongoing",
+        "topics": [
+          "IMU CET Marine Cadetship / GME",
+          "Chief Engineer Competency",
+          "Lloyd's Register Compliance"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "marine engineer naval architect career merchant navy salary",
+    "featuredVideos": [
+      {
+        "title": "Marine Engineer & Naval Architect Complete 2026 Roadmap",
+        "query": "marine engineer naval architect career merchant navy salary roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Marine Engineer & Naval Architect",
+        "query": "Marine Engineer & Naval Architect day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Marine Engineering & Ocean Mechanics",
+        "platform": "MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/mechanical-engineering/",
+        "provider": "MIT Ocean Engineering",
+        "freeOption": true
+      },
+      {
+        "name": "Naval Architecture & Offshore Tech",
+        "platform": "NPTEL / IIT Madras",
+        "url": "https://nptel.ac.in/",
+        "provider": "IIT Madras Ocean Dept",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "International Maritime Organization (IMO)",
+        "url": "https://www.imo.org/",
+        "type": "UN Ocean Body",
+        "desc": "Global shipping safety, decarbonization mandates, and maritime law."
+      },
+      {
+        "title": "Indian Maritime University (IMU)",
+        "url": "https://www.imu.edu.in/",
+        "type": "National Apex",
+        "desc": "Premier university for Marine Engineering and Nautical Science."
+      }
+    ],
+    "weights": {
+      "marine_ocean": 10,
+      "mechanical_auto": 9,
+      "building": 9,
+      "nature": 6,
+      "drones_mobility": 6
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Global-Mobility",
+      "Private-Sector"
+    ],
+    "degreePath": "B.Tech Naval Architecture / Marine Engineering / IMU Cadet",
+    "editorial": {
+      "dailyReality": "Balancing wave resistance towing-tank curves in Chennai or overseeing 80,000-horsepower dual-fuel engines across rough Pacific swells.",
+      "cognitiveDemands": "Buoyancy and hydrostatic calm, hands-on heavy machinery troubleshooting at sea, relentless resilience.",
+      "culturalImpact": "90% of global physical trade crosses oceans safely due to naval architects and marine engineers.",
+      "mastersLibrary": [
+        {
+          "title": "Principles of Naval Architecture",
+          "author": "Edward V. Lewis (SNAME)",
+          "desc": "Definitive treatise on stability, resistance, and seakeeping."
+        },
+        {
+          "title": "Ninety Percent of Everything",
+          "author": "Rose George",
+          "desc": "Inside the hidden global maritime shipping industry."
+        }
+      ]
+    }
+  },
+  {
+    "id": "air_traffic_controller_atc",
+    "name": "Air Traffic Controller (ATC) & Airspace Architect",
+    "category": "Aviation & Aerospace",
+    "icon": "Radar",
+    "tagline": "Direct thousands of commercial aircraft safely with radar split-second precision",
+    "description": "Recruited by AAI and global aviation authorities to orchestrate airport takeoff/landing sequencing, radar separation vectors, thunderstorm rerouting, and emergency distress guidance.",
+    "averageSalaryInr": "₹12 - ₹26 LPA (AAI Central PSU Perks)",
+    "averageSalaryUsd": "$95,000 - $185,000 (FAA / Eurocontrol)",
+    "growthRate": "22% (Record Global Airport Expansion)",
+    "topEmployers": [
+      "Airports Authority of India (AAI)",
+      "DGCA",
+      "FAA",
+      "Eurocontrol",
+      "NATS UK"
+    ],
+    "skills": [
+      "Radar Vectoring",
+      "Aviation Meteorology",
+      "ICAO Phraseology",
+      "Spatial Trajectory Prediction",
+      "Crisis Multi-Tasking",
+      "Physics & Maths"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Physics, Calculus & Aviation Rules",
+        "duration": "3 Months",
+        "topics": [
+          "Kinematics & Relativity Vector Math",
+          "AAI JE ATC Exam Syllabus",
+          "DGCA Airspace Classifications"
+        ]
+      },
+      {
+        "phase": "Phase 2: Radar Theory & Navigation",
+        "duration": "4 Months",
+        "topics": [
+          "VOR/DME & ILS Approach Guides",
+          "ADS-B Satellite Tracking",
+          "Standard ICAO Voice Commands"
+        ]
+      },
+      {
+        "phase": "Phase 3: High-Density Tower Simulation",
+        "duration": "4 Months",
+        "topics": [
+          "Simultaneous Runway Conflict Resolution",
+          "Microburst Weather Diversions",
+          "Voice Stress Discipline"
+        ]
+      },
+      {
+        "phase": "Phase 4: Rating Licensing & Area Control",
+        "duration": "Ongoing",
+        "topics": [
+          "Aerodrome Rating Certification",
+          "En-Route Oceanic Sector Clearance"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "air traffic controller aai atc exam salary day in the life",
+    "featuredVideos": [
+      {
+        "title": "Air Traffic Controller (ATC) & Airspace Architect Complete 2026 Roadmap",
+        "query": "air traffic controller aai atc exam salary day in the life roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Air Traffic Controller (ATC) & Airspace Architect",
+        "query": "Air Traffic Controller (ATC) & Airspace Architect day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Aviation Airspace & Navigation Basics",
+        "platform": "Coursera / Embry-Riddle",
+        "url": "https://www.coursera.org/",
+        "provider": "Embry-Riddle Aeronautical",
+        "freeOption": true
+      },
+      {
+        "name": "ICAO Air Traffic Management Principles",
+        "platform": "ICAO Training Portal",
+        "url": "https://www.icao.int/",
+        "provider": "UN Civil Aviation",
+        "freeOption": false
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Airports Authority of India (AAI)",
+        "url": "https://www.aai.aero/",
+        "type": "National Authority",
+        "desc": "Indian civil airspace management and JE ATC notifications."
+      },
+      {
+        "title": "ICAO Global Aviation Standards",
+        "url": "https://www.icao.int/",
+        "type": "UN Aviation Body",
+        "desc": "International rules of the air, navigation, and safety."
+      }
+    ],
+    "weights": {
+      "Avation": 10,
+      "drones_mobility": 8,
+      "logic": 9,
+      "communication": 9,
+      "leadership": 8,
+      "government": 7
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Career-Stability"
+    ],
+    "degreePath": "B.Sc (Physics/Math) or B.Tech + AAI JE ATC Competitive Exam",
+    "editorial": {
+      "dailyReality": "Standing in glass airport control towers and darkened approach radar rooms, issuing razor-crisp headings and altitude clearances so jets carrying 400 souls touch down safely seconds apart.",
+      "cognitiveDemands": "4D spatial trajectory prediction under extreme peak stress, instantaneous clear articulation, zero-error alertness.",
+      "culturalImpact": "The silent guardians of the sky whose discipline turns the miracle of commercial aviation into the safest transport in history.",
+      "mastersLibrary": [
+        {
+          "title": "Stick and Rudder",
+          "author": "Wolfgang Langewiesche",
+          "desc": "Timeless intuitive clarity on how flight physics behave."
+        },
+        {
+          "title": "Checklist Manifesto",
+          "author": "Atul Gawande",
+          "desc": "How disciplined aviation safety protocols prevent catastrophe."
+        }
+      ]
+    }
+  },
+  {
+    "id": "astrophysicist_space_scientist",
+    "name": "Astrophysicist & Deep Space Observational Scientist",
+    "category": "Aviation & Aerospace",
+    "icon": "Sparkles",
+    "tagline": "Study black holes, exoplanets, dark matter & James Webb telescope data",
+    "description": "Uses radio interferometers, space telescopes (JWST, Aditya-L1, AstroSat), and supercomputer relativistic simulations to unravel cosmic evolution, gravitational waves, and habitable worlds.",
+    "averageSalaryInr": "₹8 - ₹28 LPA (Academic & Global Labs)",
+    "averageSalaryUsd": "$90,000 - $175,000",
+    "growthRate": "17% (Private & Space Agency Expansion)",
+    "topEmployers": [
+      "IUCAA Pune",
+      "IIA Bangalore",
+      "TIFR",
+      "ISRO",
+      "NASA JPL",
+      "European Space Agency"
+    ],
+    "skills": [
+      "Astropy / Python",
+      "General Relativity",
+      "Spectroscopy",
+      "Bayesian Statistics",
+      "C++ Cosmology Sim",
+      "Observational Telescopes"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Theoretical Physics & Calculus",
+        "duration": "6 Months",
+        "topics": [
+          "Classical & Quantum Mechanics",
+          "Electrodynamics",
+          "Tensor Calculus & Differential Geometry"
+        ]
+      },
+      {
+        "phase": "Phase 2: Stellar & Galactic Astrophysics",
+        "duration": "5 Months",
+        "topics": [
+          "Stellar Nucleosynthesis",
+          "Orbital Mechanics",
+          "Black Hole Event Horizons",
+          "Cosmic Microwave Background"
+        ]
+      },
+      {
+        "phase": "Phase 3: Computational Data & Telescopes",
+        "duration": "4 Months",
+        "topics": [
+          "Astropy & FITS Image Pipelines",
+          "Radio Interferometry Arrays (GMRT)",
+          "Exoplanet Transit Python Detection"
+        ]
+      },
+      {
+        "phase": "Phase 4: JEST / GATE Physics & PhD Research",
+        "duration": "Ongoing",
+        "topics": [
+          "JEST / TIFR PhD Entrance Prep",
+          "Peer-Reviewed Journal Publications"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "how to become astrophysicist iucaa tifr nasa career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Astrophysicist & Deep Space Observational Scientist Complete 2026 Roadmap",
+        "query": "how to become astrophysicist iucaa tifr nasa career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Astrophysicist & Deep Space Observational Scientist",
+        "query": "Astrophysicist & Deep Space Observational Scientist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Astrophysics: Exploring Exoplanets & Cosmology",
+        "platform": "edX / ANU",
+        "url": "https://www.edx.org/xseries/astrophysics",
+        "provider": "Australian National University (Nobel Team)",
+        "freeOption": true
+      },
+      {
+        "name": "Introduction to Astrophysics & Relativity",
+        "platform": "NPTEL / IIT Madras & IISc",
+        "url": "https://nptel.ac.in/",
+        "provider": "IISc Bangalore",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "IUCAA (Inter-University Centre for Astronomy & Astrophysics)",
+        "url": "https://www.iucaa.in/",
+        "type": "Research Apex",
+        "desc": "India's flagship astrophysics center (LIGO-India & AstroSat)."
+      },
+      {
+        "title": "NASA Science Astrophysics Portal",
+        "url": "https://science.nasa.gov/astrophysics/",
+        "type": "Global Space Apex",
+        "desc": "Deep-space datasets, JWST discoveries, and cosmology briefs."
+      }
+    ],
+    "weights": {
+      "space_astro": 10,
+      "logic": 10,
+      "Ai": 7,
+      "teaching": 8,
+      "nature": 6
+    },
+    "workStyle": [
+      "Research-Heavy",
+      "Global-Mobility",
+      "Government-Sector"
+    ],
+    "degreePath": "B.Sc / B.Tech Physics -> M.Sc / Integrated PhD (TIFR / IUCAA / IISc)",
+    "editorial": {
+      "dailyReality": "Reducing multi-terabyte spectra collected remotely from Chilean radio arrays or space observatories, hunting faint gravitational wave chirps in noisy time series.",
+      "cognitiveDemands": "Abstract physical intuition across cosmic scales, Bayesian skepticism, long-term perseverance.",
+      "culturalImpact": "Answers humanity's oldest existential questions about our origin, physics laws, and cosmic neighborhood.",
+      "mastersLibrary": [
+        {
+          "title": "Cosmos",
+          "author": "Carl Sagan",
+          "desc": "Poetic bridge between frontier science and human curiosity."
+        },
+        {
+          "title": "An Introduction to Modern Astrophysics",
+          "author": "Carroll & Ostlie",
+          "desc": "The complete graduate compendium (\"The Big Orange Book\")."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pharmaceutical_drug_scientist",
+    "name": "Pharmaceutical Drug Discovery & Clinical Trials Scientist",
+    "category": "Healthcare & Life Sciences",
+    "icon": "Pill",
+    "tagline": "Discover targeted cancer molecules, vaccines & run global FDA/CDSCO clinical trials",
+    "description": "Bridges organic medicinal chemistry, AI molecular docking, pharmacokinetics, and Phase I-III human clinical trials to bring breakthrough medicines safely from lab bench to hospital pharmacies.",
+    "averageSalaryInr": "₹7 - ₹28 LPA",
+    "averageSalaryUsd": "$90,000 - $165,000",
+    "growthRate": "22% (AI Drug Discovery Boom)",
+    "topEmployers": [
+      "Sun Pharma",
+      "Dr. Reddy's",
+      "Novartis",
+      "Pfizer",
+      "AstraZeneca",
+      "Biocon"
+    ],
+    "skills": [
+      "Medicinal Chemistry",
+      "Clinical Trial Protocols",
+      "Molecular Docking",
+      "Pharmacokinetics",
+      "HPLC / Mass Spec",
+      "Regulatory FDA / CDSCO"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Pharmacology & Organic Chemistry",
+        "duration": "4 Months",
+        "topics": [
+          "Drug Receptor Dynamics",
+          "Organic Synthesis Reactions",
+          "Human Biochemistry"
+        ]
+      },
+      {
+        "phase": "Phase 2: Drug Formulation & Analytical Labs",
+        "duration": "4 Months",
+        "topics": [
+          "ADME Pharmacokinetics",
+          "HPLC & NMR Analysis",
+          "Tablet/Biologic Delivery Systems"
+        ]
+      },
+      {
+        "phase": "Phase 3: AI Cheminformatics & Clinical Trials",
+        "duration": "4 Months",
+        "topics": [
+          "RDKit Python Molecular Screening",
+          "Good Clinical Practice (ICH-GCP)",
+          "Biostatistics & Phase Trials"
+        ]
+      },
+      {
+        "phase": "Phase 4: GPAT / NIPER & Global Regulatory",
+        "duration": "Ongoing",
+        "topics": [
+          "NIPER MS Pharm Entrance Prep",
+          "FDA NDA Filing Dossiers"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "pharmaceutical scientist drug discovery clinical research roadmap",
+    "featuredVideos": [
+      {
+        "title": "Pharmaceutical Drug Discovery & Clinical Trials Scientist Complete 2026 Roadmap",
+        "query": "pharmaceutical scientist drug discovery clinical research roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Pharmaceutical Drug Discovery & Clinical Trials Scientist",
+        "query": "Pharmaceutical Drug Discovery & Clinical Trials Scientist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Drug Discovery, Development & Commercialization",
+        "platform": "Coursera / UC San Diego",
+        "url": "https://www.coursera.org/specializations/drug-development",
+        "provider": "UC San Diego Skaggs School",
+        "freeOption": true
+      },
+      {
+        "name": "Design & Interpretation of Clinical Trials",
+        "platform": "Coursera / Johns Hopkins",
+        "url": "https://www.coursera.org/learn/clinical-trials",
+        "provider": "Johns Hopkins University",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "NIPER (National Institute of Pharmaceutical Education)",
+        "url": "https://niper.gov.in/",
+        "type": "National Apex",
+        "desc": "Premier Indian pharmaceutical drug research institutes."
+      },
+      {
+        "title": "FDA Drug Development & Approval Process",
+        "url": "https://www.fda.gov/",
+        "type": "Global Regulator",
+        "desc": "Preclinical, IND, and human trial safety pipelines."
+      }
+    ],
+    "weights": {
+      "biotech_genomics": 10,
+      "medical": 9,
+      "chemical_materials": 8,
+      "forensic_allied": 6,
+      "logic": 8
+    },
+    "workStyle": [
+      "Healthcare",
+      "Research-Heavy",
+      "Private-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Pharm / M.Pharm (NIPER) or M.Sc Pharmacology",
+    "editorial": {
+      "dailyReality": "Evaluating binding affinity scores of novel small molecules on target cancer kinases before analyzing blinded Phase-II safety curves with clinical statisticians.",
+      "cognitiveDemands": "Biochemical precision, statistical integrity across noisy patient cohorts, strict adherence to human trial ethics.",
+      "culturalImpact": "Turns once-fatal diseases into manageable conditions and produces affordable lifesaving vaccines globally.",
+      "mastersLibrary": [
+        {
+          "title": "The Emperor of All Maladies",
+          "author": "Siddhartha Mukherjee",
+          "desc": "Pulitzer-winning biography of oncology research and drug breakthroughs."
+        },
+        {
+          "title": "Goodman & Gilman's Pharmacological Basis",
+          "author": "Laurence Brunton",
+          "desc": "The undisputed canon of clinical pharmacology."
+        }
+      ]
+    }
+  },
+  {
+    "id": "forensic_scientist_toxicologist",
+    "name": "Forensic Scientist, DNA Analyst & Cyber-Forensics Expert",
+    "category": "Healthcare & Life Sciences",
+    "icon": "Microscope",
+    "tagline": "Uncover crime-scene evidence via DNA sequencing, toxicology & digital forensics",
+    "description": "Works in Central/State Forensic Science Laboratories (CFSL/FSL), CBI teams, and private fraud probes—conducting STR DNA profiling, ballistics, poison GC-MS toxicology, and digital evidence recovery.",
+    "averageSalaryInr": "₹6 - ₹20 LPA (+ Central/State Forensic Govt Tiers)",
+    "averageSalaryUsd": "$70,000 - $125,000",
+    "growthRate": "20% (Mandatory Forensic Law Mandates)",
+    "topEmployers": [
+      "CFSL (Govt of India)",
+      "State FSLs",
+      "CBI",
+      "NIA",
+      "Deloitte Forensic Labs"
+    ],
+    "skills": [
+      "PCR & DNA STR Profiling",
+      "GC-MS Toxicology",
+      "Ballistics & Fingerprint Analysis",
+      "Chain of Custody Law",
+      "EnCase Cyber Forensics"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Criminalistics & Forensic Biology",
+        "duration": "4 Months",
+        "topics": [
+          "Bloodstain Pattern Physics",
+          "Fingerprint & Questioned Docs",
+          "Evidence Preservation Law"
+        ]
+      },
+      {
+        "phase": "Phase 2: Molecular Genetics & Toxicology",
+        "duration": "4 Months",
+        "topics": [
+          "STR DNA Extraction & PCR",
+          "Gas Chromatography-Mass Spec (GC-MS)",
+          "Post-Mortem Chemical Assays"
+        ]
+      },
+      {
+        "phase": "Phase 3: Digital & Cyber Forensics",
+        "duration": "4 Months",
+        "topics": [
+          "Disk & Mobile Forensics",
+          "Metadata & Voice Spectroscopy",
+          "Courtroom Expert Witness Testimony"
+        ]
+      },
+      {
+        "phase": "Phase 4: NFSU / CFSL Placement Prep",
+        "duration": "Ongoing",
+        "topics": [
+          "National Forensic Sciences Univ (NFSU)",
+          "FACT Exam Qualification",
+          "Mock Courtroom Cross-Examination"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "forensic scientist salary cfsl nfsu career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Forensic Scientist, DNA Analyst & Cyber-Forensics Expert Complete 2026 Roadmap",
+        "query": "forensic scientist salary cfsl nfsu career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Forensic Scientist, DNA Analyst & Cyber-Forensics Expert",
+        "query": "Forensic Scientist, DNA Analyst & Cyber-Forensics Expert day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Introduction to Forensic Science",
+        "platform": "Coursera / Nanyang Tech (NTU)",
+        "url": "https://www.coursera.org/learn/forensic-science",
+        "provider": "Nanyang Technological University",
+        "freeOption": true
+      },
+      {
+        "name": "Challenging Forensic Science & DNA",
+        "platform": "Coursera / Lausanne",
+        "url": "https://www.coursera.org/",
+        "provider": "University of Lausanne",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "National Forensic Sciences University (NFSU)",
+        "url": "https://www.nfsu.ac.in/",
+        "type": "Govt Apex University",
+        "desc": "World's first dedicated university for forensic science & investigative ops."
+      },
+      {
+        "title": "Directorate of Forensic Science Services (DFSS)",
+        "url": "http://dfs.nic.in/",
+        "type": "Federal Directorate",
+        "desc": "Central forensic lab standards under Ministry of Home Affairs."
+      }
+    ],
+    "weights": {
+      "forensic_allied": 10,
+      "biotech_genomics": 8,
+      "law_judiciary": 7,
+      "government": 7,
+      "cyber_quantum": 5,
+      "medical": 6
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Healthcare",
+      "Research-Heavy"
+    ],
+    "degreePath": "B.Sc / M.Sc Forensic Science (NFSU) or Biotechnology + FACT",
+    "editorial": {
+      "dailyReality": "Extracting degraded DNA profiles from microscopic biological traces under laminar hoods, inspecting GC-MS toxic spectra, and testifying with unwavering scientific objectivity under cross-examination.",
+      "cognitiveDemands": "Obsessive chain-of-custody hygiene, deductive synthesis across microscopic anomalies, courtroom composure.",
+      "culturalImpact": "Empowers modern courts with objective scientific evidence, exonerating the innocent and bringing truth to complex crimes.",
+      "mastersLibrary": [
+        {
+          "title": "Criminalistics: An Introduction to Forensic Science",
+          "author": "Richard Saferstein",
+          "desc": "Comprehensive textbook on trace evidence, toxicology, and DNA."
+        },
+        {
+          "title": "Silent Witnesses",
+          "author": "Nigel McCrery",
+          "desc": "How forensic breakthroughs revolutionized modern criminal justice."
+        }
+      ]
+    }
+  },
+  {
+    "id": "biomedical_device_engineer",
+    "name": "Biomedical Imaging, Bionic Prosthetics & MedTech Engineer",
+    "category": "Healthcare & Life Sciences",
+    "icon": "HeartPulse",
+    "tagline": "Build MRI/CT scanners, cardiac pacemakers, bionic prosthetics & surgical robots",
+    "description": "Fuses embedded electronics, mechanical anatomy, and medical physics to invent implantable pacemakers, robotic surgical arms, MRI imaging hardware, and neural prosthetic limbs.",
+    "averageSalaryInr": "₹8 - ₹28 LPA",
+    "averageSalaryUsd": "$88,000 - $158,000",
+    "growthRate": "23% (MedTech Hardware Expansion)",
+    "topEmployers": [
+      "GE HealthCare",
+      "Medtronic",
+      "Siemens Healthineers",
+      "Philips",
+      "Stryker",
+      "Intuitive Surgical"
+    ],
+    "skills": [
+      "Biosignal Processing (ECG/EEG)",
+      "Medical CAD Prosthetics",
+      "Embedded C & FDA Class III",
+      "MRI/CT Imaging Physics",
+      "Biocompatible Polymers"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Anatomy + Circuit Foundations",
+        "duration": "4 Months",
+        "topics": [
+          "Human Physiology & Biomechanics",
+          "Biopotential Amplifier Circuits",
+          "Sensors & Transducers"
+        ]
+      },
+      {
+        "phase": "Phase 2: Medical Imaging & Biosignals",
+        "duration": "4 Months",
+        "topics": [
+          "MATLAB ECG / EEG Signal Filtering",
+          "Ultrasound, X-Ray & MRI Physics",
+          "DICOM Medical Image AI"
+        ]
+      },
+      {
+        "phase": "Phase 3: Prosthetics & Surgical Devices",
+        "duration": "4 Months",
+        "topics": [
+          "3D-Printed Myoelectric Prosthetics",
+          "ISO 13485 Quality Systems",
+          "FDA / CDSCO Medical Approvals"
+        ]
+      },
+      {
+        "phase": "Phase 4: Clinical Hospital Prototyping",
+        "duration": "Ongoing",
+        "topics": [
+          "Surgical Robot Design Capstone",
+          "Biodesign Fellowship (Stanford/AIIMS)"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "biomedical engineer medical devices career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Biomedical Imaging, Bionic Prosthetics & MedTech Engineer Complete 2026 Roadmap",
+        "query": "biomedical engineer medical devices career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Biomedical Imaging, Bionic Prosthetics & MedTech Engineer",
+        "query": "Biomedical Imaging, Bionic Prosthetics & MedTech Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Medical Neuroscience & Bioelectricity",
+        "platform": "Coursera / Duke Univ",
+        "url": "https://www.coursera.org/",
+        "provider": "Duke University",
+        "freeOption": true
+      },
+      {
+        "name": "Biomedical Devices & Biodesign",
+        "platform": "Stanford Online / NPTEL",
+        "url": "https://nptel.ac.in/",
+        "provider": "IIT Bombay & IIT Madras",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "BMES (Biomedical Engineering Society)",
+        "url": "https://www.bmes.org/",
+        "type": "Global Society",
+        "desc": "Medical hardware innovations, regulatory standards, and ethics."
+      },
+      {
+        "title": "School of International Biodesign (AIIMS + IIT Delhi)",
+        "url": "https://www.biodesign.org/",
+        "type": "India MedTech Apex",
+        "desc": "Premier hub training clinical MedTech device entrepreneurs."
+      }
+    ],
+    "weights": {
+      "forensic_allied": 10,
+      "medical": 8,
+      "mechanical_auto": 8,
+      "electrical_vlsi": 8,
+      "building": 9
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Healthcare",
+      "Private-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Tech Biomedical / ECE / Mechanical Engineering",
+    "editorial": {
+      "dailyReality": "Observing orthopedic surgeons inside live operating theatres to identify ergonomic catheter pain points before milling titanium joint prototypes and validating ISO biocompatibility protocols.",
+      "cognitiveDemands": "Empathy for patients combined with zero-failure hardware reliability inside the human body.",
+      "culturalImpact": "Restores sight, movement, heartbeat rhythm, and diagnostic early-warning to millions globally.",
+      "mastersLibrary": [
+        {
+          "title": "Biodesign: The Process of Innovating Medical Technologies",
+          "author": "Paul G. Yock",
+          "desc": "Stanford's celebrated playbook for inventing real clinical devices."
+        },
+        {
+          "title": "Bioinstrumentation",
+          "author": "John G. Webster",
+          "desc": "The core canon for physiological sensors, ECGs, and patient monitors."
+        }
+      ]
+    }
+  },
+  {
+    "id": "actuarial_science_risk_analyst",
+    "name": "Actuary & Insurance Risk Modeling Specialist",
+    "category": "Finance & Business",
+    "icon": "Calculator",
+    "tagline": "Price catastrophic risk, sovereign pensions & AI insurance math at elite compensation",
+    "description": "Applies advanced probability, survival statistics, and stochastic financial mathematics to price life insurance, pension funds, climate hurricane reinsurance, and banking solvency reserves.",
+    "averageSalaryInr": "₹12 - ₹55 LPA (Fellows Earn Crore+ Packages)",
+    "averageSalaryUsd": "$105,000 - $230,000",
+    "growthRate": "23% (Zero-Layoff Stability + High Pay)",
+    "topEmployers": [
+      "Swiss Re",
+      "Munich Re",
+      "Willis Towers Watson",
+      "LIC",
+      "Milliman",
+      "HDFC Life"
+    ],
+    "skills": [
+      "Stochastic Risk Math",
+      "R / Python / Prophet",
+      "Life Contingencies",
+      "SQL Actuarial Modeling",
+      "Solvency-II Frameworks"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: ACET & Actuarial Core Math",
+        "duration": "4 Months",
+        "topics": [
+          "Probability Distributions & Calculus",
+          "Actuarial Statistics (CS1)",
+          "Financial Mathematics (CM1)"
+        ]
+      },
+      {
+        "phase": "Phase 2: Risk Contingencies & Software",
+        "duration": "5 Months",
+        "topics": [
+          "Mortality Survival Models",
+          "Markov Chains & Loss Models",
+          "R Programming & Excel VBA"
+        ]
+      },
+      {
+        "phase": "Phase 3: Core Practices & Pricing",
+        "duration": "5 Months",
+        "topics": [
+          "Enterprise Risk Management (SP9)",
+          "General / Reinsurance Pricing",
+          "Climate Catastrophe Models"
+        ]
+      },
+      {
+        "phase": "Phase 4: Fellow of IAI / IFOA",
+        "duration": "Ongoing",
+        "topics": [
+          "Clear 13 Actuarial Papers While Earning",
+          "Appointed Actuary Signatory Track"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "actuarial science career salary iai ifoa roadmap india",
+    "featuredVideos": [
+      {
+        "title": "Actuary & Insurance Risk Modeling Specialist Complete 2026 Roadmap",
+        "query": "actuarial science career salary iai ifoa roadmap india roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Actuary & Insurance Risk Modeling Specialist",
+        "query": "Actuary & Insurance Risk Modeling Specialist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Introduction to Actuarial Science",
+        "platform": "edX / ANU",
+        "url": "https://www.edx.org/learn/actuarial-science",
+        "provider": "Australian National University",
+        "freeOption": true
+      },
+      {
+        "name": "Probability & Stochastic Finance",
+        "platform": "MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/",
+        "provider": "MIT",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Institute of Actuaries of India (IAI)",
+        "url": "https://www.actuariesindia.org/",
+        "type": "Statutory Apex",
+        "desc": "Official Indian actuarial exams (ACET to FIAI) and syllabus."
+      },
+      {
+        "title": "Society of Actuaries (SOA) / IFoA UK",
+        "url": "https://www.soa.org/",
+        "type": "Global Standard",
+        "desc": "Global actuarial fellowship credentials recognized across 50+ countries."
+      }
+    ],
+    "weights": {
+      "quant_actuarial": 10,
+      "finance": 9,
+      "logic": 10,
+      "accounting_audit": 7,
+      "Ai": 6
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Global-Mobility",
+      "Career-Stability"
+    ],
+    "degreePath": "B.Sc Actuarial Science / Math / Stats / B.Com + IAI or IFoA Papers",
+    "editorial": {
+      "dailyReality": "Running Monte Carlo mortality and monsoon flood simulations in R, calming executive insurance boards on reserve solvency ratios, and pricing multi-decade pension promises.",
+      "cognitiveDemands": "Statistical stamina, calm multi-decade uncertainty modeling, lifelong self-study rigor.",
+      "culturalImpact": "Allows families, airlines, farmers, and hospitals to transfer catastrophic risk safely without bankrupting societies.",
+      "mastersLibrary": [
+        {
+          "title": "Against the Gods: The Remarkable Story of Risk",
+          "author": "Peter L. Bernstein",
+          "desc": "How probability mathematics tamed uncertainty to create modern finance."
+        },
+        {
+          "title": "Actuarial Mathematics for Life Contingent Risks",
+          "author": "Dickson, Hardy & Waters",
+          "desc": "Core mathematical reference across global IFoA exams."
+        }
+      ]
+    }
+  },
+  {
+    "id": "management_strategy_consultant",
+    "name": "Management & Corporate Strategy Consultant (MBB Track)",
+    "category": "Finance & Business",
+    "icon": "Briefcase",
+    "tagline": "Advise Fortune 500 CEOs on market turnarounds, global M&A & AI transformations",
+    "description": "Solves top-level C-suite business puzzles—rapidly diagnosing declining margins, pricing new market entries, post-merger integrations, and national economic growth strategies across industries.",
+    "averageSalaryInr": "₹16 - ₹60 LPA",
+    "averageSalaryUsd": "$130,000 - $260,000",
+    "growthRate": "18% (Rapid C-Suite Trajectory)",
+    "topEmployers": [
+      "McKinsey & Company",
+      "Boston Consulting Group (BCG)",
+      "Bain & Company",
+      "Kearney",
+      "Accenture Strategy"
+    ],
+    "skills": [
+      "MECE Case Structuring",
+      "Executive Slide Storytelling",
+      "Financial Unit Economics",
+      "Market Sizing Guesstimates",
+      "Client C-Suite Persuasion"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Spike Resume & Academic Rigor",
+        "duration": "3 Months",
+        "topics": [
+          "Quantifiable Leadership Impact",
+          "Financial Accounting Literacy",
+          "Microeconomics & Pricing"
+        ]
+      },
+      {
+        "phase": "Phase 2: MECE Frameworks & Guesstimates",
+        "duration": "3 Months",
+        "topics": [
+          "Profitability & Market Entry Cases",
+          "30-Second Mental Math Agility",
+          "Root-Cause Diagnostic Trees"
+        ]
+      },
+      {
+        "phase": "Phase 3: 50+ Live Peer Case Interviews",
+        "duration": "3 Months",
+        "topics": [
+          "Victor Cheng Case Frameworks",
+          "Synthesizing Recommendations First",
+          "Handling M&A Turnarounds"
+        ]
+      },
+      {
+        "phase": "Phase 4: Pre-MBA Analyst or Post-MBA",
+        "duration": "Ongoing",
+        "topics": [
+          "Pyramid Principle Deck Writing",
+          "Exit Paths to VC / CXO Strategy"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "management consulting mckinsey bcg bain case prep roadmap",
+    "featuredVideos": [
+      {
+        "title": "Management & Corporate Strategy Consultant (MBB Track) Complete 2026 Roadmap",
+        "query": "management consulting mckinsey bcg bain case prep roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Management & Corporate Strategy Consultant (MBB Track)",
+        "query": "Management & Corporate Strategy Consultant (MBB Track) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Management Consulting Specialization",
+        "platform": "Coursera / Emory Univ",
+        "url": "https://www.coursera.org/specializations/management-consulting",
+        "provider": "Emory University",
+        "freeOption": true
+      },
+      {
+        "name": "Competitive Strategy & Organization",
+        "platform": "Coursera / LMU Munich",
+        "url": "https://www.coursera.org/learn/competitive-strategy",
+        "provider": "LMU Munich",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "McKinsey Quarterly Insights",
+        "url": "https://www.mckinsey.com/featured-insights",
+        "type": "Global Strategy Hub",
+        "desc": "Industry research on AI productivity, macro trade, and corporate turnarounds."
+      },
+      {
+        "title": "Harvard Business Review (HBR Strategy)",
+        "url": "https://hbr.org/",
+        "type": "Management Canon",
+        "desc": "Case studies on competitive moats and leadership."
+      }
+    ],
+    "weights": {
+      "product_strategy": 10,
+      "leadership": 9,
+      "communication": 10,
+      "finance": 8,
+      "logic": 9
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Global-Mobility",
+      "Leadership-Track"
+    ],
+    "degreePath": "Top B.Tech / B.Com / Economics or Top MBA (IIMs / ISB / Ivy League)",
+    "editorial": {
+      "dailyReality": "Monday flights to factory headquarters, dissecting EBITDA margin leaks across 10-million-row Excel cohorts, interviewing frontline plant managers, and presenting decisive Friday recommendations to the Board.",
+      "cognitiveDemands": "Structured MECE clarity under extreme deadlines, executive gravitas, tireless analytical energy.",
+      "culturalImpact": "Reorganizes inefficient airlines, hospitals, and supply giants to unlock productivity at national scale.",
+      "mastersLibrary": [
+        {
+          "title": "The Pyramid Principle",
+          "author": "Barbara Minto",
+          "desc": "McKinsey's foundational book on top-down logical communication."
+        },
+        {
+          "title": "Case in Point",
+          "author": "Marc Cosentino",
+          "desc": "Classic training manual for structured business problem solving."
+        }
+      ]
+    }
+  },
+  {
+    "id": "venture_capital_private_equity",
+    "name": "Venture Capital & Private Equity Investment Associate",
+    "category": "Finance & Business",
+    "icon": "TrendingUp",
+    "tagline": "Scout visionary startup founders, lead multi-million funding rounds & grow portfolios",
+    "description": "Evaluates nascent deep-tech and consumer startups, conducts customer/code due diligence, builds LBO financial models, negotiates term sheets, and advises portfolio founders through unicorn scaling.",
+    "averageSalaryInr": "₹20 - ₹75 LPA (+ Fund Carry Upside)",
+    "averageSalaryUsd": "$145,000 - $320,000",
+    "growthRate": "24% (Global Startup & Deep-Tech Capital)",
+    "topEmployers": [
+      "Peak XV (Sequoia India)",
+      "Accel",
+      "Lightspeed",
+      "Blackstone",
+      "KKR",
+      "Elevation Capital"
+    ],
+    "skills": [
+      "Cap Table & Term Sheets",
+      "LBO / SaaS Cohort Math",
+      "Thesis Sourcing",
+      "Founder Due Diligence",
+      "Technology Trend Mapping"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Financial Modeling & Cap Tables",
+        "duration": "3 Months",
+        "topics": [
+          "SaaS Metrics (LTV/CAC, NRR)",
+          "Discounted Cash Flow & LBOs",
+          "Venture Term Sheet Math"
+        ]
+      },
+      {
+        "phase": "Phase 2: Sector Thesis & Market Mapping",
+        "duration": "3 Months",
+        "topics": [
+          "AI Infra vs FinTech Deep Dives",
+          "Competitive Moat Frameworks",
+          "Customer Call Diligence"
+        ]
+      },
+      {
+        "phase": "Phase 3: Investment Memos & Sourcing",
+        "duration": "4 Months",
+        "topics": [
+          "Author 10 Public Investment Memos",
+          "Build Founder & Angel Networks",
+          "Scout Micro-Fund Experience"
+        ]
+      },
+      {
+        "phase": "Phase 4: Partner Pitch Defense",
+        "duration": "Ongoing",
+        "topics": [
+          "Defense Against Investment Committee",
+          "Operational Value-Add to Portfolio Startups"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "how to break into venture capital private equity associate career",
+    "featuredVideos": [
+      {
+        "title": "Venture Capital & Private Equity Investment Associate Complete 2026 Roadmap",
+        "query": "how to break into venture capital private equity associate career roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Venture Capital & Private Equity Investment Associate",
+        "query": "Venture Capital & Private Equity Investment Associate day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Private Equity & Venture Capital",
+        "platform": "Coursera / Bocconi",
+        "url": "https://www.coursera.org/learn/private-equity",
+        "provider": "Università Bocconi",
+        "freeOption": true
+      },
+      {
+        "name": "Venture Deals (Foundational Techstars Course)",
+        "platform": "Kauffman Fellows / Techstars",
+        "url": "https://www.venturedeals.com/",
+        "provider": "Brad Feld & Jason Mendelson",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Bain India Venture Capital Report",
+        "url": "https://www.bain.com/",
+        "type": "Annual Benchmark",
+        "desc": "Authoritative funding flows, exits, and sector growth benchmarks."
+      },
+      {
+        "title": "YC Startup Library & Essays",
+        "url": "https://www.ycombinator.com/library",
+        "type": "Venture Canon",
+        "desc": "Paul Graham & YC frameworks on startup defensibility and PMF."
+      }
+    ],
+    "weights": {
+      "finance": 10,
+      "product_strategy": 10,
+      "leadership": 8,
+      "communication": 9,
+      "logic": 8,
+      "technology": 6
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Global-Mobility",
+      "High-Growth"
+    ],
+    "degreePath": "Operator / IB / Consulting Background + Top MBA or Angel Track",
+    "editorial": {
+      "dailyReality": "Meeting three brilliant 22-year-old robotics or biotech founders before noon, dissecting unit retention curves across cohort spreadsheets, and debating market timing intensely at Monday Partner meetings.",
+      "cognitiveDemands": "Non-consensus pattern conviction, rapid financial skepticism, enduring trust with daring entrepreneurs.",
+      "culturalImpact": "Decides which unproven ideas in garages, labs, and dorms receive the capital oxygen to reshape industries.",
+      "mastersLibrary": [
+        {
+          "title": "Zero to One",
+          "author": "Peter Thiel",
+          "desc": "Essays on building non-obvious monopolies and technological futures."
+        },
+        {
+          "title": "Venture Deals",
+          "author": "Brad Feld",
+          "desc": "Crystal-clear insider guide to term sheets, cap tables, and governance."
+        }
+      ]
+    }
+  },
+  {
+    "id": "corporate_hr_talent_director",
+    "name": "People Operations & Organizational Psychologist (HRBP)",
+    "category": "Finance & Business",
+    "icon": "Users",
+    "tagline": "Design high-trust engineering cultures, executive compensation & leadership teams",
+    "description": "Uses organizational psychology, people analytics, labor law, and executive coaching to transform scattered employees into cohesive high-output cultures across global tech and manufacturing firms.",
+    "averageSalaryInr": "₹8 - ₹34 LPA",
+    "averageSalaryUsd": "$85,000 - $175,000",
+    "growthRate": "16% (People Analytics Boom)",
+    "topEmployers": [
+      "Google People Ops",
+      "Microsoft",
+      "Unilever (HUL)",
+      "Deloitte Human Capital",
+      "TCS",
+      "Atlassian"
+    ],
+    "skills": [
+      "Organizational Design",
+      "People Analytics (SQL/Tableau)",
+      "Executive Compensation",
+      "Conflict Mediation",
+      "Labor Compliance",
+      "Talent Psychometrics"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Org Behavior & Psychometrics",
+        "duration": "3 Months",
+        "topics": [
+          "Motivational Psychology",
+          "360-Degree Appraisal Fairness",
+          "Culture Architecture"
+        ]
+      },
+      {
+        "phase": "Phase 2: People Analytics & Compensation",
+        "duration": "4 Months",
+        "topics": [
+          "Retention Churn Statistics",
+          "ESOP / Equity Banding Design",
+          "Global Hiring Metrics"
+        ]
+      },
+      {
+        "phase": "Phase 3: Labor Laws & Negotiation",
+        "duration": "4 Months",
+        "topics": [
+          "Employment Contracts & POSH Compliance",
+          "Layoff Compassion & Mediation",
+          "Diversity Equity Audits"
+        ]
+      },
+      {
+        "phase": "Phase 4: XLRI / TISS / HRBP Track",
+        "duration": "Ongoing",
+        "topics": [
+          "Premier HR Management Program Prep",
+          "C-Suite HR Business Partnering"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "hr business partner people operations org psychology career",
+    "featuredVideos": [
+      {
+        "title": "People Operations & Organizational Psychologist (HRBP) Complete 2026 Roadmap",
+        "query": "hr business partner people operations org psychology career roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a People Operations & Organizational Psychologist (HRBP)",
+        "query": "People Operations & Organizational Psychologist (HRBP) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "People Analytics & HR Management",
+        "platform": "Coursera / Wharton",
+        "url": "https://www.coursera.org/learn/wharton-people-analytics",
+        "provider": "Wharton University of Pennsylvania",
+        "freeOption": true
+      },
+      {
+        "name": "Managing Talent & Organizations",
+        "platform": "Coursera / Univ of Michigan",
+        "url": "https://www.coursera.org/",
+        "provider": "University of Michigan",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "SHRM (Society for Human Resource Management)",
+        "url": "https://www.shrm.org/",
+        "type": "Global HR Apex",
+        "desc": "HR policy compliance, compensation benchmarks, and workplace research."
+      },
+      {
+        "title": "Google re:Work Culture Guides",
+        "url": "https://rework.withgoogle.com/",
+        "type": "Open Research",
+        "desc": "Empirical findings on psychological safety (Project Aristotle) and teams."
+      }
+    ],
+    "weights": {
+      "product_strategy": 10,
+      "communication": 10,
+      "leadership": 9,
+      "neuro_psych": 9,
+      "teaching": 7
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Leadership-Track",
+      "Remote-Friendly"
+    ],
+    "degreePath": "BBA / BA Psychology -> MBA HR (XLRI / TISS / MDI)",
+    "editorial": {
+      "dailyReality": "Diagnosing engineering attrition spikes using retention telemetry dashboards, mediating executive team misalignments quietly behind closed doors, and redesigning ESOP structures for critical hires.",
+      "cognitiveDemands": "High emotional intelligence paired with calm empirical analytics and unyielding confidentiality.",
+      "culturalImpact": "Determines whether millions spend their careers energized in humane workplaces or burned out in toxic silos.",
+      "mastersLibrary": [
+        {
+          "title": "Work Rules!",
+          "author": "Laszlo Bock",
+          "desc": "Former Google SVP on applying empirical data to transform hiring and freedom."
+        },
+        {
+          "title": "No Rules Rules",
+          "author": "Reed Hastings & Erin Meyer",
+          "desc": "Netflix's radically candid organizational culture playbook."
+        }
+      ]
+    }
+  },
+  {
+    "id": "industrial_product_designer",
+    "name": "Industrial & Hardware Product Designer (CMF / Ergonomics)",
+    "category": "Design & Creative",
+    "icon": "Box",
+    "tagline": "Sculpt iconic physical gadgets, EV cockpits, Dyson appliances & sleek consumer gear",
+    "description": "Bridges sculptural beauty, tactile materials (CMF — Color, Material, Finish), human biomechanics, and Rhino/KeyShot CAD prototyping to craft physical objects millions touch every day.",
+    "averageSalaryInr": "₹8 - ₹30 LPA",
+    "averageSalaryUsd": "$85,000 - $165,000",
+    "growthRate": "20% (Consumer Hardware & EV Boom)",
+    "topEmployers": [
+      "Apple Industrial Design",
+      "Dyson",
+      "Nothing Tech",
+      "Ola Electric",
+      "Ather Energy",
+      "Godrej Design"
+    ],
+    "skills": [
+      "Rhino 3D / Fusion 360",
+      "KeyShot Rendering",
+      "CMF Materials",
+      "Sketching & Clay Models",
+      "Human Ergonomics",
+      "Injection Molding DFM"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Perspective Sketching & Form",
+        "duration": "4 Months",
+        "topics": [
+          "2D Isometric Product Sketching",
+          "Proportion, Silhouette & Balance",
+          "Foam & Clay Sculpting"
+        ]
+      },
+      {
+        "phase": "Phase 2: NURBS Surfacing & Rendering",
+        "duration": "4 Months",
+        "topics": [
+          "Rhino 3D SubD Surfacing",
+          "Photorealistic KeyShot Materials",
+          "Exploded Assembly Visuals"
+        ]
+      },
+      {
+        "phase": "Phase 3: Ergonomics, CMF & Manufacturing",
+        "duration": "4 Months",
+        "topics": [
+          "Anodized Aluminum vs Bioplastics",
+          "Anthropometric Hand Grip Research",
+          "Prototype CNC / SLA Builds"
+        ]
+      },
+      {
+        "phase": "Phase 4: NID / IIT IDC Portfolio Track",
+        "duration": "Ongoing",
+        "topics": [
+          "Clean 5-Hardware Case Study Portfolio",
+          "UCEED / CEED / NID Studio Test Prep"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "industrial product design career nid rhino 3d portfolio",
+    "featuredVideos": [
+      {
+        "title": "Industrial & Hardware Product Designer (CMF / Ergonomics) Complete 2026 Roadmap",
+        "query": "industrial product design career nid rhino 3d portfolio roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Industrial & Hardware Product Designer (CMF / Ergonomics)",
+        "query": "Industrial & Hardware Product Designer (CMF / Ergonomics) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Autodesk Fusion 360 & Industrial CAD",
+        "platform": "Coursera / Autodesk",
+        "url": "https://www.coursera.org/specializations/autodesk-cad-cam-manufacturing",
+        "provider": "Autodesk Official",
+        "freeOption": true
+      },
+      {
+        "name": "Industrial Design Foundations",
+        "platform": "NPTEL / IIT Bombay IDC",
+        "url": "https://nptel.ac.in/",
+        "provider": "IDC School of Design (IIT Bombay)",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Core77 Industrial Design Magazine",
+        "url": "https://www.core77.com/",
+        "type": "Design Journal",
+        "desc": "Hardware teardowns, CMF innovation, and global studio portfolios."
+      },
+      {
+        "title": "Dieter Rams: Ten Principles for Good Design",
+        "url": "https://www.vitsoe.com/gb/about/good-design",
+        "type": "Canon Manifesto",
+        "desc": "Timeless philosophy uniting honest materials and quiet restraint."
+      }
+    ],
+    "weights": {
+      "creativity": 10,
+      "building": 9,
+      "mechanical_auto": 7,
+      "fashion_luxury": 6,
+      "spatial_gaming": 6
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Global-Mobility",
+      "Core-Engineering"
+    ],
+    "degreePath": "B.Des Industrial Design (NID / IIT IDC via UCEED) or M.Des (CEED)",
+    "editorial": {
+      "dailyReality": "Hand-carving high-density urethane foam grips in studio workshops, inspecting bead-blasted aluminum surface anodization samples under daylight lamps, and dialing sub-millimeter button click acoustics.",
+      "cognitiveDemands": "Acute tactile sensitivity, harmonious 3D spatial proportion, patient collaboration with toolmakers.",
+      "culturalImpact": "Raises the everyday dignity of functional objects—turning phones, inhalers, chairs, and scooters into effortless joy.",
+      "mastersLibrary": [
+        {
+          "title": "The Design of Everyday Things",
+          "author": "Don Norman",
+          "desc": "Affordances, tactile cues, and intuitive ergonomics."
+        },
+        {
+          "title": "Less and More: The Design Ethos of Dieter Rams",
+          "author": "Klaus Klemp",
+          "desc": "Visual bible of minimalist industrial hardware craft."
+        }
+      ]
+    }
+  },
+  {
+    "id": "culinary_director_hospitality",
+    "name": "Culinary Arts Director & Luxury Hospitality Strategist",
+    "category": "Design & Creative",
+    "icon": "Utensils",
+    "tagline": "Command Michelin tasting kitchens, hospitality brands & food gastronomy science",
+    "description": "Blends classical haute cuisine, food chemistry, sensory plating aesthetics, farm-to-table sourcing, and high-stakes luxury hotel P&L operations across global hospitality groups and artisanal ventures.",
+    "averageSalaryInr": "₹7 - ₹35 LPA",
+    "averageSalaryUsd": "$75,000 - $170,000",
+    "growthRate": "21% (Experiential Luxury Boom)",
+    "topEmployers": [
+      "IHCL Taj Hotels",
+      "Oberoi Group",
+      "Four Seasons",
+      "Michelin Groups",
+      "ITC Hospitality"
+    ],
+    "skills": [
+      "French & Regional Gastronomy",
+      "Sous-Vide & Fermentation Science",
+      "Menu Engineering & P&L",
+      "Kitchen Brigade Leadership",
+      "Sommelier Pairing"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Knife Craft & Classical Foundations",
+        "duration": "4 Months",
+        "topics": [
+          "Precision Cutting & Heat Control",
+          "Stocks, Mother Sauces & Baking",
+          "HACCP Food Safety"
+        ]
+      },
+      {
+        "phase": "Phase 2: Regional Cuisines & Pastry Science",
+        "duration": "5 Months",
+        "topics": [
+          "Fermentation & Flavor Chemistry",
+          "Artisanal Pastry & Chocolatiering",
+          "Zero-Waste Prep"
+        ]
+      },
+      {
+        "phase": "Phase 3: Kitchen Brigade & Menu Math",
+        "duration": "4 Months",
+        "topics": [
+          "COGS Margin Engineering",
+          "High-Volume Dinner Service Sync",
+          "Experiential Concept Design"
+        ]
+      },
+      {
+        "phase": "Phase 4: IHM / Le Cordon Bleu / Stage",
+        "duration": "Ongoing",
+        "topics": [
+          "NCHMCT JEE (IHM Pusa) / Culinary School",
+          "Global 5-Star Management Training"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "culinary arts chef hotel management ihm luxury hospitality career",
+    "featuredVideos": [
+      {
+        "title": "Culinary Arts Director & Luxury Hospitality Strategist Complete 2026 Roadmap",
+        "query": "culinary arts chef hotel management ihm luxury hospitality career roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Culinary Arts Director & Luxury Hospitality Strategist",
+        "query": "Culinary Arts Director & Luxury Hospitality Strategist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Science & Cooking: From Haute Cuisine to Soft Matter",
+        "platform": "edX / Harvard Univ",
+        "url": "https://www.edx.org/learn/cooking/harvard-university-science-and-cooking-from-haute-cuisine-to-soft-matter-science-chemistry",
+        "provider": "Harvard University",
+        "freeOption": true
+      },
+      {
+        "name": "Hotel Management & Hospitality Operations",
+        "platform": "Coursera / ESSEC Business",
+        "url": "https://www.coursera.org/",
+        "provider": "ESSEC / Cornell",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "NCHMCT (National Council for Hotel Management)",
+        "url": "https://nchm.gov.in/",
+        "type": "National Apex",
+        "desc": "Central Hospitality Institutes (IHM Delhi, Mumbai) & culinary curricula."
+      },
+      {
+        "title": "MICHELIN Guide Culinary Heritage",
+        "url": "https://guide.michelin.com/",
+        "type": "Global Standard",
+        "desc": "International culinary standards, innovation, and hospitality honors."
+      }
+    ],
+    "weights": {
+      "fashion_luxury": 10,
+      "creativity": 9,
+      "leadership": 8,
+      "building": 7,
+      "product_strategy": 6
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Sc Hospitality & Hotel Admin (IHM) or Culinary Arts Conservatory",
+    "editorial": {
+      "dailyReality": "Tasting heirloom spice reductions at dusk with sous-chefs, balancing 180 concurrent dinner tickets with choreographed military precision at the pass, and curating unforgettable seasonal tasting menus.",
+      "cognitiveDemands": "Multi-sensory taste memory, unflappable poise amid sizzling dinner chaos, crisp inventory math.",
+      "culturalImpact": "Preserves living agricultural heritage while crafting communal memory around the shared table.",
+      "mastersLibrary": [
+        {
+          "title": "Salt, Fat, Acid, Heat",
+          "author": "Samin Nosrat",
+          "desc": "Mastery of the four fundamental chemistry pillars of all great cooking."
+        },
+        {
+          "title": "On Food and Cooking",
+          "author": "Harold McGee",
+          "desc": "The indispensable scientific encyclopedia of culinary transformations."
+        }
+      ]
+    }
+  },
+  {
+    "id": "educational_technologist_professor",
+    "name": "University Professor, Research Scholar & EdTech Architect",
+    "category": "Education & Research",
+    "icon": "GraduationCap",
+    "tagline": "Teach frontier scholars at premier universities, publish breakthroughs & build EdTech",
+    "description": "Advances foundational human knowledge through funded peer-reviewed research, mentors undergraduate and PhD talent, and builds scalable adaptive learning curricula used by millions of learners.",
+    "averageSalaryInr": "₹9 - ₹28 LPA (+ 7th Pay Academic & Consulting Grants)",
+    "averageSalaryUsd": "$85,000 - $175,000",
+    "growthRate": "16% (Higher Ed & AI Tutoring Surge)",
+    "topEmployers": [
+      "IITs / IISc / Central Universities",
+      "Ashoka / Flame Univ",
+      "Stanford / MIT Labs",
+      "Khan Academy",
+      "PhysicsWallah"
+    ],
+    "skills": [
+      "Pedagogical Architecture",
+      "Grant Writing",
+      "Peer-Reviewed Publishing",
+      "Instructional Design",
+      "UGC-NET / PhD Research",
+      "Mentorship"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Deep Subject Mastery",
+        "duration": "6 Months",
+        "topics": [
+          "Undergraduate First-Principles Clarity",
+          "UGCNET / GATE Academic Track",
+          "Literature Review Analysis"
+        ]
+      },
+      {
+        "phase": "Phase 2: Research Methodology & Publications",
+        "duration": "6 Months",
+        "topics": [
+          "LaTeX & Scientific Writing",
+          "Empirical Statistical Testing",
+          "Co-Authoring Conference Papers"
+        ]
+      },
+      {
+        "phase": "Phase 3: Teaching & EdTech Curriculum Craft",
+        "duration": "4 Months",
+        "topics": [
+          "Bloom's Taxonomy Active Learning",
+          "Interactive Simulation Tools",
+          "Public Lecture Clarity"
+        ]
+      },
+      {
+        "phase": "Phase 4: PhD / Tenure-Track Fellowship",
+        "duration": "Ongoing",
+        "topics": [
+          "PMRF / JRF Fellowship Applications",
+          "Securing Independent Research Labs"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "how to become university professor ugc net pmrf edtech career",
+    "featuredVideos": [
+      {
+        "title": "University Professor, Research Scholar & EdTech Architect Complete 2026 Roadmap",
+        "query": "how to become university professor ugc net pmrf edtech career roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a University Professor, Research Scholar & EdTech Architect",
+        "query": "University Professor, Research Scholar & EdTech Architect day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Learning How to Learn & Pedagogy",
+        "platform": "Coursera / Deep Teaching",
+        "url": "https://www.coursera.org/learn/learning-how-to-learn",
+        "provider": "McMaster & UC San Diego",
+        "freeOption": true
+      },
+      {
+        "name": "Instructional Design Foundations",
+        "platform": "edX / Univ System Maryland",
+        "url": "https://www.edx.org/",
+        "provider": "USMx",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "University Grants Commission (UGC India)",
+        "url": "https://www.ugc.gov.in/",
+        "type": "National Apex",
+        "desc": "UGC-NET fellowships, university professorship norms, and grants."
+      },
+      {
+        "title": "Prime Minister's Research Fellows (PMRF)",
+        "url": "https://www.pmrf.in/",
+        "type": "Elite Fellowship",
+        "desc": "Premier doctoral grants empowering India's research faculty."
+      }
+    ],
+    "weights": {
+      "teaching": 10,
+      "communication": 9,
+      "logic": 9,
+      "leadership": 7,
+      "neuro_psych": 6
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Research-Heavy",
+      "Career-Stability"
+    ],
+    "degreePath": "Master's -> UGC-NET JRF / GATE -> PhD -> Assistant Professor",
+    "editorial": {
+      "dailyReality": "Sketching intuitive derivations on a seminar chalkboard at 9 AM, troubleshooting stalled doctoral experiments in afternoon lab huddles, and crafting grant proposals that open new subfields.",
+      "cognitiveDemands": "Patient intellectual clarity, relentless intellectual honesty, lifelong delight in mentoring young minds.",
+      "culturalImpact": "Compounds civilizational intellect exponentially — every visionary engineer, doctor, and judge was shaped by a remarkable teacher.",
+      "mastersLibrary": [
+        {
+          "title": "The Craft of Research",
+          "author": "Wayne C. Booth",
+          "desc": "Gold standard for asking deep questions and structuring scholarly proof."
+        },
+        {
+          "title": "The Courage to Teach",
+          "author": "Parker J. Palmer",
+          "desc": "Reflective meditation on the inner art of inspiring students."
+        }
+      ]
+    }
+  },
+  {
+    "id": "mobile_app_engineer",
+    "name": "Mobile Apps & Cross-Platform Architect (iOS / Android)",
+    "category": "Technology & AI",
+    "icon": "Smartphone",
+    "tagline": "Engineer offline-first UPI fintech, consumer & native mobile apps for billions",
+    "description": "Architects ultra-responsive native iOS (SwiftUI), Android (Kotlin Jetpack Compose), and React Native/Flutter mobile experiences handling hardware biometrics, offline queues, and 60fps animations.",
+    "averageSalaryInr": "₹8 - ₹36 LPA",
+    "averageSalaryUsd": "$105,000 - $185,000",
+    "growthRate": "22% (Mobile-First Economy)",
+    "topEmployers": [
+      "PhonePe",
+      "Swiggy",
+      "Apple",
+      "Google",
+      "Uber",
+      "CRED"
+    ],
+    "skills": [
+      "SwiftUI / Kotlin Compose",
+      "React Native / Flutter",
+      "SQLite Offline Sync",
+      "App Profiling & Crashlytics",
+      "OAuth Biometrics"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: UI Layout & State Fundamentals",
+        "duration": "3 Months",
+        "topics": [
+          "Kotlin / Swift Syntax",
+          "Flexbox & Declarative UI",
+          "Navigation Stacks"
+        ]
+      },
+      {
+        "phase": "Phase 2: API Networking & Local Storage",
+        "duration": "3 Months",
+        "topics": [
+          "REST & GraphQL Clients",
+          "Room / CoreData Persistence",
+          "Push Notifications"
+        ]
+      },
+      {
+        "phase": "Phase 3: Performance & Native Hardware",
+        "duration": "3 Months",
+        "topics": [
+          "60fps Frame Profiling",
+          "Camera, GPS & Biometrics",
+          "Deep Linking & App Store CI"
+        ]
+      },
+      {
+        "phase": "Phase 4: Published Store Apps",
+        "duration": "Ongoing",
+        "topics": [
+          "Ship 2 Production Apps on Play/App Store",
+          "Crash Telemetry & Monitoring"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "ios android mobile app developer roadmap kotlin swift flutter",
+    "featuredVideos": [
+      {
+        "title": "Mobile Apps & Cross-Platform Architect (iOS / Android) Complete 2026 Roadmap",
+        "query": "ios android mobile app developer roadmap kotlin swift flutter roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Mobile Apps & Cross-Platform Architect (iOS / Android)",
+        "query": "Mobile Apps & Cross-Platform Architect (iOS / Android) day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Meta iOS & Android Developer Certificate",
+        "platform": "Coursera / Meta",
+        "url": "https://www.coursera.org/professional-certificates/meta-ios-developer",
+        "provider": "Meta Engineering",
+        "freeOption": true
+      },
+      {
+        "name": "Android Basics with Kotlin",
+        "platform": "Google Developers Official",
+        "url": "https://developer.android.com/courses",
+        "provider": "Google Android Team",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Android Developers Official Docs",
+        "url": "https://developer.android.com/",
+        "type": "Platform Docs",
+        "desc": "Material Design, Jetpack Compose, and Android Play policies."
+      },
+      {
+        "title": "Apple Human Interface Guidelines",
+        "url": "https://developer.apple.com/design/",
+        "type": "Design Standard",
+        "desc": "iOS gesture ergonomics, haptic feedback, and typography."
+      }
+    ],
+    "weights": {
+      "technology": 10,
+      "creativity": 7,
+      "logic": 8,
+      "product_strategy": 7,
+      "building": 7
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Remote-Friendly",
+      "High-Growth"
+    ],
+    "degreePath": "B.Tech CS/IT, BCA/MCA, or Strong Published App Portfolio",
+    "editorial": {
+      "dailyReality": "Trimming dropped UI frames in Xcode Instruments, bulletproofing UPI offline retry queues for patchy rural 4G towers, and shipping updates to 50 million pocket screens.",
+      "cognitiveDemands": "Touch-gesture responsiveness intuition, careful battery/memory discipline, asynchronous concurrency clarity.",
+      "culturalImpact": "Puts banking, healthcare teleconsults, transit ticketing, and education directly into everyday citizens' pockets.",
+      "mastersLibrary": [
+        {
+          "title": "Kotlin in Action",
+          "author": "Dmitry Jemerov",
+          "desc": "Idiomatic modern engineering for Android and server concurrency."
+        },
+        {
+          "title": "iOS App Architecture",
+          "author": "René Cacheaux",
+          "desc": "Clean state isolation and testability on mobile."
+        }
+      ]
+    }
+  },
+  {
+    "id": "embedded_iot_firmware_engineer",
+    "name": "Embedded Systems & IoT Firmware Engineer",
+    "category": "Engineering & Manufacturing",
+    "icon": "Cpu",
+    "tagline": "Write bare-metal C/Rust firmware powering medical wearables, EVs & satellites",
+    "description": "Programs resource-constrained ARM Cortex microcontrollers, FreeRTOS real-time kernels, CAN automotive buses, and low-power BLE/LoRaWAN IoT edge sensors where every kilobyte matters.",
+    "averageSalaryInr": "₹7.5 - ₹30 LPA",
+    "averageSalaryUsd": "$92,000 - $165,000",
+    "growthRate": "24% (Connected Edge Hardware)",
+    "topEmployers": [
+      "Qualcomm",
+      "Texas Instruments",
+      "Bosch",
+      "Ather Energy",
+      "NXP Semiconductors",
+      "Garmin"
+    ],
+    "skills": [
+      "Bare-Metal C & Embedded Rust",
+      "ARM Cortex-M Architecture",
+      "FreeRTOS / Zephyr",
+      "SPI / I2C / UART / CAN",
+      "Oscilloscope Debug"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: C Pointers & Digital Hardware",
+        "duration": "3 Months",
+        "topics": [
+          "Bit Manipulation & Memory Maps",
+          "Digital Logic & Interrupts",
+          "GPIO & PWM Timers"
+        ]
+      },
+      {
+        "phase": "Phase 2: Serial Protocols & Microcontrollers",
+        "duration": "4 Months",
+        "topics": [
+          "STM32 / ESP32 Development",
+          "I2C, SPI & UART Bus Debugging",
+          "Logic Analyzer Mastery"
+        ]
+      },
+      {
+        "phase": "Phase 3: RTOS & Low-Power Connectivity",
+        "duration": "4 Months",
+        "topics": [
+          "FreeRTOS Tasks, Mutexes & ISRs",
+          "BLE / MQTT / CAN Bus",
+          "OTA Firmware Bootloaders"
+        ]
+      },
+      {
+        "phase": "Phase 4: Hardware-Software Capstone",
+        "duration": "Ongoing",
+        "topics": [
+          "Build Custom PCB Sensor Node",
+          "MISRA-C Automotive Safety Rules"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "embedded systems firmware engineer c rtos stm32 roadmap",
+    "featuredVideos": [
+      {
+        "title": "Embedded Systems & IoT Firmware Engineer Complete 2026 Roadmap",
+        "query": "embedded systems firmware engineer c rtos stm32 roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Embedded Systems & IoT Firmware Engineer",
+        "query": "Embedded Systems & IoT Firmware Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Introduction to Embedded Systems Architecture",
+        "platform": "Coursera / CU Boulder",
+        "url": "https://www.coursera.org/learn/embedded-software-hardware",
+        "provider": "University of Colorado Boulder",
+        "freeOption": true
+      },
+      {
+        "name": "Embedded Linux & RTOS Fundamentals",
+        "platform": "edX / Linux Foundation",
+        "url": "https://www.edx.org/",
+        "provider": "The Linux Foundation",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "FreeRTOS Real-Time Kernel Portal",
+        "url": "https://www.freertos.org/",
+        "type": "OS Standard",
+        "desc": "Documentation on deterministic scheduling and interrupt safety."
+      },
+      {
+        "title": "Wikipedia: Embedded System",
+        "url": "https://en.wikipedia.org/wiki/Embedded_system",
+        "type": "Encyclopedia",
+        "desc": "Firmware constraints, watchdogs, and real-time electronics."
+      }
+    ],
+    "weights": {
+      "electrical_vlsi": 10,
+      "technology": 8,
+      "mechanical_auto": 7,
+      "building": 9,
+      "logic": 9
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Tech ECE / EEE / Instrumentation",
+    "editorial": {
+      "dailyReality": "Hooking differential logic probes onto exposed STM32 circuit pins, hunting microsecond interrupt race conditions in FreeRTOS firmware, and bringing inert silicon to intelligent life.",
+      "cognitiveDemands": "Deep hardware-register literacy, patient low-level bitwise debugging, zero-memory-leak discipline.",
+      "culturalImpact": "Powers every pacemaker, ABS braking chip, smart electric meter, and satellite controller silently working without crashing.",
+      "mastersLibrary": [
+        {
+          "title": "Making Embedded Systems",
+          "author": "Elecia White",
+          "desc": "Witty, battle-tested wisdom on firmware architecture and drivers."
+        },
+        {
+          "title": "The C Programming Language",
+          "author": "Kernighan & Ritchie",
+          "desc": "Unmatched clarity on memory, pointers, and systems thinking."
+        }
+      ]
+    }
+  },
+  {
+    "id": "geologist_mining_petro_engineer",
+    "name": "Petroleum, Earth Resources & Critical Minerals Geologist",
+    "category": "Engineering & Manufacturing",
+    "icon": "Compass",
+    "tagline": "Explore rare-earth lithium reserves, geothermal reservoirs & subsurface energy",
+    "description": "Uses 3D seismic reflection imaging, geophysical well-logging, and geochemical modeling to safely locate critical lithium/cobalt EV minerals, deep geothermal steam, and strategic subterranean reservoirs.",
+    "averageSalaryInr": "₹9 - ₹35 LPA (+ Overseas Field Allowances)",
+    "averageSalaryUsd": "$95,000 - $185,000",
+    "growthRate": "16% (Critical EV Battery Minerals Rush)",
+    "topEmployers": [
+      "ONGC",
+      "Geological Survey of India (UPSC Geoscientist)",
+      "Schlumberger (SLB)",
+      "Vedanta",
+      "Coal India"
+    ],
+    "skills": [
+      "3D Seismic Interpretation",
+      "Well-Log Petrophysics",
+      "ArcGIS Subsurface Mapping",
+      "Geochemistry",
+      "Drilling Engineering"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Mineralogy & Structural Geology",
+        "duration": "4 Months",
+        "topics": [
+          "Plate Tectonics & Sedimentology",
+          "Structural Folds & Faults",
+          "Mineral Identification"
+        ]
+      },
+      {
+        "phase": "Phase 2: Geophysics & Well Logging",
+        "duration": "4 Months",
+        "topics": [
+          "Seismic Reflection Physics",
+          "Gamma/Resistivity Borehole Logs",
+          "Geothermal Gradients"
+        ]
+      },
+      {
+        "phase": "Phase 3: GIS, Reservoir Modeling & Lithium",
+        "duration": "4 Months",
+        "topics": [
+          "ArcGIS Pro Subsurface Modeling",
+          "Rare Earth & Lithium Brines",
+          "Groundwater Aquifer Protection"
+        ]
+      },
+      {
+        "phase": "Phase 4: UPSC Combined Geo-Scientist / GATE",
+        "duration": "Ongoing",
+        "topics": [
+          "GATE Geology & Geophysics",
+          "UPSC Geo-Scientist Class-1 Gazetted Track"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "geologist petroleum mining gate upsc geoscientist career",
+    "featuredVideos": [
+      {
+        "title": "Petroleum, Earth Resources & Critical Minerals Geologist Complete 2026 Roadmap",
+        "query": "geologist petroleum mining gate upsc geoscientist career roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Petroleum, Earth Resources & Critical Minerals Geologist",
+        "query": "Petroleum, Earth Resources & Critical Minerals Geologist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Oil & Gas Operations & Subsurface Markets",
+        "platform": "Coursera / Duke Univ",
+        "url": "https://www.coursera.org/",
+        "provider": "Duke University",
+        "freeOption": true
+      },
+      {
+        "name": "Earth Sciences & Geophysics",
+        "platform": "NPTEL / IIT Kharagpur & Roorkee",
+        "url": "https://nptel.ac.in/",
+        "provider": "IIT Earth Sciences",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Geological Survey of India (GSI)",
+        "url": "https://www.gsi.gov.in/",
+        "type": "National Apex",
+        "desc": "India's premier mineral exploration, lithium survey, and landslide agency."
+      },
+      {
+        "title": "USGS (US Geological Survey)",
+        "url": "https://www.usgs.gov/",
+        "type": "Global Standard",
+        "desc": "Earth science monitoring, mineral commodities, and seismic data."
+      }
+    ],
+    "weights": {
+      "chemical_materials": 9,
+      "nature": 9,
+      "civil_arch": 8,
+      "agriculture_forest": 7,
+      "government": 7,
+      "building": 8
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Government-Sector",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Tech Petroleum/Mining or M.Sc Applied Geology + GATE / UPSC Geo-Scientist",
+    "editorial": {
+      "dailyReality": "Trekking Himalayan or Deccan outcrops with a Brunton compass and core samples, then visualizing 4-kilometer deep seismic cross-sections on dual monitors to trace aquifers and lithium seams.",
+      "cognitiveDemands": "Deep geological time perspective, 3D subsurface deduction from indirect acoustic echoes, field resilience.",
+      "culturalImpact": "Secures the foundational copper, lithium, rare earths, and clean geothermal heat sustaining civilization.",
+      "mastersLibrary": [
+        {
+          "title": "Basin and Range / Annals of the Former World",
+          "author": "John McPhee",
+          "desc": "Pulitzer-winning prose illuminating North American geology."
+        },
+        {
+          "title": "Principles of Sedimentology and Stratigraphy",
+          "author": "Sam Boggs Jr.",
+          "desc": "Definitive academic foundation of subsurface basin layers."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fintech_product_payments_lead",
+    "name": "FinTech & Digital Banking Payments Architect",
+    "category": "Finance & Business",
+    "icon": "CreditCard",
+    "tagline": "Scale real-time UPI rails, CBDC currencies & inclusive credit scoring engines",
+    "description": "Combines payment network rails (NPCI/UPI/SWIFT), anti-money laundering (AML) fraud telemetry, credit underwriting math, and frictionless UX to move trillions transparently.",
+    "averageSalaryInr": "₹14 - ₹45 LPA",
+    "averageSalaryUsd": "$125,000 - $210,000",
+    "growthRate": "29% (Global Digital Rails)",
+    "topEmployers": [
+      "Razorpay",
+      "PhonePe",
+      "Stripe",
+      "Visa",
+      "NPCI",
+      "JPMorgan Chase"
+    ],
+    "skills": [
+      "UPI / ISO 8583 / SWIFT",
+      "Credit Risk Scoring",
+      "RBI KYC/AML Compliance",
+      "Double-Entry Ledgers",
+      "Fraud Anomaly ML"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Payment Rails & Settlement Accounting",
+        "duration": "3 Months",
+        "topics": [
+          "Acquirer, Issuer & Network Flows",
+          "Double-Entry Ledger Design",
+          "PCI-DSS Tokenization"
+        ]
+      },
+      {
+        "phase": "Phase 2: Credit Risk & Alternative Underwriting",
+        "duration": "3 Months",
+        "topics": [
+          "Account Aggregator Ecosystem",
+          "Default Probability Scoring",
+          "Fraud Velocity Rules"
+        ]
+      },
+      {
+        "phase": "Phase 3: Regulatory Guardrails & Scale",
+        "duration": "3 Months",
+        "topics": [
+          "RBI Payment Aggregator Norms",
+          "Idempotent API Retries",
+          "Cross-Border FX Settlement"
+        ]
+      },
+      {
+        "phase": "Phase 4: Fintech Product & Architecture",
+        "duration": "Ongoing",
+        "topics": [
+          "Launch Mock Payment Gateway Ledger",
+          "Fintech Regulatory Case Studies"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "fintech product manager payments architecture upi stripe roadmap",
+    "featuredVideos": [
+      {
+        "title": "FinTech & Digital Banking Payments Architect Complete 2026 Roadmap",
+        "query": "fintech product manager payments architecture upi stripe roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a FinTech & Digital Banking Payments Architect",
+        "query": "FinTech & Digital Banking Payments Architect day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "FinTech: Foundations & Applications",
+        "platform": "Coursera / Wharton",
+        "url": "https://www.coursera.org/specializations/wharton-fintech",
+        "provider": "Wharton University of Pennsylvania",
+        "freeOption": true
+      },
+      {
+        "name": "Financial Technology & Payments",
+        "platform": "edX / HKU",
+        "url": "https://www.edx.org/",
+        "provider": "University of Hong Kong",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "NPCI (National Payments Corporation of India)",
+        "url": "https://www.npci.org.in/",
+        "type": "Payment Apex",
+        "desc": "Architecture guidelines for UPI, RuPay, and real-time clearing."
+      },
+      {
+        "title": "BIS (Bank for International Settlements)",
+        "url": "https://www.bis.org/",
+        "type": "Global Bank Apex",
+        "desc": "International CBDC research and cross-border retail rails."
+      }
+    ],
+    "weights": {
+      "finance": 9,
+      "product_strategy": 10,
+      "technology": 8,
+      "public_finance_govt": 7,
+      "logic": 8
+    },
+    "workStyle": [
+      "Private-Sector",
+      "High-Growth",
+      "Remote-Friendly"
+    ],
+    "degreePath": "B.Tech / Economics / MBA + Fintech & Banking Specialization",
+    "editorial": {
+      "dailyReality": "Tracing millisecond timeout exceptions across interbank NPCI clearing bridges, tuning real-time fraud thresholds so genuine merchants never see false declines.",
+      "cognitiveDemands": "Audit-grade double-entry ledger rigor, rapid fraud adversary intuition, balanced regulatory diplomacy.",
+      "culturalImpact": "Brings instant credit, savings, and zero-fee commerce to unbanked street vendors and global enterprises alike.",
+      "mastersLibrary": [
+        {
+          "title": "The Anatomy of the Swipe",
+          "author": "Ahmed Siddiqui",
+          "desc": "Clear insider breakdown of card networks, clearing, and banking APIs."
+        },
+        {
+          "title": "Bank 4.0",
+          "author": "Brett King",
+          "desc": "How banking transitioned from physical branches to embedded invisible code."
+        }
+      ]
+    }
+  },
+  {
+    "id": "public_health_epidemiologist",
+    "name": "Public Health Epidemiologist & Biostatistician",
+    "category": "Healthcare & Life Sciences",
+    "icon": "Activity",
+    "tagline": "Track infectious disease vectors, design WHO vaccination policy & biostatistics",
+    "description": "Uses disease modeling (SIR curves), clinical cohort statistics, environmental sanitation telemetry, and health policy to stop outbreaks early and extend population-wide human longevity.",
+    "averageSalaryInr": "₹7 - ₹25 LPA (+ UN/WHO International Bands)",
+    "averageSalaryUsd": "$80,000 - $155,000",
+    "growthRate": "25% (Global Health Security)",
+    "topEmployers": [
+      "World Health Organization (WHO)",
+      "ICMR India",
+      "CDC",
+      "Gates Foundation",
+      "Public Health Foundation"
+    ],
+    "skills": [
+      "Epidemiological Modeling",
+      "Biostatistics (R / SAS)",
+      "Clinical Outbreak Tracing",
+      "Vaccine Economics",
+      "Public Health Policy"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Biostatistics & Study Design",
+        "duration": "4 Months",
+        "topics": [
+          "Odds Ratios & Survival Curves",
+          "Cohort vs Case-Control Studies",
+          "Confidence Intervals"
+        ]
+      },
+      {
+        "phase": "Phase 2: Infectious Disease Dynamics",
+        "duration": "4 Months",
+        "topics": [
+          "R0 Reproduction Modeling",
+          "Contact Tracing Architecture",
+          "Antimicrobial Resistance"
+        ]
+      },
+      {
+        "phase": "Phase 3: Field Analytics & Policy",
+        "duration": "4 Months",
+        "topics": [
+          "Spatial Disease GIS Mapping",
+          "ICMR / WHO Surveillance Systems",
+          "Maternal & Nutrition Programs"
+        ]
+      },
+      {
+        "phase": "Phase 4: MPH / Field Fellowship",
+        "duration": "Ongoing",
+        "topics": [
+          "Master of Public Health (TISS / Johns Hopkins)",
+          "EIS Epidemic Intelligence Track"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "public health epidemiologist biostatistician who icmr career",
+    "featuredVideos": [
+      {
+        "title": "Public Health Epidemiologist & Biostatistician Complete 2026 Roadmap",
+        "query": "public health epidemiologist biostatistician who icmr career roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Public Health Epidemiologist & Biostatistician",
+        "query": "Public Health Epidemiologist & Biostatistician day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Epidemiology in Public Health Practice",
+        "platform": "Coursera / Johns Hopkins",
+        "url": "https://www.coursera.org/specializations/epidemiology",
+        "provider": "Johns Hopkins Bloomberg School",
+        "freeOption": true
+      },
+      {
+        "name": "Data Science & Biostatistics in R",
+        "platform": "edX / HarvardX",
+        "url": "https://www.edx.org/",
+        "provider": "Harvard University",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "Indian Council of Medical Research (ICMR)",
+        "url": "https://www.icmr.gov.in/",
+        "type": "National Apex",
+        "desc": "Biomedical research guidelines, clinical epidemiology, and surveillance."
+      },
+      {
+        "title": "World Health Organization (WHO Data)",
+        "url": "https://www.who.int/",
+        "type": "UN Health Apex",
+        "desc": "Global disease incidence telemetry and pandemic preparedness frameworks."
+      }
+    ],
+    "weights": {
+      "medical": 9,
+      "biotech_genomics": 8,
+      "government": 8,
+      "quant_actuarial": 6,
+      "logic": 8,
+      "teaching": 7
+    },
+    "workStyle": [
+      "Healthcare",
+      "Government-Sector",
+      "Research-Heavy",
+      "Global-Mobility"
+    ],
+    "degreePath": "MBBS / B.Sc Life Sciences / Statistics + MPH (Master of Public Health)",
+    "editorial": {
+      "dailyReality": "Mapping anomalous fever clusters across regional clinics in R before dawn, auditing vaccine cold-chain integrity, and briefing Health Ministries with calm statistical certainty.",
+      "cognitiveDemands": "Statistical skepticism against confounding variables, rapid population-level triage ethics.",
+      "culturalImpact": "Saves millions of anonymous lives silently through clean sanitation, vaccination architecture, and early containment.",
+      "mastersLibrary": [
+        {
+          "title": "The Ghost Map",
+          "author": "Steven Johnson",
+          "desc": "John Snow's forensic mapping of cholera that invented modern epidemiology."
+        },
+        {
+          "title": "Epidemiology",
+          "author": "Leon Gordis",
+          "desc": "Celebrated, lucid foundation of clinical and population statistics."
+        }
+      ]
+    }
+  },
+  {
+    "id": "animation_vfx_technical_director",
+    "name": "3D Animation, VFX & Simulation Technical Director",
+    "category": "Design & Creative",
+    "icon": "Film",
+    "tagline": "Engineer Pixar-grade fluid/cloth physics, CGI compositing & Hollywood visual effects",
+    "description": "Uses Houdini procedural VFX, Maya character rigging, photorealistic raytraced lighting, and Nuke multi-pass compositing to craft seamless CGI worlds for cinema and streaming series.",
+    "averageSalaryInr": "₹7 - ₹32 LPA",
+    "averageSalaryUsd": "$85,000 - $168,000",
+    "growthRate": "21% (Streaming & Virtual Production)",
+    "topEmployers": [
+      "DNEG",
+      "Framestore",
+      "ILM",
+      "Pixar",
+      "Red Chillies VFX",
+      "Technicolor"
+    ],
+    "skills": [
+      "SideFX Houdini",
+      "Autodesk Maya / Blender",
+      "Nuke Compositing",
+      "VEX / Python Shading",
+      "USD Pipelines",
+      "Color Grading"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: 12 Principles & Camera Lighting",
+        "duration": "3 Months",
+        "topics": [
+          "Timing, Squash & Weight Physics",
+          "Three-Point & PBR Lighting",
+          "Blender / Maya Fundamentals"
+        ]
+      },
+      {
+        "phase": "Phase 2: Procedural Houdini & Rigging",
+        "duration": "4 Months",
+        "topics": [
+          "Pyro Fire, Water & Destruction",
+          "Skeletal Inverse Kinematics",
+          "Procedural VEX Math"
+        ]
+      },
+      {
+        "phase": "Phase 3: Compositing & Virtual Sets",
+        "duration": "4 Months",
+        "topics": [
+          "Nuke Node-Based Keying & Tracking",
+          "ACES Filmic Color Pipeline",
+          "Unreal LED Stage Volumes"
+        ]
+      },
+      {
+        "phase": "Phase 4: Studio Showreel Engineering",
+        "duration": "Ongoing",
+        "topics": [
+          "90-Second Bespoke VFX Showreel",
+          "ShotGrid Production Discipline"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "vfx technical director houdini maya animation career roadmap",
+    "featuredVideos": [
+      {
+        "title": "3D Animation, VFX & Simulation Technical Director Complete 2026 Roadmap",
+        "query": "vfx technical director houdini maya animation career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a 3D Animation, VFX & Simulation Technical Director",
+        "query": "3D Animation, VFX & Simulation Technical Director day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Computer Graphics & Raytracing Physics",
+        "platform": "edX / UC San Diego",
+        "url": "https://www.edx.org/",
+        "provider": "UC San Diego",
+        "freeOption": true
+      },
+      {
+        "name": "Pixar in a Box (Storytelling, Rigging & Lighting)",
+        "platform": "Khan Academy / Pixar",
+        "url": "https://www.khanacademy.org/computing/pixar",
+        "provider": "Pixar Animation Studios",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "VES (Visual Effects Society)",
+        "url": "https://www.vesglobal.org/",
+        "type": "Industry Guild",
+        "desc": "Global standards, color pipelines, and technical breakdowns."
+      },
+      {
+        "title": "Academy Color Encoding System (ACES)",
+        "url": "https://www.oscars.org/",
+        "type": "Cinema Standard",
+        "desc": "Hollywood standard color management across VFX workflows."
+      }
+    ],
+    "weights": {
+      "film_audio": 10,
+      "spatial_gaming": 9,
+      "creativity": 10,
+      "technology": 7,
+      "logic": 7
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Global-Mobility",
+      "Remote-Friendly"
+    ],
+    "degreePath": "B.Sc / B.Des Animation & VFX or B.Tech CS Graphics Showreel",
+    "editorial": {
+      "dailyReality": "Tuning Navier-Stokes fluid viscosity expressions in Houdini for oceanic storm shots, troubleshooting volumetric raytracing noise on render farms, and matching real cinema lens grain seamlessly.",
+      "cognitiveDemands": "Mathematical shader precision blended with a painter's eye for reflected light and natural weight.",
+      "culturalImpact": "Builds visual worlds of awe and wonder that elevate cinema storytelling beyond physical camera limits.",
+      "mastersLibrary": [
+        {
+          "title": "The Animator's Survival Kit",
+          "author": "Richard Williams",
+          "desc": "The undisputed bible of motion timing, arcs, and believability."
+        },
+        {
+          "title": "Creativity, Inc.",
+          "author": "Ed Catmull",
+          "desc": "Pixar co-founder on uniting computer scientists and artists."
+        }
+      ]
+    }
+  },
+  {
+    "id": "international_tax_mergers_cpa",
+    "name": "Global Corporate Tax, Transfer Pricing & Valuation Specialist",
+    "category": "Finance & Business",
+    "icon": "Scale",
+    "tagline": "Structure cross-border M&A tax treaties, Big-4 valuation & OECD compliance",
+    "description": "Advises multinational corporations on cross-border intellectual property pricing, OECD Pillar-Two global minimum taxes, merger tax neutrality, and corporate restructuring across jurisdictions.",
+    "averageSalaryInr": "₹11 - ₹38 LPA",
+    "averageSalaryUsd": "$100,000 - $195,000",
+    "growthRate": "19% (Cross-Border M&A Complexity)",
+    "topEmployers": [
+      "Deloitte",
+      "PwC",
+      "EY",
+      "KPMG",
+      "BDO",
+      "Baker McKenzie"
+    ],
+    "skills": [
+      "DTAA Tax Treaties",
+      "Transfer Pricing Benchmarks",
+      "OECD BEPS 2.0",
+      "M&A Deal Structuring",
+      "DCF Corporate Valuation"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Accounting & Domestic Tax Law",
+        "duration": "4 Months",
+        "topics": [
+          "Corporate Income Tax Statutes",
+          "GST & Customs Valuation",
+          "Deferred Tax Accounting"
+        ]
+      },
+      {
+        "phase": "Phase 2: Cross-Border Treaties (DTAA)",
+        "duration": "4 Months",
+        "topics": [
+          "Permanent Establishment Rules",
+          "Withholding Taxes on IP Royalties",
+          "Capital Gains Treaty Relief"
+        ]
+      },
+      {
+        "phase": "Phase 3: Transfer Pricing & Restructuring",
+        "duration": "4 Months",
+        "topics": [
+          "Arm's-Length Benchmarking Studies",
+          "Demergers & Slump Sales",
+          "OECD Pillar Two Calculations"
+        ]
+      },
+      {
+        "phase": "Phase 4: Big-4 Tax Advisory Practice",
+        "duration": "Ongoing",
+        "topics": [
+          "CA / ACCA / CFA or LL.B Specialization",
+          "Advance Pricing Agreement (APA) Files"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "international tax transfer pricing career big4 ca roadmap",
+    "featuredVideos": [
+      {
+        "title": "Global Corporate Tax, Transfer Pricing & Valuation Specialist Complete 2026 Roadmap",
+        "query": "international tax transfer pricing career big4 ca roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Global Corporate Tax, Transfer Pricing & Valuation Specialist",
+        "query": "Global Corporate Tax, Transfer Pricing & Valuation Specialist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Rethinking International Tax Law",
+        "platform": "Coursera / Leiden Univ",
+        "url": "https://www.coursera.org/learn/international-tax-law",
+        "provider": "Leiden University",
+        "freeOption": true
+      },
+      {
+        "name": "Corporate Valuation & Financial Statement",
+        "platform": "NYU Stern / Damodaran",
+        "url": "https://pages.stern.nyu.edu/~adamodar/",
+        "provider": "Prof. Aswath Damodaran",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "OECD Tax Base Erosion (BEPS) Portal",
+        "url": "https://www.oecd.org/tax/",
+        "type": "Global Standard",
+        "desc": "International cross-border transfer pricing & treaty architecture."
+      },
+      {
+        "title": "ICAI International Taxation Committee",
+        "url": "https://www.icai.org/",
+        "type": "Statutory Body",
+        "desc": "Indian Chartered Accountancy frameworks on global tax compliance."
+      }
+    ],
+    "weights": {
+      "accounting_audit": 10,
+      "law_judiciary": 8,
+      "finance": 8,
+      "public_finance_govt": 7,
+      "logic": 8
+    },
+    "workStyle": [
+      "Private-Sector",
+      "Global-Mobility",
+      "Career-Stability"
+    ],
+    "degreePath": "CA / CPA / ACCA / Integrated Tax LL.B",
+    "editorial": {
+      "dailyReality": "Drafting legal-economic benchmarking defenses for Fortune 500 software royalty flows between Bengaluru R&D labs and Dublin headquarters before international tax tribunals.",
+      "cognitiveDemands": "Dense statutory cross-referencing combined with quantitative intercompany comparability analysis.",
+      "culturalImpact": "Facilitates lawful global foreign direct investment while upholding sovereign tax fairness.",
+      "mastersLibrary": [
+        {
+          "title": "Damodaran on Valuation",
+          "author": "Aswath Damodaran",
+          "desc": "Master guide to corporate pricing across international jurisdictions."
+        },
+        {
+          "title": "OECD Transfer Pricing Guidelines",
+          "author": "OECD Press",
+          "desc": "The canonical rulebook governing intercompany global pricing."
+        }
+      ]
+    }
+  },
+  {
+    "id": "aerospace_propulsion_thermo_engineer",
+    "name": "Jet Propulsion & Rocket Cryogenic Engine Engineer",
+    "category": "Aviation & Aerospace",
+    "icon": "Flame",
+    "tagline": "Design reusable methalox rocket engines, scramjets & supersonic turbine blades",
+    "description": "Specializes in high-temperature turbopump fluid dynamics, regenerative cooling channels, supersonic combustion ramjets, and cryogenic hydrogen/methane thrusters for reusable space launchers.",
+    "averageSalaryInr": "₹10 - ₹34 LPA",
+    "averageSalaryUsd": "$105,000 - $180,000",
+    "growthRate": "27% (Private Reusable Space Race)",
+    "topEmployers": [
+      "Skyroot Aerospace",
+      "Agnikul Cosmos",
+      "ISRO LPSC",
+      "GE Aerospace",
+      "Pratt & Whitney",
+      "Blue Origin"
+    ],
+    "skills": [
+      "Compressible Gas Dynamics",
+      "Cryogenic Turbopumps",
+      "ANSYS Fluent Supersonic CFD",
+      "3D-Printed Inconel Alloys",
+      "Test Stand Telemetry"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Thermodynamics & Compressible Flow",
+        "duration": "4 Months",
+        "topics": [
+          "Gas Dynamics & Shock Waves",
+          "Brayton Jet Cycle Efficiency",
+          "De Laval Nozzle Mechanics"
+        ]
+      },
+      {
+        "phase": "Phase 2: Combustion & Cryogenics",
+        "duration": "4 Months",
+        "topics": [
+          "LOX / Methane Injector Design",
+          "Cryogenic Thermal Shock",
+          "Turbopump Cavitation Math"
+        ]
+      },
+      {
+        "phase": "Phase 3: Additive Alloys & Hot-Fire Testing",
+        "duration": "4 Months",
+        "topics": [
+          "SLM 3D Printed Superalloys",
+          "Regenerative Cooling CFD",
+          "Static Test Stand Sensors"
+        ]
+      },
+      {
+        "phase": "Phase 4: Rocket Startup / Agency Track",
+        "duration": "Ongoing",
+        "topics": [
+          "GATE Aerospace Prep",
+          "University Liquid Rocketry Projects"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "rocket propulsion engineer aerodynamic cfd career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Jet Propulsion & Rocket Cryogenic Engine Engineer Complete 2026 Roadmap",
+        "query": "rocket propulsion engineer aerodynamic cfd career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Jet Propulsion & Rocket Cryogenic Engine Engineer",
+        "query": "Jet Propulsion & Rocket Cryogenic Engine Engineer day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Rocket Propulsion & Jet Engine Basics",
+        "platform": "MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/courses/aeronautics-and-astronautics/",
+        "provider": "MIT AeroAstro Dept",
+        "freeOption": true
+      },
+      {
+        "name": "Gas Dynamics & Rocket Propulsion",
+        "platform": "NPTEL / IIT Madras & Kanpur",
+        "url": "https://nptel.ac.in/",
+        "provider": "IIT Aerospace Faculty",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "NASA Glenn Beginner's Guide to Propulsion",
+        "url": "https://www.grc.nasa.gov/www/k-12/airplane/",
+        "type": "Physics Reference",
+        "desc": "Complete mathematical derivations of nozzle thrust and jet cycles."
+      },
+      {
+        "title": "IN-SPACe (Indian National Space Promotion)",
+        "url": "https://www.inspace.gov.in/",
+        "type": "Space Regulator",
+        "desc": "Private launch licensing and static testpad access in India."
+      }
+    ],
+    "weights": {
+      "space_astro": 10,
+      "mechanical_auto": 10,
+      "Avation": 8,
+      "chemical_materials": 7,
+      "building": 9
+    },
+    "workStyle": [
+      "Core-Engineering",
+      "Private-Sector",
+      "Government-Sector",
+      "High-Growth"
+    ],
+    "degreePath": "B.Tech Aerospace / Mechanical Engineering",
+    "editorial": {
+      "dailyReality": "Examining high-speed shockwave Schlieren cameras during a 60-second liquid methane engine hot-fire test before inspecting Inconel combustion liner thermal fatigue.",
+      "cognitiveDemands": "Shock-wave gas dynamics clarity, zero-compromise seal and valve metallurgy, love for extreme physics.",
+      "culturalImpact": "Slashes the cost of putting humanity, telescopes, and clean solar arrays into orbit by tenfold.",
+      "mastersLibrary": [
+        {
+          "title": "Rocket Propulsion Elements",
+          "author": "George P. Sutton",
+          "desc": "The undisputed global engineering bible of rocket thrusters."
+        },
+        {
+          "title": "Ignition!",
+          "author": "John D. Clark",
+          "desc": "Thrilling, hilarious true history of volatile liquid rocket propellants."
+        }
+      ]
+    }
+  },
+  {
+    "id": "bioinformatics_computational_biologist",
+    "name": "Bioinformatics & Computational Genomics Scientist",
+    "category": "Healthcare & Life Sciences",
+    "icon": "Dna",
+    "tagline": "Crack genome sequences & AlphaFold protein folding with Python & ML",
+    "description": "Unites molecular genetics, high-throughput RNA sequencing pipelines, AlphaFold structural protein folding, and cloud machine learning to decode rare hereditary disorders and precision oncology therapies.",
+    "averageSalaryInr": "₹9 - ₹32 LPA",
+    "averageSalaryUsd": "$98,000 - $172,000",
+    "growthRate": "28% (AI Biology Frontier)",
+    "topEmployers": [
+      "Illumina",
+      "DeepMind Isomorphic",
+      "Strand Life Sciences",
+      "CSIR IGIB",
+      "Roche"
+    ],
+    "skills": [
+      "Python Biopython & R",
+      "RNA-Seq Variant Calling",
+      "AlphaFold Protein Folding",
+      "CRISPR Off-Target Algorithms",
+      "Cloud Nextflow Pipelines"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Genetics + Python Algorithms",
+        "duration": "4 Months",
+        "topics": [
+          "Central Dogma & Sequencing Reads",
+          "Python Dictionaries & String Algorithms",
+          "Dynamic Programming Alignment"
+        ]
+      },
+      {
+        "phase": "Phase 2: Genomic Pipelines & Statistics",
+        "duration": "4 Months",
+        "topics": [
+          "FASTQ Quality & BWA Alignment",
+          "Differential Gene Expression (R)",
+          "GWAS Population Genetics"
+        ]
+      },
+      {
+        "phase": "Phase 3: AI Structural Biology",
+        "duration": "4 Months",
+        "topics": [
+          "Protein Folding (AlphaFold2/3)",
+          "Single-Cell RNA Sequencing",
+          "Nextflow Scalable Pipelines"
+        ]
+      },
+      {
+        "phase": "Phase 4: Genomics Portfolio & Labs",
+        "duration": "Ongoing",
+        "topics": [
+          "Analyze Open TCGA Cancer Datasets",
+          "M.Sc Bioinformatics / CSIR Track"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "bioinformatics computational biology genomics career roadmap python",
+    "featuredVideos": [
+      {
+        "title": "Bioinformatics & Computational Genomics Scientist Complete 2026 Roadmap",
+        "query": "bioinformatics computational biology genomics career roadmap python roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Bioinformatics & Computational Genomics Scientist",
+        "query": "Bioinformatics & Computational Genomics Scientist day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "Genomic Data Science Specialization",
+        "platform": "Coursera / Johns Hopkins",
+        "url": "https://www.coursera.org/specializations/genomic-data-science",
+        "provider": "Johns Hopkins University",
+        "freeOption": true
+      },
+      {
+        "name": "Bioinformatics Algorithms (Rosalind)",
+        "platform": "Coursera / UC San Diego",
+        "url": "https://www.coursera.org/specializations/bioinformatics",
+        "provider": "UC San Diego",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "NCBI (National Center for Biotechnology Info)",
+        "url": "https://www.ncbi.nlm.nih.gov/",
+        "type": "Global Genome Bank",
+        "desc": "GenBank, PubMed, and BLAST sequence alignment tools."
+      },
+      {
+        "title": "European Bioinformatics Institute (EMBL-EBI)",
+        "url": "https://www.ebi.ac.uk/",
+        "type": "Research Apex",
+        "desc": "Ensembl genomes, AlphaFold DB, and free computational biology courses."
+      }
+    ],
+    "weights": {
+      "biotech_genomics": 10,
+      "Ai": 8,
+      "technology": 8,
+      "logic": 9,
+      "medical": 7
+    },
+    "workStyle": [
+      "Research-Heavy",
+      "Remote-Friendly",
+      "Global-Mobility",
+      "High-Growth"
+    ],
+    "degreePath": "B.Tech Biotech/CS or M.Sc Bioinformatics / Computational Biology",
+    "editorial": {
+      "dailyReality": "Querying terabyte genomic BAM files on cloud clusters to spot somatic driver mutations, then modeling 3D protein pocket binding topologies in Python.",
+      "cognitiveDemands": "Fluency between biological ambiguity and strict algorithmic time complexity.",
+      "culturalImpact": "Turns DNA code from incomprehensible chemical mystery into searchable software for curing inherited illness.",
+      "mastersLibrary": [
+        {
+          "title": "Bioinformatics Algorithms",
+          "author": "Phillip Compeau & Pavel Pevzner",
+          "desc": "Engaging algorithmic journey cracking genomic assembly and phylogeny."
+        },
+        {
+          "title": "The Code Breaker",
+          "author": "Walter Isaacson",
+          "desc": "Jennifer Doudna, CRISPR gene editing, and future bio-ethics."
+        }
+      ]
+    }
+  },
+  {
+    "id": "urban_transport_mobility_planner",
+    "name": "Smart City, Urban Transit & Sustainable Mobility Planner",
+    "category": "Engineering & Green Tech",
+    "icon": "Train",
+    "tagline": "Design zero-congestion metro rails, walkable neighborhoods & EV city transit grids",
+    "description": "Uses transport demand simulations, GIS zoning analytics, Transit-Oriented Development (TOD), and urban economics to rescue overcrowded megacities through rapid rail, cycling corridors, and green micro-climates.",
+    "averageSalaryInr": "₹7 - ₹24 LPA",
+    "averageSalaryUsd": "$78,000 - $138,000",
+    "growthRate": "20% (Smart Cities & Metro Expansions)",
+    "topEmployers": [
+      "DMRC / Metro Rail Corporations",
+      "NIUA India",
+      "WRI Ross Center",
+      "AECOM",
+      "Arup",
+      "UN-Habitat"
+    ],
+    "skills": [
+      "ArcGIS / QGIS Mapping",
+      "PTV Vissim Traffic Modeling",
+      "Transit-Oriented Zoning",
+      "Urban Economics",
+      "EV Bus Fleet Routing"
+    ],
+    "roadmap": [
+      {
+        "phase": "Phase 1: Urban Systems & GIS Craft",
+        "duration": "4 Months",
+        "topics": [
+          "Land-Use Transport Interaction",
+          "QGIS Geospatial Buffer Analysis",
+          "Census Demographics"
+        ]
+      },
+      {
+        "phase": "Phase 2: Transit & Traffic Simulation",
+        "duration": "4 Months",
+        "topics": [
+          "Metro Line Headway Modeling",
+          "Intersection Timing & Pedestrian Safety",
+          "BRT Bus Corridors"
+        ]
+      },
+      {
+        "phase": "Phase 3: Climate-Resilient City Codes",
+        "duration": "4 Months",
+        "topics": [
+          "Sponge City Flood Drainage",
+          "Urban Heat Island Cooling",
+          "Affordable Housing Density"
+        ]
+      },
+      {
+        "phase": "Phase 4: SPA / CEPT Urban Planning Track",
+        "duration": "Ongoing",
+        "topics": [
+          "GATE AR/Planning -> M.Plan (SPA/CEPT)",
+          "City Masterplan Consultancy"
+        ]
+      }
+    ],
+    "youtubeSearchQuery": "urban planning transportation engineer smart city career roadmap",
+    "featuredVideos": [
+      {
+        "title": "Smart City, Urban Transit & Sustainable Mobility Planner Complete 2026 Roadmap",
+        "query": "urban planning transportation engineer smart city career roadmap roadmap",
+        "embedId": null
+      },
+      {
+        "title": "Inside the Daily Work of a Smart City, Urban Transit & Sustainable Mobility Planner",
+        "query": "Smart City, Urban Transit & Sustainable Mobility Planner day in the life career",
+        "embedId": null
+      }
+    ],
+    "courses": [
+      {
+        "name": "CitiesX: The Past, Present & Future of Urban Life",
+        "platform": "edX / HarvardX",
+        "url": "https://www.edx.org/",
+        "provider": "Harvard University",
+        "freeOption": true
+      },
+      {
+        "name": "Geographic Information Systems (GIS)",
+        "platform": "Coursera / UC Davis",
+        "url": "https://www.coursera.org/specializations/gis",
+        "provider": "UC Davis",
+        "freeOption": true
+      }
+    ],
+    "knowledge": [
+      {
+        "title": "National Institute of Urban Affairs (NIUA)",
+        "url": "https://www.niua.org/",
+        "type": "National Apex",
+        "desc": "India's smart cities policy, metro TOD guidelines, and urban climate data."
+      },
+      {
+        "title": "ITDP (Institute for Transportation & Dev Policy)",
+        "url": "https://www.itdp.org/",
+        "type": "Global Authority",
+        "desc": "Gold standards for BRT transit, walkable streets, and cycling lanes."
+      }
+    ],
+    "weights": {
+      "civil_arch": 10,
+      "nature": 8,
+      "government": 7,
+      "drones_mobility": 7,
+      "creativity": 7
+    },
+    "workStyle": [
+      "Government-Sector",
+      "Core-Engineering",
+      "Global-Mobility"
+    ],
+    "degreePath": "B.Plan / B.Arch / B.Tech Civil + Master of Urban/Transport Planning (SPA/CEPT)",
+    "editorial": {
+      "dailyReality": "Overlaying commuter origin-destination telecom heatmaps over GIS city blocks, redesigning chaotic intersections into safe protected pedestrian plazas around bustling metro stations.",
+      "cognitiveDemands": "Empathy for daily commuters, spatial geometry literacy, diplomatic skill aligning municipalities and citizens.",
+      "culturalImpact": "Gives millions back hours of daily life freed from gridlock while slashing urban smog and heatwaves.",
+      "mastersLibrary": [
+        {
+          "title": "The Death and Life of Great American Cities",
+          "author": "Jane Jacobs",
+          "desc": "Revolutionary manifesto celebrating human-scale walkable streets."
+        },
+        {
+          "title": "Walkable City",
+          "author": "Jeff Speck",
+          "desc": "Pragmatic urban toolkit restoring vibrant public civic plazas."
+        }
+      ]
     }
   }
 ];

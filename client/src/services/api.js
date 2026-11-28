@@ -343,49 +343,127 @@ export const api = {
   }
 };
 
-// Fallback algorithm run inside browser if backend is not started
+// Intelligent Domain-Gated Contrastive Scoring Fallback (Matches Server Algorithm 1:1)
+const CORE_TEMPERAMENT_KEYS = new Set(['logic', 'building', 'communication', 'leadership']);
+
 function calculateLocalAssessment(scores) {
+  const safeScores = {};
+  Object.entries(scores || {}).forEach(([k, v]) => {
+    const num = Number(v);
+    if (!isNaN(num)) {
+      safeScores[k.toLowerCase()] = Math.max(1, Math.min(10, num));
+    }
+  });
+
+  const getVal = (key) => {
+    const lower = key.toLowerCase();
+    if (safeScores[lower] !== undefined) return safeScores[lower];
+    if ((lower === 'law_judiciary' || lower === 'public_finance_govt') && safeScores['administration'] !== undefined) {
+      return safeScores['administration'];
+    }
+    if (lower === 'neuro_psych' && safeScores['helping'] !== undefined) {
+      return safeScores['helping'];
+    }
+    return 3; // Neutral baseline so untouched dimensions never pollute results
+  };
+
+  let peakIndustryInterest = 3;
+  Object.entries(safeScores).forEach(([k, val]) => {
+    if (!CORE_TEMPERAMENT_KEYS.has(k) && val > peakIndustryInterest) {
+      peakIndustryInterest = val;
+    }
+  });
+
   const recommendations = careersData
     .map((career) => {
-      let earnedScore = 0;
-      let maxPossibleScore = 0;
+      const weights = career.weights || {};
+      const entries = Object.entries(weights);
 
-      Object.keys(career.weights || {}).forEach((weightKey) => {
-        const userScore = scores[weightKey] !== undefined ? scores[weightKey] : 5;
-        const weight = career.weights[weightKey];
-        earnedScore += userScore * weight;
-        maxPossibleScore += 10 * weight;
+      if (entries.length === 0) {
+        return { ...career, matchScore: 40 };
+      }
+
+      let earnedWeighted = 0;
+      let maxWeighted = 0;
+      const industryPairs = [];
+
+      entries.forEach(([key, rawW]) => {
+        const w = Number(rawW) || 1;
+        const u = getVal(key);
+        earnedWeighted += u * w;
+        maxWeighted += 10 * w;
+        if (!CORE_TEMPERAMENT_KEYS.has(key.toLowerCase())) {
+          industryPairs.push({ key, w, u });
+        }
       });
 
-      const matchPercentage =
-        maxPossibleScore > 0 ? Math.round((earnedScore / maxPossibleScore) * 100) : 0;
+      const weightedBase = maxWeighted > 0 ? earnedWeighted / maxWeighted : 0.4;
+      const anchors = industryPairs.length > 0 ? industryPairs : entries.map(([key, rawW]) => ({ key, w: Number(rawW) || 1, u: getVal(key) }));
+      const topW = Math.max(...anchors.map((a) => a.w));
+      const definingAnchors = anchors.filter((a) => a.w >= Math.max(9, topW - 1));
+
+      let anchorWeightedSum = 0;
+      let anchorWeightTotal = 0;
+      let anchorTopRating = 1;
+
+      definingAnchors.forEach((a) => {
+        anchorWeightedSum += a.u * a.w;
+        anchorWeightTotal += a.w;
+        if (a.u > anchorTopRating) anchorTopRating = a.u;
+      });
+
+      const anchorAvg = anchorWeightTotal > 0 ? anchorWeightedSum / anchorWeightTotal : 5;
+      const anchorTopNorm = Math.max(0, (anchorTopRating - 1) / 9);
+      const anchorAvgNorm = Math.max(0, (anchorAvg - 1) / 9);
+      const effectiveAnchor = anchorTopNorm * 0.65 + anchorAvgNorm * 0.35;
+
+      const isMismatchedDomain =
+        peakIndustryInterest >= 6 && anchorTopRating < peakIndustryInterest - 2.5 && anchorTopRating <= 5.5;
+      const gateMultiplier = Math.pow(effectiveAnchor, isMismatchedDomain ? 2.5 : 1.25);
+
+      const combined = weightedBase * 0.42 + effectiveAnchor * 0.58;
+      const gatedScore = combined * (0.12 + 0.88 * gateMultiplier);
+      const matchPercentage = Math.max(6, Math.min(99, Math.round(gatedScore * 100)));
 
       return {
         ...career,
         matchScore: matchPercentage,
+        _anchorAvg: anchorAvg,
       };
     })
-    .sort((a, b) => b.matchScore - a.matchScore)
-    .slice(0, 10);
+    .sort((a, b) => {
+      if (b.matchScore !== a.matchScore) return b.matchScore - a.matchScore;
+      return (b._anchorAvg || 0) - (a._anchorAvg || 0);
+    });
 
-  const entries = Object.entries(scores);
+  const strongMatches = recommendations.filter((c) => c.matchScore >= 38);
+  const finalTop10 = (strongMatches.length >= 3 ? strongMatches : recommendations)
+    .slice(0, 10)
+    .map(({ _anchorAvg, ...cleanCareer }) => cleanCareer);
+
+  const numericEntries = Object.entries(safeScores);
+  const activeEntries = numericEntries.filter(([, v]) => v > 3);
+  const poolForAvg = activeEntries.length > 0 ? activeEntries : numericEntries;
+
   const averageScore =
-    entries.length > 0
-      ? Number((entries.reduce((sum, [, val]) => sum + Number(val), 0) / entries.length).toFixed(1))
+    poolForAvg.length > 0
+      ? Number((poolForAvg.reduce((sum, [, val]) => sum + val, 0) / poolForAvg.length).toFixed(1))
       : 5;
 
-  let dominantTrait = 'Balanced';
-  if (entries.length > 0) {
-    dominantTrait = entries.reduce(
+  let dominantTrait = 'Balanced Explorer';
+  if (numericEntries.length > 0) {
+    const industryOnly = numericEntries.filter(([k]) => !CORE_TEMPERAMENT_KEYS.has(k));
+    const searchPool = industryOnly.length > 0 ? industryOnly : numericEntries;
+    dominantTrait = searchPool.reduce(
       (max, current) => (current[1] > max[1] ? current : max),
-      entries[0]
+      searchPool[0]
     )[0];
   }
 
   return {
     success: true,
     data: {
-      topCareers: recommendations,
+      topCareers: finalTop10,
       dominantTrait,
       averageScore,
       completedAt: new Date().toISOString(),
