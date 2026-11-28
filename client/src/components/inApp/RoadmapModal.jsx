@@ -5,6 +5,7 @@ import {
   ExternalLink, Play, TrendingUp, Building2, ArrowRight
 } from 'lucide-react';
 import { useAssessment } from '../../context/AssessmentContext';
+import { resolvePrimaryVideo } from '../../utils/youtube';
 
 export default function RoadmapModal() {
   const { 
@@ -268,11 +269,12 @@ export default function RoadmapModal() {
           <button
             type="button"
             onClick={() => {
+              const primaryVid = resolvePrimaryVideo(career);
               closeInAppRoadmap();
               openInAppVideo(
-                career.name,
-                null,
-                null,
+                primaryVid.title || career.name,
+                primaryVid.embedId,
+                primaryVid.url,
                 'YouTube',
                 career.youtubeSearchQuery,
                 career,

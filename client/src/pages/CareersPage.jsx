@@ -1,29 +1,14 @@
 import React, { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Search, ArrowRight, Bookmark, BookmarkCheck, 
-  Scale, Filter, X, SlidersHorizontal, LayoutGrid, List,
-  Cpu, TrendingUp, HeartPulse, Palette, Rocket, Leaf, Shield, Check,
-  Sparkles, Layers, Play, MessageSquare, DollarSign, Wrench, GraduationCap
+import {
+  Search, ArrowRight, Bookmark, BookmarkCheck,
+  Scale, X, LayoutGrid, List,
+  Sparkles, Layers, Play, DollarSign
 } from 'lucide-react';
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
-
-// Category Icons Mapping (Airbnb Category Carousel)
-const CATEGORY_META = {
-  'All': { icon: Sparkles, label: 'All Careers' },
-  'Technology & AI': { icon: Cpu, label: 'Software & AI' },
-  'Engineering & Manufacturing': { icon: Wrench, label: 'Core Engineering' },
-  'Engineering & Green Tech': { icon: Leaf, label: 'Green Tech & Agri' },
-  'Government & Public Policy': { icon: Shield, label: 'Govt & Defence' },
-  'Civil Services & Law': { icon: Scale, label: 'Law & Judiciary' },
-  'Finance & Business': { icon: TrendingUp, label: 'Finance & Corp' },
-  'Healthcare & Life Sciences': { icon: HeartPulse, label: 'Medical & Bio' },
-  'Aviation & Aerospace': { icon: Rocket, label: 'Aviation & Space' },
-  'Design & Creative': { icon: Palette, label: 'Design & Media' },
-  'Education & Research': { icon: GraduationCap, label: 'Academic & R&D' },
-  'Government & Public Service': { icon: Shield, label: 'Public Governance' },
-};
+import { CATEGORY_META } from '../utils/categoryMeta';
+import { resolvePrimaryVideo } from '../utils/youtube';
 
 export default function CareersPage() {
   const { 
@@ -393,6 +378,26 @@ export default function CareersPage() {
 
                       <button
                         type="button"
+                        onClick={() => {
+                          const vid = resolvePrimaryVideo(career);
+                          openInAppVideo(
+                            vid.title || career.name,
+                            vid.embedId,
+                            vid.url,
+                            'YouTube',
+                            career.youtubeSearchQuery,
+                            career,
+                            'youtube'
+                          );
+                        }}
+                        className="p-2 rounded-lg bg-rose-50 text-rose-600 hover:bg-rose-100 border border-rose-200 transition-colors cursor-pointer"
+                        title="Watch Verified Video Tutorial in App"
+                      >
+                        <Play className="w-3.5 h-3.5 fill-current" />
+                      </button>
+
+                      <button
+                        type="button"
                         onClick={() => openInAppRoadmap(career)}
                         className="p-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer"
                         title="Open Roadmap Modal"
@@ -458,6 +463,25 @@ export default function CareersPage() {
                         </td>
                         <td className="py-3 px-4 text-right">
                           <div className="inline-flex items-center gap-1.5">
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const vid = resolvePrimaryVideo(career);
+                                openInAppVideo(
+                                  vid.title || career.name,
+                                  vid.embedId,
+                                  vid.url,
+                                  'YouTube',
+                                  career.youtubeSearchQuery,
+                                  career,
+                                  'youtube'
+                                );
+                              }}
+                              className="p-1.5 rounded-md border bg-rose-50 text-rose-600 border-rose-200 hover:bg-rose-100 cursor-pointer"
+                              title="Watch Video in App"
+                            >
+                              <Play className="w-3.5 h-3.5 fill-current" />
+                            </button>
                             <button
                               onClick={() => toggleSaveCareer(career)}
                               className={`p-1.5 rounded-md border ${

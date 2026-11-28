@@ -3,6 +3,7 @@ import { api } from '../services/api';
 import { useAuth } from './AuthContext';
 import { supabase } from '../services/supabase';
 import { careersData } from '../data/careersData';
+import { resolvePrimaryVideo } from '../utils/youtube';
 import { NEUTRAL_BASELINE_SCORES } from '../data/traitsData';
 
 const AssessmentContext = createContext();
@@ -341,14 +342,15 @@ export function AssessmentProvider({ children }) {
     defaultTab = 'youtube'
   ) => {
     const hydratedCareer = hydrateCareer(careerData);
+    const resolved = resolvePrimaryVideo(hydratedCareer, embedId, url, title);
     setActiveVideoModal({
       isOpen: true,
       video: {
-        title,
-        embedId,
-        url,
+        title: title || resolved.title,
+        embedId: resolved.embedId,
+        url: resolved.url,
         provider,
-        query: query || (hydratedCareer ? hydratedCareer.youtubeSearchQuery : `${title} complete course roadmap tutorial`),
+        query: query || resolved.query,
         careerData: hydratedCareer,
         defaultTab,
       },

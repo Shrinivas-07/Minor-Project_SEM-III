@@ -1,15 +1,22 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { 
-  ArrowLeft, Bookmark, BookmarkCheck, Play, CheckCircle2, 
-  Clock, BookOpen, Globe, ExternalLink, MessageSquare, 
+import {
+  ArrowLeft, Bookmark, BookmarkCheck, Play, CheckCircle2,
+  Clock, BookOpen, Globe, ExternalLink, MessageSquare,
   Share2, Check, Sparkles, BrainCircuit, Library, Scale,
   GraduationCap, Briefcase, TrendingUp, Building2, Quote,
-  Scroll, Compass, Search
+  Scroll, Compass, Search, Copy, Youtube
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
+import {
+  extractYoutubeId,
+  getYoutubeEmbedUrl,
+  getYoutubeWatchUrl,
+  getYoutubeSearchUrl,
+  resolvePrimaryVideo,
+} from '../utils/youtube';
 
 export default function CareerDetailPage() {
   const { id } = useParams();
@@ -87,21 +94,24 @@ export default function CareerDetailPage() {
   });
 
   const [copiedLink, setCopiedLink] = useState(false);
+  const [copiedVideoUrl, setCopiedVideoUrl] = useState(false);
   const [activeTab, setActiveTab] = useState('dossier'); // 'dossier' | 'roadmap' | 'resources'
 
-  // In-page YouTube player state
+  // In-page YouTube player state anchored to verified single video IDs
   const [activeVideoQuery, setActiveVideoQuery] = useState(
     career ? career.youtubeSearchQuery : ''
   );
   const [activeEmbedId, setActiveEmbedId] = useState(
-    career?.featuredVideos?.[0]?.embedId || null
+    career ? resolvePrimaryVideo(career).embedId : null
   );
 
   // Sync state whenever career.id changes (handles back/forward browser navigation)
   useEffect(() => {
     if (career) {
+      const primaryVid = resolvePrimaryVideo(career);
       setActiveVideoQuery(career.youtubeSearchQuery || `${career.name} roadmap course tutorial`);
-      setActiveEmbedId(career?.featuredVideos?.[0]?.embedId || null);
+      setActiveEmbedId(primaryVid.embedId);
+      setCopiedVideoUrl(false);
       try {
         const saved = localStorage.getItem(`clearpath_roadmap_${career.id}`);
         setCompletedTopics(saved ? JSON.parse(saved) : []);
@@ -128,7 +138,7 @@ export default function CareerDetailPage() {
           <span className="text-xs uppercase tracking-[0.2em] text-stone-400 font-bold">Vocational Registry</span>
           <h2 className="text-2xl font-bold text-stone-900 mt-2">Dossier Under Compilation</h2>
           <p className="text-sm text-stone-500 mt-2 leading-relaxed">
-            The career pathway <strong className="text-stone-800">"{cleanId}"</strong> could not be directly matched. Please explore our 42 master pathways below:
+            The career pathway <strong className="text-stone-800">"{cleanId}"</strong> could not be directly matched. Please explore our {careersData.length} master pathways below:
           </p>
           
           <div className="mt-5 space-y-2 text-left max-h-48 overflow-y-auto pr-1">
@@ -191,18 +201,35 @@ export default function CareerDetailPage() {
     setTimeout(() => setCopiedLink(false), 2000);
   };
 
-  const getYoutubeEmbedSrc = () => {
-    if (activeEmbedId) {
-      return `https://www.youtube-nocookie.com/embed/${activeEmbedId}?autoplay=0&rel=0`;
-    }
-    return `https://www.youtube-nocookie.com/embed?listType=search&list=${encodeURIComponent(activeVideoQuery)}&rel=0`;
+  const verifiedCareerVideos = (career.featuredVideos || [])
+    .map((v) => {
+      const vid = extractYoutubeId(v?.embedId) || extractYoutubeId(v?.url);
+      if (!vid) return null;
+      return {
+        ...v,
+        embedId: vid,
+        url: getYoutubeWatchUrl(vid, v?.url),
+      };
+    })
+    .filter(Boolean);
+
+  const currentVideoObj = verifiedCareerVideos.find((v) => v.embedId === activeEmbedId) || resolvePrimaryVideo(career, activeEmbedId);
+  const currentEmbedId = currentVideoObj.embedId;
+  const currentYoutubeWatchUrl = getYoutubeWatchUrl(currentEmbedId, currentVideoObj.url);
+
+  const getYoutubeEmbedSrc = () => getYoutubeEmbedUrl(currentEmbedId, { autoplay: false });
+
+  const handleCopyVideoLink = () => {
+    navigator.clipboard.writeText(currentYoutubeWatchUrl);
+    setCopiedVideoUrl(true);
+    setTimeout(() => setCopiedVideoUrl(false), 1800);
   };
 
   const quickVideoQueries = [
-    { label: "Complete 2026 Curriculum", q: `${career.name} roadmap 2026 complete course` },
-    { label: "Foundational Lectures", q: `${career.name} full tutorial for beginners university` },
-    { label: "Production Case Studies", q: `${career.name} real world architecture tutorial` },
-    { label: "Senior Practitioner Day in Life", q: `${career.name} day in the life senior engineer` },
+    { label: 'Complete 2026 Curriculum', q: `${career.name} roadmap 2026 complete course` },
+    { label: 'Foundational Lectures', q: `${career.name} full tutorial for beginners` },
+    { label: 'Production Case Studies', q: `${career.name} real world architecture tutorial` },
+    { label: 'Senior Practitioner Day in Life', q: `${career.name} day in the life senior career` },
   ];
 
   return (
@@ -677,50 +704,119 @@ export default function CareerDetailPage() {
                 </div>
 
                 <a
-                  href={`https://www.youtube.com/results?search_query=${encodeURIComponent(activeVideoQuery)}`}
+                  href={getYoutubeSearchUrl(activeVideoQuery)}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-stone-100 hover:bg-rose-50 hover:text-rose-600 text-stone-700 text-xs font-semibold transition-colors"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-semibold transition-colors"
                 >
+                  <Search className="w-3.5 h-3.5" />
                   <span>Search on YouTube</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
 
               {/* Video Player */}
-              <div className="relative aspect-video w-full bg-stone-950 rounded-2xl overflow-hidden shadow-lg border border-stone-800 mb-5">
+              <div className="relative aspect-video w-full bg-stone-950 rounded-2xl overflow-hidden shadow-lg border border-stone-800 mb-4">
                 <iframe
-                  key={activeVideoQuery + (activeEmbedId || '')}
+                  key={currentEmbedId}
                   className="w-full h-full"
                   src={getYoutubeEmbedSrc()}
-                  title={career.name}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  title={currentVideoObj?.title || career.name}
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   allowFullScreen
                 />
               </div>
 
-              {/* Topic Switcher Pills */}
-              <div className="bg-stone-50 rounded-2xl p-4 border border-stone-200/80">
-                <p className="text-xs font-bold text-stone-700 mb-2">
-                  Select a syllabus module to stream directly:
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {quickVideoQueries.map((item, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => {
-                        setActiveEmbedId(null);
-                        setActiveVideoQuery(item.q);
-                      }}
-                      className={`px-3 py-1.5 rounded-xl text-xs font-medium border transition-all cursor-pointer ${
-                        activeVideoQuery === item.q
-                          ? 'bg-stone-900 text-white border-stone-900 font-bold shadow-xs'
-                          : 'bg-white text-stone-700 hover:bg-stone-100 border-stone-200'
-                      }`}
-                    >
-                      {item.label}
-                    </button>
-                  ))}
+              {/* Exact YouTube Link Banner */}
+              <div className="mb-5 bg-stone-50 rounded-2xl p-4 border border-stone-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div className="min-w-0">
+                  <div className="flex items-center gap-2 mb-1">
+                    <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-100 px-2 py-0.5 rounded">
+                      <Youtube className="w-3 h-3" /> Exact YouTube Video Link
+                    </span>
+                    <span className="text-xs font-semibold text-stone-700 truncate">
+                      {currentVideoObj?.title || career.name}
+                    </span>
+                  </div>
+                  <a
+                    href={currentYoutubeWatchUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs font-mono text-brand-700 hover:text-brand-800 underline break-all"
+                  >
+                    {currentYoutubeWatchUrl}
+                  </a>
+                </div>
+
+                <div className="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={handleCopyVideoLink}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-stone-100 text-stone-700 border border-stone-200 text-xs font-semibold transition-colors cursor-pointer"
+                  >
+                    {copiedVideoUrl ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
+                    <span>{copiedVideoUrl ? 'Copied' : 'Copy Link'}</span>
+                  </button>
+                  <a
+                    href={currentYoutubeWatchUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-semibold transition-colors"
+                  >
+                    <span>Open YouTube Video</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+
+              {/* Verified Video & External YouTube Topic Switcher */}
+              <div className="bg-stone-50 rounded-2xl p-4 border border-stone-200/80 space-y-3">
+                {verifiedCareerVideos.length > 1 && (
+                  <div>
+                    <p className="text-xs font-bold text-stone-700 mb-2">
+                      Switch Verified Tutorial Video:
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      {verifiedCareerVideos.map((vid) => (
+                        <button
+                          key={vid.embedId}
+                          type="button"
+                          onClick={() => {
+                            setActiveEmbedId(vid.embedId);
+                            if (vid.query) setActiveVideoQuery(vid.query);
+                          }}
+                          className={`px-3 py-1.5 rounded-xl text-xs font-medium border transition-all cursor-pointer text-left ${
+                            currentEmbedId === vid.embedId
+                              ? 'bg-stone-900 text-white border-stone-900 font-bold shadow-xs'
+                              : 'bg-white text-stone-700 hover:bg-stone-100 border-stone-200'
+                          }`}
+                        >
+                          {vid.title}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                <div>
+                  <p className="text-xs font-bold text-stone-700 mb-2">
+                    Search more lectures directly on YouTube:
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {quickVideoQueries.map((item, idx) => (
+                      <a
+                        key={idx}
+                        href={getYoutubeSearchUrl(item.q)}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-white text-stone-700 hover:bg-rose-50 hover:text-rose-700 border border-stone-200 hover:border-rose-200 transition-colors"
+                      >
+                        <span>{item.label}</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>

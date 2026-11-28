@@ -8,6 +8,7 @@ import {
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
 import ClearPathLogo from '../components/common/ClearPathLogo';
+import { resolvePrimaryVideo } from '../utils/youtube';
 
 export default function LandingPage() {
   const { openInAppVideo, openAiMentor } = useAssessment();
@@ -97,13 +98,19 @@ export default function LandingPage() {
 
                 <button
                   type="button"
-                  onClick={() => openInAppVideo(
-                    "AI & Machine Learning Roadmap",
-                    null,
-                    "https://www.youtube.com",
-                    "YouTube",
-                    "artificial intelligence machine learning roadmap"
-                  )}
+                  onClick={() => {
+                    const heroCareer = careersData[0];
+                    const heroVid = resolvePrimaryVideo(heroCareer);
+                    openInAppVideo(
+                      heroVid.title || "AI & Machine Learning Roadmap",
+                      heroVid.embedId,
+                      heroVid.url,
+                      "YouTube",
+                      heroCareer?.youtubeSearchQuery || "artificial intelligence machine learning roadmap",
+                      heroCareer,
+                      "youtube"
+                    );
+                  }}
                   className="px-4 py-3.5 text-sm font-semibold text-slate-700 hover:text-brand-600 flex items-center gap-2 transition-colors cursor-pointer"
                 >
                   <Play className="w-4 h-4 text-brand-600 fill-brand-600" />
@@ -525,15 +532,18 @@ export default function LandingPage() {
                   <div className="flex items-center gap-2">
                     <button
                       type="button"
-                      onClick={() => openInAppVideo(
-                        career.name,
-                        null,
-                        null,
-                        'YouTube',
-                        career.youtubeSearchQuery,
-                        career,
-                        'youtube'
-                      )}
+                      onClick={() => {
+                        const vid = resolvePrimaryVideo(career);
+                        openInAppVideo(
+                          vid.title || career.name,
+                          vid.embedId,
+                          vid.url,
+                          'YouTube',
+                          career.youtubeSearchQuery,
+                          career,
+                          'youtube'
+                        );
+                      }}
                       className="p-2 rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer"
                       title="Watch Video Tutorials"
                     >
