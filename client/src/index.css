@@ -45,26 +45,135 @@
   background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px);
 }
 
-/* Apple Fluid Spring Physics */
+/* ============================================================================
+   GPU-ACCELERATED LAG-FREE TRANSITIONS & LIGHT CHROMATIC BORDER INTERACTIONS
+   Uses transform + opacity + CSS masked borders so browser stays locked at 60-120fps
+   ============================================================================ */
 .apple-spring {
-  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 160ms ease,
+              box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 150ms ease;
 }
 
 .apple-hover {
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  transition: transform 170ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 170ms cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 140ms ease;
 }
 
 .apple-hover:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.08);
+  transform: translate3d(0, -2px, 0);
+  box-shadow: 0 10px 26px -8px rgba(37, 99, 235, 0.14), 0 4px 12px -4px rgba(15, 23, 42, 0.06);
 }
 
 .apple-card-press {
-  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 140ms ease,
+              border-color 140ms ease;
 }
 
 .apple-card-press:active {
-  transform: scale(0.985);
+  transform: scale3d(0.985, 0.985, 1);
+}
+
+/* Light Pastel Colorful Prismatic Border Pill/Tab for Top Navigation & Industry Strips */
+.chroma-tab {
+  position: relative;
+  transform: translate3d(0, 0, 0);
+  will-change: transform;
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 140ms ease,
+              color 130ms ease,
+              box-shadow 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Iridescent hairline gradient border ring (follows pointer via --mx / --my) */
+.chroma-tab::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  padding: 1.75px;
+  border-radius: inherit;
+  background:
+    radial-gradient(
+      110px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(56, 189, 248, 0.95),
+      rgba(167, 139, 250, 0.85) 45%,
+      rgba(244, 114, 182, 0.72) 75%,
+      rgba(52, 211, 153, 0.5) 100%
+    ),
+    linear-gradient(120deg, #60a5fa, #a78bfa, #f472b6, #fbbf24, #34d399);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Whisper-soft inner pastel cursor aura */
+.chroma-tab::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    90px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(99, 102, 241, 0.08),
+    rgba(244, 114, 182, 0.05) 55%,
+    transparent 85%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 150ms ease;
+}
+
+.chroma-tab:hover {
+  transform: translate3d(0, -1.5px, 0);
+  box-shadow: 0 8px 20px -8px rgba(99, 102, 241, 0.22);
+}
+
+.chroma-tab:hover::before,
+.chroma-tab:hover::after {
+  opacity: 1;
+}
+
+.chroma-tab:active {
+  transform: translate3d(0, 0, 0) scale3d(0.975, 0.975, 1);
+}
+
+.chroma-tab-active {
+  box-shadow: 0 6px 18px -6px rgba(59, 130, 246, 0.22), 0 2px 6px -2px rgba(236, 72, 153, 0.14);
+}
+
+.chroma-tab-active::before {
+  opacity: 1;
+  background: linear-gradient(120deg, #38bdf8, #818cf8, #f472b6, #f59e0b, #34d399);
+  background-size: 200% 200%;
+  animation: chroma-shift 5s ease infinite;
+}
+
+@keyframes chroma-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Virtualized offscreen paint optimization for long 82-career grids */
+.perf-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 320px;
+}
+
+/* Hide scrollbars cleanly on horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* Linear-Grade Keyboard Shortcut & Precision Pill */
@@ -76,9 +185,10 @@
   @apply inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-xs font-medium border;
 }
 
-/* Airbnb Floating Capsule Container */
+/* Airbnb Floating Capsule Container (lightweight without expensive blur lag during scroll) */
 .airbnb-capsule {
-  @apply bg-white border border-slate-200/90 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 backdrop-blur-md;
+  @apply bg-white border border-slate-200/90 rounded-full shadow-lg hover:shadow-xl;
+  transition: box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 160ms ease;
 }
 
 /* Duolingo Micro-Interactions */
@@ -125,7 +235,8 @@ input[type="range"] {
 
 /* Clean Professional Card */
 .pro-card {
-  @apply bg-white border border-slate-200/90 shadow-card transition-all duration-200;
+  @apply bg-white border border-slate-200/90 shadow-card;
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 160ms ease, border-color 150ms ease;
 }
 
 .pro-card:hover {

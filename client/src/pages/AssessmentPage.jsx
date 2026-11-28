@@ -9,6 +9,7 @@ import confetti from 'canvas-confetti';
 import { traitCategories, archetypePresets, allTraits } from '../data/traitsData';
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
+import { trackChromaGlow } from '../utils/pointerGlow';
 
 export default function AssessmentPage() {
   const { 
@@ -173,9 +174,9 @@ export default function AssessmentPage() {
         </div>
 
         {/* ===================================================================== */}
-        {/* 9 INDUSTRY SECTION SWITCHER TABS                                      */}
+        {/* 9 INDUSTRY SECTION SWITCHER TABS WITH LIGHT CHROMATIC BORDER GLOW     */}
         {/* ===================================================================== */}
-        <div className="flex overflow-x-auto gap-2 pb-2 mb-6 border-b border-slate-200">
+        <div className="flex overflow-x-auto gap-2.5 pt-1.5 pb-3 mb-6 border-b border-slate-200 no-scrollbar">
           {traitCategories.map((cat, idx) => {
             const isActive = activeTab === idx;
             const highCount = cat.traits.filter(t => (safeScores[t.key] || 3) >= 7).length;
@@ -183,11 +184,13 @@ export default function AssessmentPage() {
             return (
               <button
                 key={cat.name}
+                type="button"
                 onClick={() => setActiveTab(idx)}
-                className={`px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-2 ${
+                onMouseMove={trackChromaGlow}
+                className={`chroma-tab px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap cursor-pointer flex items-center gap-2 ${
                   isActive
-                    ? 'bg-slate-900 text-white shadow-sm'
-                    : 'bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900 border border-slate-200'
+                    ? 'chroma-tab-active bg-slate-900 text-white border border-transparent'
+                    : 'bg-white text-slate-600 hover:text-slate-950 border border-slate-200'
                 }`}
               >
                 <span className={`w-5 h-5 rounded-full text-[11px] flex items-center justify-center font-bold ${
