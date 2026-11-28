@@ -62,7 +62,7 @@ class CareerService {
   /**
    * Get all careers with search, filter, and pagination
    */
-  async getCareers({ category, search, limit = 50, page = 1 }) {
+  async getCareers({ category, search, limit = 100, page = 1 }) {
     let list = this.memoryCatalog;
 
     // If Supabase is available and has custom records, read from DB

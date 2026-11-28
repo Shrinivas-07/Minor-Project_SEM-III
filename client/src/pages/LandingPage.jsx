@@ -75,7 +75,7 @@ export default function LandingPage() {
               </h1>
 
               <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-                Evaluate your cognitive temperament across 18 psychometric dimensions, benchmark verified compensation in India and globally, and execute 4-phase semester roadmaps built for serious students.
+                Evaluate your interests across 36 industry-wise &amp; psychometric dimensions, benchmark verified compensation in India and globally, and explore top 10 precision-matched pathways across Government, Core Engineering, and Private sectors.
               </p>
 
               {/* Action Buttons (Apple Spring Interactions) */}
@@ -84,7 +84,7 @@ export default function LandingPage() {
                   to="/assessment"
                   className="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition-all duration-300 shadow-sm hover:shadow-md apple-card-press flex items-center gap-2 group"
                 >
-                  <span>Launch 18-Trait Matrix</span>
+                  <span>Launch 36-Trait Industry Matrix</span>
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
                 </Link>
 
@@ -92,7 +92,7 @@ export default function LandingPage() {
                   to="/careers"
                   className="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm border border-slate-300 transition-all duration-200 apple-card-press"
                 >
-                  Explore 42+ Master Careers
+                  Explore 82+ Master Careers
                 </Link>
 
                 <button
@@ -114,12 +114,12 @@ export default function LandingPage() {
               {/* Metric Counter Strip */}
               <div className="mt-12 pt-8 border-t border-slate-200 grid grid-cols-2 sm:grid-cols-4 gap-6">
                 <div>
-                  <p className="text-2xl font-extrabold text-slate-900 tracking-tight">42+</p>
+                  <p className="text-2xl font-extrabold text-slate-900 tracking-tight">82+</p>
                   <p className="text-xs font-medium text-slate-500 mt-0.5">Curated Pathways</p>
                 </div>
                 <div>
-                  <p className="text-2xl font-extrabold text-slate-900 tracking-tight">18</p>
-                  <p className="text-xs font-medium text-slate-500 mt-0.5">Cognitive Traits</p>
+                  <p className="text-2xl font-extrabold text-slate-900 tracking-tight">36</p>
+                  <p className="text-xs font-medium text-slate-500 mt-0.5">Industry Dimensions</p>
                 </div>
                 <div>
                   <p className="text-2xl font-extrabold text-slate-900 tracking-tight">4-Phase</p>
@@ -228,7 +228,7 @@ export default function LandingPage() {
                   to="/assessment"
                   className="mt-5 w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-2xs"
                 >
-                  <span>Complete Comprehensive 18-Trait Matrix</span>
+                  <span>Complete Comprehensive 36-Trait Matrix</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -259,7 +259,7 @@ export default function LandingPage() {
           {/* Tab Selection Bar (Linear Precision Style) */}
           <div className="flex items-center gap-2 overflow-x-auto pb-2 border-b border-slate-200 mb-8">
             {[
-              { id: 'assessment', label: '01 / 18-Trait Matrix', icon: Sliders },
+              { id: 'assessment', label: '01 / 36-Trait Industry Matrix', icon: Sliders },
               { id: 'roadmaps', label: '02 / 4-Phase Roadmaps', icon: BookOpen },
               { id: 'salaries', label: '03 / Compensation Transparency', icon: TrendingUp },
               { id: 'advisor', label: '04 / ClearPath AI Advisor', icon: MessageSquare },
@@ -293,7 +293,7 @@ export default function LandingPage() {
                     Beyond simplistic questionnaires: a multi-variable aptitude matrix
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Most career quizzes rely on generic yes/no questions. ClearPath assesses 18 distinct cognitive vectors across Analytical Rigor, Technical Drive, Administrative Execution, and Creative Instincts.
+                    Most career quizzes rely on generic yes/no questions. ClearPath assesses 36 distinct industry &amp; cognitive vectors across Core Engineering, Govt/Defence/Law, Software &amp; AI, Aviation, Medical, Finance, and Arts.
                   </p>
                   <ul className="space-y-2 text-xs text-slate-700 font-medium">
                     <li className="flex items-center gap-2">
@@ -385,7 +385,7 @@ export default function LandingPage() {
                     Radical salary transparency: India LPA &amp; Global USD benchmarks
                   </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Make educational investments with clear visibility on financial returns. Compare entry-level (0–2 yrs), mid-senior (3–6 yrs), and global remote pay scales across all 42 specializations.
+                    Make educational investments with clear visibility on financial returns. Compare entry-level (0–2 yrs), mid-senior (3–6 yrs), and global remote pay scales across all 82 specializations.
                   </p>
                   <Link to="/careers" className="inline-flex items-center gap-2 text-xs font-bold text-brand-600 hover:text-brand-700 pt-2">
                     <span>Browse salary database</span>
@@ -470,14 +470,14 @@ export default function LandingPage() {
                 Featured high-impact career pathways
               </h2>
               <p className="text-slate-600 text-sm sm:text-base mt-2">
-                42 verified specializations spanning AI, Quantum Computing, Deep Space, Medicine, Law, and Finance.
+                82 verified specializations spanning Software/AI, Core Engineering, Govt &amp; Defence, Aviation, Medicine, Law, and Finance.
               </p>
             </div>
             <Link
               to="/careers"
               className="text-sm font-semibold text-brand-600 hover:text-brand-700 flex items-center gap-1.5 shrink-0"
             >
-              <span>View all 42+ careers</span>
+              <span>View all 82+ careers</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -567,14 +567,14 @@ export default function LandingPage() {
             Map your academic career with absolute clarity.
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-300 max-w-xl mx-auto leading-relaxed">
-            Take the 18-Trait Assessment in under 3 minutes. Unlock verified compensation benchmarks, 4-phase semester roadmaps, and instant cloud sync.
+            Take the 36-Trait Industry Assessment in under 3 minutes. Unlock your Top 10 domain-matched careers, compensation benchmarks, and 4-phase roadmaps.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link
               to="/assessment"
               className="px-7 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-semibold text-sm transition-all duration-300 shadow-sm apple-card-press flex items-center gap-2"
             >
-              <span>Start Free 18-Trait Matrix</span>
+              <span>Start Free 36-Trait Matrix</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link

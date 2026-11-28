@@ -58,7 +58,7 @@ export default function Footer() {
               <ClearPathLogo variant="dark" size="md" />
             </Link>
             <p className="text-sm text-slate-400 mt-4 leading-relaxed max-w-sm">
-              ClearPath helps students evaluate cognitive strengths across 18 dimensions, compare verified industry outcomes, and follow clear educational roadmaps.
+              ClearPath helps students evaluate industry &amp; cognitive strengths across 36 dimensions, compare verified outcomes across 82+ careers, and follow clear educational roadmaps.
             </p>
             <div className="flex items-center gap-2 mt-5 text-xs text-slate-400">
               <ShieldCheck className="w-4 h-4 text-emerald-500 shrink-0" />
@@ -83,7 +83,7 @@ export default function Footer() {
           <div>
             <h4 className="text-xs font-semibold uppercase tracking-wider text-white">Platform</h4>
             <ul className="mt-4 space-y-2.5 text-sm">
-              <li><Link to="/assessment" className="hover:text-white transition-colors">18-Trait Assessment</Link></li>
+              <li><Link to="/assessment" className="hover:text-white transition-colors">36-Trait Matrix</Link></li>
               <li><Link to="/careers" className="hover:text-white transition-colors">Career Directory</Link></li>
               <li><Link to="/resources" className="hover:text-white transition-colors">Video &amp; Course Hub</Link></li>
               <li><Link to="/mentor" className="hover:text-white transition-colors">Career Advisor</Link></li>

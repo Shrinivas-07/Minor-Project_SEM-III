@@ -42,6 +42,9 @@ function normalizeCareer(raw) {
     courses: raw.courses || [],
     knowledge: raw.knowledge || [],
     weights: raw.weights || raw.trait_weights || {},
+    workStyle: raw.workStyle || raw.work_style || [],
+    degreePath: raw.degreePath || raw.degree_path || '',
+    editorial: raw.editorial || null,
   };
 }
 

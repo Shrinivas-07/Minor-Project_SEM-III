@@ -3,6 +3,7 @@ import { api } from '../services/api';
 import { useAuth } from './AuthContext';
 import { supabase } from '../services/supabase';
 import { careersData } from '../data/careersData';
+import { NEUTRAL_BASELINE_SCORES } from '../data/traitsData';
 
 const AssessmentContext = createContext();
 
@@ -52,34 +53,21 @@ function hydrateCareer(career) {
   };
 }
 
-const initialScores = {
-  creativity: 7,
-  logic: 8,
-  helping: 7,
-  technology: 9,
-  Avation: 6,
-  teaching: 6,
-  leadership: 7,
-  communication: 7,
-  building: 7,
-  medical: 5,
-  finance: 6,
-  administration: 6,
-  nature: 6,
-  content: 7,
-  Ai: 8,
-  government: 5,
-  sports: 6,
-  travel: 7,
-};
+const initialScores = { ...NEUTRAL_BASELINE_SCORES };
 
 export function AssessmentProvider({ children }) {
   const { user } = useAuth();
 
   const [scores, setScores] = useState(() => {
     try {
-      const saved = localStorage.getItem('clearpath_scores') || localStorage.getItem('sahichayan_scores');
-      return saved ? JSON.parse(saved) : initialScores;
+      const saved = localStorage.getItem('clearpath_scores_v3');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed && typeof parsed === 'object') {
+          return { ...NEUTRAL_BASELINE_SCORES, ...parsed };
+        }
+      }
+      return initialScores;
     } catch {
       return initialScores;
     }
@@ -120,7 +108,7 @@ export function AssessmentProvider({ children }) {
   // Sync to local storage safely
   useEffect(() => {
     try {
-      localStorage.setItem('clearpath_scores', JSON.stringify(scores));
+      localStorage.setItem('clearpath_scores_v3', JSON.stringify(scores));
     } catch {}
   }, [scores]);
 
@@ -227,7 +215,7 @@ export function AssessmentProvider({ children }) {
           if (!Array.isArray(rawTop)) rawTop = [];
 
           const normalizedResult = {
-            topCareers: rawTop.map(hydrateCareer),
+            topCareers: rawTop.map(hydrateCareer).slice(0, 10),
             dominantTrait: latest.dominant_trait || latest.dominantTrait || 'Balanced',
             averageScore: latest.average_score || latest.averageScore || 5,
             completedAt: latest.completed_at || latest.completedAt || new Date().toISOString(),
@@ -244,9 +232,10 @@ export function AssessmentProvider({ children }) {
               try { traitScores = JSON.parse(traitScores); } catch { traitScores = null; }
             }
             if (traitScores && typeof traitScores === 'object') {
-              setScores(traitScores);
+              const mergedScores = { ...NEUTRAL_BASELINE_SCORES, ...traitScores };
+              setScores(mergedScores);
               try {
-                localStorage.setItem('clearpath_scores', JSON.stringify(traitScores));
+                localStorage.setItem('clearpath_scores_v3', JSON.stringify(mergedScores));
               } catch {}
             }
           }
@@ -268,7 +257,11 @@ export function AssessmentProvider({ children }) {
   };
 
   const applyArchetype = (presetScores) => {
-    setScores((prev) => ({ ...prev, ...presetScores }));
+    setScores({ ...NEUTRAL_BASELINE_SCORES, ...presetScores });
+  };
+
+  const resetScores = () => {
+    setScores({ ...NEUTRAL_BASELINE_SCORES });
   };
 
   const runAssessment = async () => {
@@ -277,7 +270,7 @@ export function AssessmentProvider({ children }) {
       const rawTop = Array.isArray(res.data.topCareers) ? res.data.topCareers : (Array.isArray(res.data.top_careers) ? res.data.top_careers : []);
       const hydratedResult = {
         ...res.data,
-        topCareers: rawTop.map(hydrateCareer),
+        topCareers: rawTop.map(hydrateCareer).slice(0, 10),
       };
       setAssessmentResult(hydratedResult);
       return hydratedResult;
@@ -390,6 +383,7 @@ export function AssessmentProvider({ children }) {
         scores,
         updateScore,
         applyArchetype,
+        resetScores,
         runAssessment,
         assessmentResult,
         savedCareers,
