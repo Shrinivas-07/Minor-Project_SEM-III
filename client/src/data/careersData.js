@@ -79,18 +79,24 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "AI Engineer Roadmap & Skills (2026)",
-        "query": "ai engineer roadmap 2026",
-        "embedId": "8SF_h3xF3cE"
+        "url": "https://www.youtube.com/watch?v=8SF_h3xF3cE",
+        "embedId": "8SF_h3xF3cE",
+        "channel": "Verified Educational Creator",
+        "query": "artificial intelligence machine learning engineer roadmap complete course"
       },
       {
         "title": "Deep Learning Crash Course with PyTorch",
-        "query": "pytorch deep learning full course",
-        "embedId": "V_xro1bcAuA"
+        "url": "https://www.youtube.com/watch?v=V_xro1bcAuA",
+        "embedId": "V_xro1bcAuA",
+        "channel": "Verified Educational Creator",
+        "query": "artificial intelligence machine learning engineer roadmap complete course"
       },
       {
         "title": "Generative AI & LLMs Explained Simply",
-        "query": "generative ai llm architecture explained",
-        "embedId": "mEsleV16qdo"
+        "url": "https://www.youtube.com/watch?v=mEsleV16qdo",
+        "embedId": "mEsleV16qdo",
+        "channel": "Verified Educational Creator",
+        "query": "artificial intelligence machine learning engineer roadmap complete course"
       }
     ],
     "courses": [
@@ -247,13 +253,17 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Full Stack Web Developer Roadmap",
-        "query": "full stack developer roadmap",
-        "embedId": "nu_pCVPKzTk"
+        "url": "https://www.youtube.com/watch?v=nu_pCVPKzTk",
+        "embedId": "nu_pCVPKzTk",
+        "channel": "Verified Educational Creator",
+        "query": "full stack web development roadmap complete course tutorial"
       },
       {
         "title": "System Design for Beginners",
-        "query": "system design interview crash course",
-        "embedId": "MbjObHmDbZo"
+        "url": "https://www.youtube.com/watch?v=MbjObHmDbZo",
+        "embedId": "MbjObHmDbZo",
+        "channel": "Verified Educational Creator",
+        "query": "full stack web development roadmap complete course tutorial"
       }
     ],
     "courses": [
@@ -407,13 +417,17 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Complete DevOps Roadmap Guide",
-        "query": "devops engineer roadmap complete tutorial",
-        "embedId": "9pZ2xmsSDdo"
+        "url": "https://www.youtube.com/watch?v=9pZ2xmsSDdo",
+        "embedId": "9pZ2xmsSDdo",
+        "channel": "Verified Educational Creator",
+        "query": "devops engineer roadmap tutorial docker kubernetes aws"
       },
       {
         "title": "Docker & Kubernetes Full Course",
-        "query": "docker and kubernetes crash course for beginners",
-        "embedId": "Wf2eSG3owoA"
+        "url": "https://www.youtube.com/watch?v=Wf2eSG3owoA",
+        "embedId": "Wf2eSG3owoA",
+        "channel": "Verified Educational Creator",
+        "query": "devops engineer roadmap tutorial docker kubernetes aws"
       }
     ],
     "courses": [
@@ -558,13 +572,17 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Cybersecurity Roadmap & Free Resources",
-        "query": "cyber security roadmap guide",
-        "embedId": "inWWhr5tnEA"
+        "url": "https://www.youtube.com/watch?v=inWWhr5tnEA",
+        "embedId": "inWWhr5tnEA",
+        "channel": "Verified Educational Creator",
+        "query": "cyber security analyst ethical hacking roadmap tutorial full course"
       },
       {
         "title": "Ethical Hacking 12-Hour Crash Course",
-        "query": "ethical hacking full course tutorial",
-        "embedId": "3Kq1MIfTWCE"
+        "url": "https://www.youtube.com/watch?v=3Kq1MIfTWCE",
+        "embedId": "3Kq1MIfTWCE",
+        "channel": "Verified Educational Creator",
+        "query": "cyber security analyst ethical hacking roadmap tutorial full course"
       }
     ],
     "courses": [
@@ -709,8 +727,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Data Science Full Course 2026",
-        "query": "data science full course for beginners",
-        "embedId": "ua-CiDNNj30"
+        "url": "https://www.youtube.com/watch?v=ua-CiDNNj30",
+        "embedId": "ua-CiDNNj30",
+        "channel": "Verified Educational Creator",
+        "query": "data science roadmap python sql machine learning tutorial full course"
       }
     ],
     "courses": [
@@ -849,8 +869,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Solidity & Smart Contract 16-Hour Course",
-        "query": "solidity full course blockchain developer",
-        "embedId": "gyMwXuJrbJQ"
+        "url": "https://www.youtube.com/watch?v=gyMwXuJrbJQ",
+        "embedId": "gyMwXuJrbJQ",
+        "channel": "Verified Educational Creator",
+        "query": "blockchain developer roadmap solidity smart contract tutorial"
       }
     ],
     "courses": [
@@ -989,8 +1011,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Unreal Engine 5 Beginner to Pro",
-        "query": "unreal engine 5 full course",
-        "embedId": "k-zMkzmduqI"
+        "url": "https://www.youtube.com/watch?v=k-zMkzmduqI",
+        "embedId": "k-zMkzmduqI",
+        "channel": "Verified Educational Creator",
+        "query": "unreal engine 5 game development full course c++ tutorial"
       }
     ],
     "courses": [
@@ -1121,9 +1145,18 @@ export const careersData = [
     "youtubeSearchQuery": "robotics engineering ros2 tutorial full course for beginners",
     "featuredVideos": [
       {
-        "title": "Robotics Engineering Roadmap & ROS Tutorial",
-        "query": "robotics engineer roadmap ros tutorial",
-        "embedId": "0bPe_M6uV8I"
+        "title": "Robotics Software Engineer Roadmap 2026! (Get Started with Robotics Today!)",
+        "url": "https://www.youtube.com/watch?v=fOvvz72rWJo",
+        "embedId": "fOvvz72rWJo",
+        "channel": "Kevin Wood | Robotics & AI",
+        "query": "how to become a robotics engineer roadmap"
+      },
+      {
+        "title": "💥How To Become a Robotics Eng. After BTech?🌟Robotics Eng. Roadmap 2025🤩#btech #robotics #viral",
+        "url": "https://www.youtube.com/watch?v=IlefrA_C0V8",
+        "embedId": "IlefrA_C0V8",
+        "channel": "B. Tech Fundas by Sunstone",
+        "query": "how to become a robotics engineer roadmap"
       }
     ],
     "courses": [
@@ -1261,8 +1294,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Complete Figma UI/UX Masterclass",
-        "query": "figma ui ux full course tutorial",
-        "embedId": "c9Wg6Cb_YlU"
+        "url": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU",
+        "embedId": "c9Wg6Cb_YlU",
+        "channel": "Verified Educational Creator",
+        "query": "ui ux design roadmap figma full course tutorial for beginners"
       }
     ],
     "courses": [
@@ -1405,9 +1440,18 @@ export const careersData = [
     "youtubeSearchQuery": "content creation storytelling video editing youtube growth roadmap",
     "featuredVideos": [
       {
-        "title": "YouTube Video Production & Storytelling",
-        "query": "youtube video editing storytelling course",
-        "embedId": "wXhhV240wgw"
+        "title": "The Only 19-Minute Video You Need To Master Storytelling.",
+        "url": "https://www.youtube.com/watch?v=5ho3oaQwWcw",
+        "embedId": "5ho3oaQwWcw",
+        "channel": "Creative Mind new journey",
+        "query": "youtube video production storytelling masterclass full guide"
+      },
+      {
+        "title": "How to Use Storytelling to Make ADDICTIVE YouTube Videos!",
+        "url": "https://www.youtube.com/watch?v=PvWWKx1KeNE",
+        "embedId": "PvWWKx1KeNE",
+        "channel": "DecodingYT",
+        "query": "youtube video production storytelling masterclass full guide"
       }
     ],
     "courses": [
@@ -1533,9 +1577,18 @@ export const careersData = [
     "youtubeSearchQuery": "how to become commercial pilot in india dgca cpl complete guide",
     "featuredVideos": [
       {
-        "title": "Commercial Pilot Guide in India (DGCA Step by Step)",
-        "query": "how to become a pilot in india dgca",
-        "embedId": "Zf5rG6y1k8Y"
+        "title": "How to Become a Pilot in India 2026 ✈️ | DGCA Roadmap | ₹1 Crore Truth | Capt P Kumar",
+        "url": "https://www.youtube.com/watch?v=xl6wvv-9iM8",
+        "embedId": "xl6wvv-9iM8",
+        "channel": "CAPT P KUMAR",
+        "query": "how to become a commercial pilot in india dgca complete guide"
+      },
+      {
+        "title": "How To Become a Pilot in India: A Step-by-Step Guide after 12th, Eligibility, Fees, Exam, Salary",
+        "url": "https://www.youtube.com/watch?v=dfyqkISkBA8",
+        "embedId": "dfyqkISkBA8",
+        "channel": "CAPT P KUMAR",
+        "query": "how to become a commercial pilot in india dgca complete guide"
       }
     ],
     "courses": [
@@ -1671,9 +1724,18 @@ export const careersData = [
     "youtubeSearchQuery": "drone pilot certification dgca remote pilot course roadmap india",
     "featuredVideos": [
       {
-        "title": "Drone Pilot License & Career in India",
-        "query": "drone pilot license career india dgca",
-        "embedId": "4yDEqW8yR9M"
+        "title": "Work As a Drone Pilot | Become a Govt Certified Drone Pilot | Job Opportunities | Full Guide",
+        "url": "https://www.youtube.com/watch?v=OjnwaPCTjX4",
+        "embedId": "OjnwaPCTjX4",
+        "channel": "Career Tadka",
+        "query": "drone pilot career india dgca training"
+      },
+      {
+        "title": "Drone Pilot Certification Course & Training I ड्रोन पायलट कैसे बन सकते है ? #ajaycreation #dgca",
+        "url": "https://www.youtube.com/watch?v=J2OEbjln634",
+        "embedId": "J2OEbjln634",
+        "channel": "Ajay Creation",
+        "query": "drone pilot career india dgca training"
       }
     ],
     "courses": [
@@ -1796,9 +1858,18 @@ export const careersData = [
     "youtubeSearchQuery": "upsc civil services preparation strategy ias ips topper roadmap",
     "featuredVideos": [
       {
-        "title": "UPSC CSE Complete Strategy & Syllabus",
-        "query": "upsc civil services strategy syllabus roadmap",
-        "embedId": "0w5GqH_7Z8c"
+        "title": "UPSC Preparation Strategy 2027 | Master Strategy for Beginners by Vijender Chauhan",
+        "url": "https://www.youtube.com/watch?v=O3214OVS1NM",
+        "embedId": "O3214OVS1NM",
+        "channel": "Vijender Masijeevi",
+        "query": "upsc cse ias complete strategy syllabus booklist preparation"
+      },
+      {
+        "title": "*Ultimate* Booklist & Resources for UPSC CSE | Dr. Shivin Chaudhary (AIR 297, UPSC CSE 2022)",
+        "url": "https://www.youtube.com/watch?v=P6CvIEKbC3w",
+        "embedId": "P6CvIEKbC3w",
+        "channel": "Sarrthi IAS ",
+        "query": "upsc cse ias complete strategy syllabus booklist preparation"
       }
     ],
     "courses": [
@@ -1923,9 +1994,18 @@ export const careersData = [
     "youtubeSearchQuery": "nda ssb interview preparation strategy armed forces officer guide",
     "featuredVideos": [
       {
-        "title": "How to Clear NDA & SSB Interview",
-        "query": "nda written and ssb interview guide",
-        "embedId": "m6Eslc_m_wA"
+        "title": "How To Join NDA in 2026",
+        "url": "https://www.youtube.com/watch?v=kk-DyI3e3r8",
+        "embedId": "kk-DyI3e3r8",
+        "channel": "SSBCrackExams",
+        "query": "how to join nda national defence academy complete guide"
+      },
+      {
+        "title": "How To Join National Defence Academy in 2025",
+        "url": "https://www.youtube.com/watch?v=x0H_ef0QExQ",
+        "embedId": "x0H_ef0QExQ",
+        "channel": "SSBCrackExams",
+        "query": "how to join nda national defence academy complete guide"
       }
     ],
     "courses": [
@@ -2055,9 +2135,18 @@ export const careersData = [
     "youtubeSearchQuery": "corporate lawyer career roadmap clat national law school india",
     "featuredVideos": [
       {
-        "title": "Corporate Law Career Guide & Day in the Life",
-        "query": "corporate law career guide salary",
-        "embedId": "8lJ_o5k_pXo"
+        "title": "Corporate LAWYER Job Reality after NLU & Exact SALARY offered by TOP 6 law firms",
+        "url": "https://www.youtube.com/watch?v=2VdW6M6HwbI",
+        "embedId": "2VdW6M6HwbI",
+        "channel": "The IIM Guy",
+        "query": "corporate law career in india salary law firm"
+      },
+      {
+        "title": "Corporate Lawyer in India: Salary, Career Path & How to Become One (in 5 Min)",
+        "url": "https://www.youtube.com/watch?v=IuRv77kx79E",
+        "embedId": "IuRv77kx79E",
+        "channel": "Muskaan Mandhyan",
+        "query": "corporate law career in india salary law firm"
       }
     ],
     "courses": [
@@ -2183,9 +2272,18 @@ export const careersData = [
     "youtubeSearchQuery": "mbbs neet ug pg medical doctor career roadmap complete guide",
     "featuredVideos": [
       {
-        "title": "Journey to Becoming a Doctor (MBBS to MD)",
-        "query": "mbbs doctor journey preparation",
-        "embedId": "0kQkG5h0784"
+        "title": "First Gen Doctor Career Roadmap —Career, Money, Health, Life (10 Year ROADMAP)",
+        "url": "https://www.youtube.com/watch?v=qFa9ib5T8gk",
+        "embedId": "qFa9ib5T8gk",
+        "channel": "Vishal Hoon Main",
+        "query": "mbbs neet doctor career complete roadmap guide india"
+      },
+      {
+        "title": "How to become a Doctor in India, Salary- Is NEET worth it?",
+        "url": "https://www.youtube.com/watch?v=C11kOPgVDXw",
+        "embedId": "C11kOPgVDXw",
+        "channel": "Dr. Rakshita Singh",
+        "query": "mbbs neet doctor career complete roadmap guide india"
       }
     ],
     "courses": [
@@ -2319,9 +2417,18 @@ export const careersData = [
     "youtubeSearchQuery": "sports physiotherapy career roadmap bpt mpt sports athletic trainer",
     "featuredVideos": [
       {
-        "title": "Sports Physiotherapy Career Roadmap & Day in Life",
-        "query": "sports physiotherapist career roadmap",
-        "embedId": "2Tz8g_1M578"
+        "title": "Career as Physiotherapist, Scope of Physiotherapy, Masters in Physiotherapy MPT -What to Do?",
+        "url": "https://www.youtube.com/watch?v=WK_TMKAVyAM",
+        "embedId": "WK_TMKAVyAM",
+        "channel": "Sukoon physical therapy",
+        "query": "sports physiotherapy career bpt mpt salary scope guide"
+      },
+      {
+        "title": "BPT | Bachelor in Physiotherapy Career | Detailed Video | Farman sir | Chalk talk",
+        "url": "https://www.youtube.com/watch?v=E185pVJMFnQ",
+        "embedId": "E185pVJMFnQ",
+        "channel": "Chalk Talk",
+        "query": "sports physiotherapy career bpt mpt salary scope guide"
       }
     ],
     "courses": [
@@ -2438,9 +2545,18 @@ export const careersData = [
     "youtubeSearchQuery": "investment banking career guide financial modeling day in the life",
     "featuredVideos": [
       {
-        "title": "Investment Banking Career Guide & Skills",
-        "query": "investment banking career guide roadmap",
-        "embedId": "F3QpgXBtDe8"
+        "title": "Financial Modeling Explained in 10 Minutes (Even a Beginner Can Do This)",
+        "url": "https://www.youtube.com/watch?v=No8o6f0V1aA",
+        "embedId": "No8o6f0V1aA",
+        "channel": "Ishaan Arora",
+        "query": "investment banking career path financial modeling explained"
+      },
+      {
+        "title": "Learn Valuation and Financial Modeling | Investment Banking | Finance",
+        "url": "https://www.youtube.com/watch?v=1_EVyAcgGbA",
+        "embedId": "1_EVyAcgGbA",
+        "channel": "The Valuation School",
+        "query": "investment banking career path financial modeling explained"
       }
     ],
     "courses": [
@@ -2573,9 +2689,18 @@ export const careersData = [
     "youtubeSearchQuery": "how to become chartered accountant icai ca foundation inter final strategy",
     "featuredVideos": [
       {
-        "title": "CA Course Details, Eligibility, & Preparation",
-        "query": "ca course details icai roadmap",
-        "embedId": "c_l70vX3_fI"
+        "title": "CA Kaise Bane 2025? | Chartered Accountant बनने की पूरी Process, Salary, Course Details",
+        "url": "https://www.youtube.com/watch?v=KUMT6hlr6gA",
+        "embedId": "KUMT6hlr6gA",
+        "channel": "Guru Chakachak",
+        "query": "what is chartered accountant ca course"
+      },
+      {
+        "title": "CA Course Full Details 2026 | CA Overview, Eligibility, Duration, Fees, Salary| CA Kaise Bane?",
+        "url": "https://www.youtube.com/watch?v=fe9ou8EVheM",
+        "embedId": "fe9ou8EVheM",
+        "channel": "CA Wallah by PW",
+        "query": "what is chartered accountant ca course"
       }
     ],
     "courses": [
@@ -2698,8 +2823,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Renewable Energy Systems & Solar Engineering Overview",
-        "query": "renewable energy engineering course solar",
-        "embedId": "1kUE0BZtTRc"
+        "url": "https://www.youtube.com/watch?v=1kUE0BZtTRc",
+        "embedId": "1kUE0BZtTRc",
+        "channel": "Verified Educational Creator",
+        "query": "renewable energy engineer solar engineering roadmap tutorial"
       }
     ],
     "courses": [
@@ -2824,8 +2951,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "How Electric Vehicles Work & EV Engineering",
-        "query": "electric vehicle powertrain engineering tutorial",
-        "embedId": "3SAxXUIre28"
+        "url": "https://www.youtube.com/watch?v=3SAxXUIre28",
+        "embedId": "3SAxXUIre28",
+        "channel": "Verified Educational Creator",
+        "query": "ev engineer electric vehicle battery management system bms tutorial course"
       }
     ],
     "courses": [
@@ -2943,9 +3072,18 @@ export const careersData = [
     "youtubeSearchQuery": "biotechnology genetic engineering crispr career roadmap guide",
     "featuredVideos": [
       {
-        "title": "Biotechnology Career Roadmap & Future",
-        "query": "biotechnology genetic engineering career",
-        "embedId": "1O0A5T_Xj6c"
+        "title": "Genetic Engineering",
+        "url": "https://www.youtube.com/watch?v=CDw4WPng2iE",
+        "embedId": "CDw4WPng2iE",
+        "channel": "Amoeba Sisters",
+        "query": "biotechnology genetic engineering crispr career scope guide"
+      },
+      {
+        "title": "CRISPR Research Career Tips - How To Build A Successful Career In CRISPR Research!",
+        "url": "https://www.youtube.com/watch?v=3M2ltj33Q9U",
+        "embedId": "3M2ltj33Q9U",
+        "channel": "Biotecnika",
+        "query": "biotechnology genetic engineering crispr career scope guide"
       }
     ],
     "courses": [
@@ -3077,9 +3215,18 @@ export const careersData = [
     "youtubeSearchQuery": "product manager roadmap beginner to senior pm interview guide",
     "featuredVideos": [
       {
-        "title": "How to Become a Product Manager",
-        "query": "product manager complete roadmap guide",
-        "embedId": "m40L_eC7kQo"
+        "title": "How to Become a Product Manager in India? | All about Product Management",
+        "url": "https://www.youtube.com/watch?v=HNfVykENVrg",
+        "embedId": "HNfVykENVrg",
+        "channel": "Nishant Chahar",
+        "query": "how to become a product manager complete roadmap guide"
+      },
+      {
+        "title": "How to become Product Manager as a fresher | Product Manager Roadmap 2026 | Jobs & Internships",
+        "url": "https://www.youtube.com/watch?v=exxdU1fxRw4",
+        "embedId": "exxdU1fxRw4",
+        "channel": "Saumya Singh",
+        "query": "how to become a product manager complete roadmap guide"
       }
     ],
     "courses": [
@@ -3210,8 +3357,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Digital Marketing Complete Course",
-        "query": "performance marketing full course",
-        "embedId": "nU-IIXBWlS4"
+        "url": "https://www.youtube.com/watch?v=nU-IIXBWlS4",
+        "embedId": "nU-IIXBWlS4",
+        "channel": "Verified Educational Creator",
+        "query": "performance marketing digital marketing full course complete roadmap"
       }
     ],
     "courses": [
@@ -3342,9 +3491,18 @@ export const careersData = [
     "youtubeSearchQuery": "cinematography film directing masterclass camera lighting tutorial",
     "featuredVideos": [
       {
-        "title": "Cinematography & Directing Masterclass",
-        "query": "cinematography visual storytelling course",
-        "embedId": "p3EaY53_9g8"
+        "title": "Film Making Basics: Everything you need to know in 8 minutes!",
+        "url": "https://www.youtube.com/watch?v=BFwMRVwrKcA",
+        "embedId": "BFwMRVwrKcA",
+        "channel": "Alfie Vaughan",
+        "query": "cinematography fundamentals filmmaking masterclass tutorial"
+      },
+      {
+        "title": "How to Master the Art of Filmmaking",
+        "url": "https://www.youtube.com/watch?v=XlYWZRf_IKM",
+        "embedId": "XlYWZRf_IKM",
+        "channel": "Dan Mace",
+        "query": "cinematography fundamentals filmmaking masterclass tutorial"
       }
     ],
     "courses": [
@@ -3467,9 +3625,18 @@ export const careersData = [
     "youtubeSearchQuery": "architecture design urban planning revit bim sustainable building guide",
     "featuredVideos": [
       {
-        "title": "Architect Career Guide & Sustainable Building",
-        "query": "architecture career guide bim sustainable design",
-        "embedId": "qB26U78VdE4"
+        "title": "How to Become a Sustainable Architect | Eco-Friendly Design",
+        "url": "https://www.youtube.com/watch?v=MgABsRezkGA",
+        "embedId": "MgABsRezkGA",
+        "channel": "Going Green",
+        "query": "architecture career guide how to become an architect sustainable design"
+      },
+      {
+        "title": "Top Career Options After Architecture | What to Do After Architecture - 2025",
+        "url": "https://www.youtube.com/watch?v=z48lxCt3w7I",
+        "embedId": "z48lxCt3w7I",
+        "channel": "Archi Vlogs",
+        "query": "architecture career guide how to become an architect sustainable design"
       }
     ],
     "courses": [
@@ -3592,9 +3759,18 @@ export const careersData = [
     "youtubeSearchQuery": "fashion design career roadmap pattern making clo 3d sketching tutorial",
     "featuredVideos": [
       {
-        "title": "Fashion Design Roadmap & Career Essentials",
-        "query": "fashion design roadmap nift tutorial",
-        "embedId": "L8E_6GjYFqg"
+        "title": "Top Career Paths After NIFT 🔎| High Paying Jobs You Can Get After Fashion School 🎯| Must Know ⚠️",
+        "url": "https://www.youtube.com/watch?v=0JD9adovygw",
+        "embedId": "0JD9adovygw",
+        "channel": "Creative Edge by Toprankers(Design & Architecture)",
+        "query": "fashion designer career guide skills portfolio nid nift"
+      },
+      {
+        "title": "NIFT & Design College Guide | Private vs Government Colleges, Portfolio, Career & Placements",
+        "url": "https://www.youtube.com/watch?v=88o10_fNNUE",
+        "embedId": "88o10_fNNUE",
+        "channel": "PW Design & Arch",
+        "query": "fashion designer career guide skills portfolio nid nift"
       }
     ],
     "courses": [
@@ -3715,9 +3891,18 @@ export const careersData = [
     "youtubeSearchQuery": "marine biology career roadmap oceanography deep sea expedition guide",
     "featuredVideos": [
       {
+        "title": "Dive Deep into Marine Biology: Your Guide to Career in India | #careerguidance #msc #marinebiologist",
+        "url": "https://www.youtube.com/watch?v=2hHPgYapT9E",
+        "embedId": "2hHPgYapT9E",
+        "channel": "Shikshawise",
+        "query": "what does a marine biologist do oceanography career guide"
+      },
+      {
         "title": "How to Become a Marine Biologist",
-        "query": "marine biologist career roadmap guide",
-        "embedId": "xO2tY5j9KzA"
+        "url": "https://www.youtube.com/watch?v=xDNqWSUR7fk",
+        "embedId": "xDNqWSUR7fk",
+        "channel": "Brian Tissot",
+        "query": "what does a marine biologist do oceanography career guide"
       }
     ],
     "courses": [
@@ -3837,9 +4022,18 @@ export const careersData = [
     "youtubeSearchQuery": "indian forest service ifs officer upsc preparation wildlife career guide",
     "featuredVideos": [
       {
-        "title": "Indian Forest Service (IFS) Complete Guide",
-        "query": "upsc ifs indian forest service preparation",
-        "embedId": "N6K12x9aOpU"
+        "title": "UPSC CSE | How To Prepare Forestry Optional In One Month | By Ayush Krishna, Rank 6 IFS Exam 2021",
+        "url": "https://www.youtube.com/watch?v=RskrzI13V3o",
+        "embedId": "RskrzI13V3o",
+        "channel": "Delhi Knowledge Track",
+        "query": "indian forest service ifs officer upsc preparation guide"
+      },
+      {
+        "title": "UPSC IFS AIR 2 Strategy | Geology + Agriculture Optional | Anshuman Kumar Singh | IFS Exam 2025",
+        "url": "https://www.youtube.com/watch?v=HzVcWbIKILs",
+        "embedId": "HzVcWbIKILs",
+        "channel": "Delhi Knowledge Track",
+        "query": "indian forest service ifs officer upsc preparation guide"
       }
     ],
     "courses": [
@@ -3961,9 +4155,18 @@ export const careersData = [
     "youtubeSearchQuery": "sports science career guide strength conditioning cscs exercise physiology",
     "featuredVideos": [
       {
-        "title": "How to Become a Sports Scientist",
-        "query": "sports scientist strength and conditioning career",
-        "embedId": "L8E_6GjYFqg"
+        "title": "What is sport and exercise science?",
+        "url": "https://www.youtube.com/watch?v=9Hqdrx1HPfA",
+        "embedId": "9Hqdrx1HPfA",
+        "channel": "The Physiological Society",
+        "query": "sports science career explained exercise physiology"
+      },
+      {
+        "title": "How does exercise physiology help athletes? | Gillette World Sport",
+        "url": "https://www.youtube.com/watch?v=BdgCDvyPEwQ",
+        "embedId": "BdgCDvyPEwQ",
+        "channel": "World Sport",
+        "query": "sports science career explained exercise physiology"
       }
     ],
     "courses": [
@@ -4086,9 +4289,18 @@ export const careersData = [
     "youtubeSearchQuery": "audio engineering music production pro tools mixing mastering course",
     "featuredVideos": [
       {
-        "title": "Audio Engineering & Mixing Complete Course",
-        "query": "audio engineering mixing pro tools tutorial",
-        "embedId": "L8E_6GjYFqg"
+        "title": "Beginner to Pro: 3+ Hour Mixing & Mastering Masterclass",
+        "url": "https://www.youtube.com/watch?v=OL78hKi-PjI",
+        "embedId": "OL78hKi-PjI",
+        "channel": "Basslila",
+        "query": "audio engineering sound production mixing full course beginners"
+      },
+      {
+        "title": "Sound Design COMPLETE course - EVERYTHING you need to know to craft any sound.",
+        "url": "https://www.youtube.com/watch?v=jWorjBDcty4",
+        "embedId": "jWorjBDcty4",
+        "channel": "Woochia - Charly Sauret",
+        "query": "audio engineering sound production mixing full course beginners"
       }
     ],
     "courses": [
@@ -4211,9 +4423,18 @@ export const careersData = [
     "youtubeSearchQuery": "public relations pr crisis communications reputation management career",
     "featuredVideos": [
       {
-        "title": "Public Relations & Crisis Communications Roadmap",
-        "query": "public relations career reputation management guide",
-        "embedId": "L8E_6GjYFqg"
+        "title": "What is a Public Relations Specialist | What does a PR Consultant Do | PR Job Description",
+        "url": "https://www.youtube.com/watch?v=VT1Q4p3mEnc",
+        "embedId": "VT1Q4p3mEnc",
+        "channel": "PRLab: The Public Relations Channel",
+        "query": "what does a public relations specialist do"
+      },
+      {
+        "title": "Public Relations Manager Career in Hindi | What is Public Relations? | Career Buzz Ep-6 | Sunstone",
+        "url": "https://www.youtube.com/watch?v=8LncvPjq_6c",
+        "embedId": "8LncvPjq_6c",
+        "channel": "Sunstone ",
+        "query": "what does a public relations specialist do"
       }
     ],
     "courses": [
@@ -4365,13 +4586,10 @@ export const careersData = [
     "featuredVideos": [
       {
         "title": "Quantum Computing in 10 Minutes",
-        "query": "quantum computing explained simply",
-        "embedId": "JhHMJCUmq28"
-      },
-      {
-        "title": "Qiskit Full Course - IBM Quantum",
-        "query": "qiskit beginner tutorial quantum programming",
-        "embedId": "a1NZC5rqI88"
+        "url": "https://www.youtube.com/watch?v=JhHMJCUmq28",
+        "embedId": "JhHMJCUmq28",
+        "channel": "Verified Educational Creator",
+        "query": "quantum computing engineer roadmap qiskit tutorial"
       }
     ],
     "courses": [
@@ -4507,14 +4725,18 @@ export const careersData = [
     "youtubeSearchQuery": "quantitative finance quantitative trader career roadmap c++ tutorial",
     "featuredVideos": [
       {
-        "title": "What Does a Quantitative Trader Actually Do?",
-        "query": "quant trader day in the life jane street",
-        "embedId": "mQy7c5bMh_Y"
+        "title": "How to Start a Quant Finance Career in 2026",
+        "url": "https://www.youtube.com/watch?v=OjjykYC5SIA",
+        "embedId": "OjjykYC5SIA",
+        "channel": "James Blue",
+        "query": "what is quantitative trading quant finance career roadmap"
       },
       {
-        "title": "Quantitative Finance Roadmap (Math, C++, Alpha)",
-        "query": "how to become a quant roadmap",
-        "embedId": "2nBsmqD719U"
+        "title": "Quant Engineer Roadmap 2025 | Skills, Salaries & How to Get Started",
+        "url": "https://www.youtube.com/watch?v=CizpuPvmiiU",
+        "embedId": "CizpuPvmiiU",
+        "channel": "Harshit Trehan",
+        "query": "what is quantitative trading quant finance career roadmap"
       }
     ],
     "courses": [
@@ -4649,14 +4871,18 @@ export const careersData = [
     "youtubeSearchQuery": "aerospace engineer rocket propulsion satellite design roadmap",
     "featuredVideos": [
       {
-        "title": "How to Become an Aerospace Engineer (Roadmap)",
-        "query": "aerospace engineering career guide roadmap",
-        "embedId": "Z7_GzL_wH0w"
+        "title": "Reality of AEROSPACE ENGINEERING in INDIA! Job Opportunities and Future of Aerospace Engineers? ",
+        "url": "https://www.youtube.com/watch?v=sAM4t0eKr2U",
+        "embedId": "sAM4t0eKr2U",
+        "channel": "Saisimran Verma",
+        "query": "aerospace engineering career roadmap salary"
       },
       {
-        "title": "Rocket Science in 15 Minutes",
-        "query": "rocket propulsion physics explained simple",
-        "embedId": "1e_r7wZlC2A"
+        "title": "All about B Tech in Aerospace Engineering || Salary, Jobs, Lifestyle || Harsh sir",
+        "url": "https://www.youtube.com/watch?v=9FAW-lVwnGo",
+        "embedId": "9FAW-lVwnGo",
+        "channel": "Vedantu JEE Made Ejee",
+        "query": "aerospace engineering career roadmap salary"
       }
     ],
     "courses": [
@@ -4791,14 +5017,18 @@ export const careersData = [
     "youtubeSearchQuery": "clinical psychologist career path roadmap nimhans rci license",
     "featuredVideos": [
       {
-        "title": "How to Become a Clinical Psychologist in India (RCI License)",
-        "query": "clinical psychologist career roadmap rci license nimhans",
-        "embedId": "m94F8tM8p3Y"
+        "title": "How to become a Clinical Psychologist 🧠 | Step by Step Guide India #cuetpg2026 #psychology",
+        "url": "https://www.youtube.com/watch?v=2tYIBYd4FZk",
+        "embedId": "2tYIBYd4FZk",
+        "channel": "Adda247 CUET PG ",
+        "query": "how to become a clinical psychologist career path guide"
       },
       {
-        "title": "Psychotherapy Techniques Crash Course",
-        "query": "cognitive behavioral therapy basics explained",
-        "embedId": "0ViaCs0k2jM"
+        "title": "How to Become a Psychologist in India 🇮🇳 | Complete Career Roadmap (RCI Explained)",
+        "url": "https://www.youtube.com/watch?v=JiDr01ZIRqI",
+        "embedId": "JiDr01ZIRqI",
+        "channel": "Kavach Khanna",
+        "query": "how to become a clinical psychologist career path guide"
       }
     ],
     "courses": [
@@ -4931,14 +5161,18 @@ export const careersData = [
     "youtubeSearchQuery": "intellectual property lawyer career roadmap patent tech law",
     "featuredVideos": [
       {
-        "title": "Career in Intellectual Property & Tech Law",
-        "query": "how to become ip lawyer patent attorney roadmap",
-        "embedId": "8_i_9G7yZkE"
+        "title": "IP & Patent Lawyer vs Corporate Lawyer: Which Career Path is Right for You (along with salary)",
+        "url": "https://www.youtube.com/watch?v=Or3lxkL8URE",
+        "embedId": "Or3lxkL8URE",
+        "channel": "Muskaan Mandhyan",
+        "query": "intellectual property patent lawyer career path explained"
       },
       {
-        "title": "Patent Law & AI Copyright Explained",
-        "query": "intellectual property patent law basics tutorial",
-        "embedId": "jD5I8F_vK9Y"
+        "title": "Career in Intellectual Property Law | Sonisvision Legal",
+        "url": "https://www.youtube.com/watch?v=9P6F8dmvyfM",
+        "embedId": "9P6F8dmvyfM",
+        "channel": "Sonisvision Legal",
+        "query": "intellectual property patent lawyer career path explained"
       }
     ],
     "courses": [
@@ -5074,14 +5308,18 @@ export const careersData = [
     "youtubeSearchQuery": "spatial computing engineer visionos unity ar vr roadmap",
     "featuredVideos": [
       {
-        "title": "Spatial Computing & AR/VR Developer Roadmap",
-        "query": "how to become ar vr developer roadmap complete guide",
-        "embedId": "8fL3qY-kPso"
+        "title": "AR/VR Developer Roadmap in 2023 | How to become a AR/VR Developer #unity #augmentedreality",
+        "url": "https://www.youtube.com/watch?v=n1iLz5lnsCE",
+        "embedId": "n1iLz5lnsCE",
+        "channel": "Virtual Ace",
+        "query": "ar vr developer roadmap unity full course"
       },
       {
-        "title": "Apple Vision Pro Development in 20 Minutes",
-        "query": "visionos development tutorial swift realitykit",
-        "embedId": "z1F6Qv_zD_E"
+        "title": "HOW to Become an AR/VR Developer in 2023: BIGGEST Opportunity EVER!",
+        "url": "https://www.youtube.com/watch?v=JQK4EcqYl44",
+        "embedId": "JQK4EcqYl44",
+        "channel": "Ishan Sharma",
+        "query": "ar vr developer roadmap unity full course"
       }
     ],
     "courses": [
@@ -5219,14 +5457,25 @@ export const careersData = [
     "youtubeSearchQuery": "vlsi engineer roadmap systemverilog rtl design course",
     "featuredVideos": [
       {
-        "title": "Complete VLSI Roadmap: From Zero to Chip Designer",
-        "query": "vlsi engineer roadmap complete guide salary",
-        "embedId": "m_Y3n_vL9wQ"
+        "title": "The ULTIMATE VLSI ROADMAP 2026| How to get into semiconductor industry? | Ece Roadmap!",
+        "url": "https://www.youtube.com/watch?v=8WdYWx48ac8",
+        "embedId": "8WdYWx48ac8",
+        "channel": "Sanchit Kulkarni",
+        "query": "vlsi design career roadmap how to start semiconductor industry"
       },
       {
-        "title": "How a CPU is Made in a Fab (3nm Technology)",
-        "query": "semiconductor manufacturing process explained",
-        "embedId": "dX9CGRZwD-w"
+        "title": "VLSI Roadmap 2026: 10,000+ Semiconductor Jobs Coming to India How to Get Hired",
+        "url": "https://www.youtube.com/watch?v=YFeRiaKYwNU",
+        "embedId": "YFeRiaKYwNU",
+        "channel": "Mabi Nadaf",
+        "query": "vlsi design career roadmap how to start semiconductor industry"
+      },
+      {
+        "title": "How are Microchips Made? CPU Manufacturing Process Steps",
+        "url": "https://www.youtube.com/watch?v=dX9CGRZwD-w",
+        "embedId": "dX9CGRZwD-w",
+        "channel": "Branch Education",
+        "query": "vlsi design career roadmap how to start semiconductor industry"
       }
     ],
     "courses": [
@@ -5360,14 +5609,18 @@ export const careersData = [
     "youtubeSearchQuery": "supply chain management logistics career roadmap course",
     "featuredVideos": [
       {
-        "title": "Supply Chain Management Roadmap & Careers",
-        "query": "how to build a career in supply chain management",
-        "embedId": "7k2k4zE3rPQ"
+        "title": "COMPLETE Supply Chain Management Course (FREE) | Supply Chain Management Full Course | Intellipaat",
+        "url": "https://www.youtube.com/watch?v=Tb2zZ8AKftY",
+        "embedId": "Tb2zZ8AKftY",
+        "channel": "Intellipaat",
+        "query": "supply chain management full course career logistics"
       },
       {
-        "title": "How Amazon's Global Logistics Works",
-        "query": "inside amazon warehouse logistics supply chain automation",
-        "embedId": "5m6m_kP7y9M"
+        "title": "Course & Career in Supply Chain Management #ajaycreation #freecourses #onlineeducation",
+        "url": "https://www.youtube.com/watch?v=vIL_mhcelDw",
+        "embedId": "vIL_mhcelDw",
+        "channel": "Ajay Creation",
+        "query": "supply chain management full course career logistics"
       }
     ],
     "courses": [
@@ -5501,14 +5754,18 @@ export const careersData = [
     "youtubeSearchQuery": "data journalism roadmap python d3 visual storytelling",
     "featuredVideos": [
       {
-        "title": "What is Data Journalism? Complete Career Guide",
-        "query": "how to become a data journalist roadmap",
-        "embedId": "q5W_9Z3sK4E"
+        "title": "Data journalism || Mass Communication topics|| By Priyanka rana",
+        "url": "https://www.youtube.com/watch?v=abCAj5Ak56c",
+        "embedId": "abCAj5Ak56c",
+        "channel": "THE_COMM_COACH ",
+        "query": "data journalism explained visual storytelling"
       },
       {
-        "title": "Visual Journalism & Scrollytelling Masterclass",
-        "query": "interactive data visualization journalism tutorial",
-        "embedId": "7k2k4zE3rPQ"
+        "title": "Data Journalism Part 1",
+        "url": "https://www.youtube.com/watch?v=qGKoTI01uA0",
+        "embedId": "qGKoTI01uA0",
+        "channel": "EMPC-IGNOU",
+        "query": "data journalism explained visual storytelling"
       }
     ],
     "courses": [
@@ -5643,14 +5900,18 @@ export const careersData = [
     "youtubeSearchQuery": "agritech precision farming hydroponics vertical agriculture roadmap",
     "featuredVideos": [
       {
-        "title": "The Future of Agriculture: Agritech Career Guide",
-        "query": "agritech precision farming career roadmap",
-        "embedId": "m_Y3n_vL9wQ"
+        "title": "Precision Agriculture Explained 🌾 | Crop Discrimination & Yield Monitoring | Smart Farming 4K ",
+        "url": "https://www.youtube.com/watch?v=U2KqsE9xWLc",
+        "embedId": "U2KqsE9xWLc",
+        "channel": "Agriculturepedia",
+        "query": "precision agriculture smart farming agritech explained"
       },
       {
-        "title": "How High-Tech Vertical Farming Actually Works",
-        "query": "vertical farming hydroponics tour technology",
-        "embedId": "7k2k4zE3rPQ"
+        "title": "Precision Farming Explained | What is Precision Agriculture? UPSC | GPS, AI, Drones & Smart Farming",
+        "url": "https://www.youtube.com/watch?v=AkakrMu4s4s",
+        "embedId": "AkakrMu4s4s",
+        "channel": "GK Nucleus",
+        "query": "precision agriculture smart farming agritech explained"
       }
     ],
     "courses": [
@@ -5761,14 +6022,18 @@ export const careersData = [
     "youtubeSearchQuery": "mechanical design engineer roadmap solidworks ansys career",
     "featuredVideos": [
       {
-        "title": "Mechanical & Thermal CAD Design Engineer Complete 2026 Roadmap",
-        "query": "mechanical design engineer roadmap solidworks ansys career roadmap",
-        "embedId": null
+        "title": "What You Actually Need to Start a SolidWorks Career (2026)",
+        "url": "https://www.youtube.com/watch?v=w2jK417BhT4",
+        "embedId": "w2jK417BhT4",
+        "channel": "CAD Hub",
+        "query": "mechanical engineering career solidworks cad roadmap"
       },
       {
-        "title": "Inside the Daily Work of a Mechanical & Thermal CAD Design Engineer",
-        "query": "Mechanical & Thermal CAD Design Engineer day in the life career",
-        "embedId": null
+        "title": "The Fastest way to Start SolidWorks CAD Career in 2026",
+        "url": "https://www.youtube.com/watch?v=i5QPGfkWN4M",
+        "embedId": "i5QPGfkWN4M",
+        "channel": "CAD Hub",
+        "query": "mechanical engineering career solidworks cad roadmap"
       }
     ],
     "courses": [
@@ -5902,14 +6167,18 @@ export const careersData = [
     "youtubeSearchQuery": "civil structural engineer staad pro etabs bim roadmap",
     "featuredVideos": [
       {
-        "title": "Civil & Mega-Infrastructure Structural Engineer Complete 2026 Roadmap",
-        "query": "civil structural engineer staad pro etabs bim roadmap roadmap",
-        "embedId": null
+        "title": "BIM Engineer Vs STRUCTURE Engineer | Which is Better in 2024? | Akash Pandey",
+        "url": "https://www.youtube.com/watch?v=mMxJzlLceCw",
+        "embedId": "mMxJzlLceCw",
+        "channel": "Unique Civil Academy ",
+        "query": "structural engineer career civil engineering"
       },
       {
-        "title": "Inside the Daily Work of a Civil & Mega-Infrastructure Structural Engineer",
-        "query": "Civil & Mega-Infrastructure Structural Engineer day in the life career",
-        "embedId": null
+        "title": "How to Become Structural Engineer in 2026 | Skill Required For  Structure Engineer",
+        "url": "https://www.youtube.com/watch?v=l3ECaYU2kWQ",
+        "embedId": "l3ECaYU2kWQ",
+        "channel": "SOLITUDE EDUCATION ",
+        "query": "structural engineer career civil engineering"
       }
     ],
     "courses": [
@@ -6043,14 +6312,18 @@ export const careersData = [
     "youtubeSearchQuery": "electrical power systems engineer etap matlab career roadmap",
     "featuredVideos": [
       {
-        "title": "Electrical Power Grid & High-Voltage Systems Engineer Complete 2026 Roadmap",
-        "query": "electrical power systems engineer etap matlab career roadmap roadmap",
-        "embedId": null
+        "title": "What is Electrical power System? Explained | TheElectricalGuy",
+        "url": "https://www.youtube.com/watch?v=X2i7EBRmkaY",
+        "embedId": "X2i7EBRmkaY",
+        "channel": "Gaurav J - TheElectricalGuy",
+        "query": "electrical power systems engineering high voltage grid explained"
       },
       {
-        "title": "Inside the Daily Work of a Electrical Power Grid & High-Voltage Systems Engineer",
-        "query": "Electrical Power Grid & High-Voltage Systems Engineer day in the life career",
-        "embedId": null
+        "title": "What is Electric Grid with Full Information? – [Hindi] – Quick Support",
+        "url": "https://www.youtube.com/watch?v=rDe4ipDwYJk",
+        "embedId": "rDe4ipDwYJk",
+        "channel": "Quick Support",
+        "query": "electrical power systems engineering high voltage grid explained"
       }
     ],
     "courses": [
@@ -6184,14 +6457,18 @@ export const careersData = [
     "youtubeSearchQuery": "chemical process engineer aspen hysys career roadmap",
     "featuredVideos": [
       {
-        "title": "Chemical Process & Catalysis Systems Engineer Complete 2026 Roadmap",
-        "query": "chemical process engineer aspen hysys career roadmap roadmap",
-        "embedId": null
+        "title": "All About CHEMICAL Engineering 🧐 Salary, Jobs, Research 😱 Chemical Engineering Scope 😎 #jee #iit",
+        "url": "https://www.youtube.com/watch?v=w3K9MN9g9Gs",
+        "embedId": "w3K9MN9g9Gs",
+        "channel": "RDS Vlogs [IIT Guwahati]",
+        "query": "chemical engineering career explained"
       },
       {
-        "title": "Inside the Daily Work of a Chemical Process & Catalysis Systems Engineer",
-        "query": "Chemical Process & Catalysis Systems Engineer day in the life career",
-        "embedId": null
+        "title": "Is Chemical Engineering STILL Worth It in 2025? 💼 Salary, Scope & Skills Explained!",
+        "url": "https://www.youtube.com/watch?v=2Qm8B0wy4cc",
+        "embedId": "2Qm8B0wy4cc",
+        "channel": "GATE Wallah - ME, CE, XE, CH, PI & ES",
+        "query": "chemical engineering career explained"
       }
     ],
     "courses": [
@@ -6326,14 +6603,18 @@ export const careersData = [
     "youtubeSearchQuery": "metallurgical materials science engineer career roadmap",
     "featuredVideos": [
       {
-        "title": "Metallurgical & Advanced Materials Engineer Complete 2026 Roadmap",
-        "query": "metallurgical materials science engineer career roadmap roadmap",
-        "embedId": null
+        "title": "Metallurgical Engineer, Career Video from drkit.org",
+        "url": "https://www.youtube.com/watch?v=WfmvzeUIYCM",
+        "embedId": "WfmvzeUIYCM",
+        "channel": "DrKitVideos",
+        "query": "materials science metallurgical engineering career explained"
       },
       {
-        "title": "Inside the Daily Work of a Metallurgical & Advanced Materials Engineer",
-        "query": "Metallurgical & Advanced Materials Engineer day in the life career",
-        "embedId": null
+        "title": "What is Metallurgy Engineering? | How to Become a Metallurgist | Metallurgical / Materials Engineer",
+        "url": "https://www.youtube.com/watch?v=nb9hSl1O-ns",
+        "embedId": "nb9hSl1O-ns",
+        "channel": "Career With Riwas ",
+        "query": "materials science metallurgical engineering career explained"
       }
     ],
     "courses": [
@@ -6468,14 +6749,18 @@ export const careersData = [
     "youtubeSearchQuery": "plc scada industrial automation engineer career roadmap",
     "featuredVideos": [
       {
-        "title": "Industrial Automation, PLC & Smart Factory Engineer Complete 2026 Roadmap",
-        "query": "plc scada industrial automation engineer career roadmap roadmap",
-        "embedId": null
+        "title": "PLC Training : Learn PLC Wiring and Programming from Today @ElectricalTechnician",
+        "url": "https://www.youtube.com/watch?v=T-cncQjq_pg",
+        "embedId": "T-cncQjq_pg",
+        "channel": "Electrical Technician",
+        "query": "plc programming tutorial for beginners industrial automation"
       },
       {
-        "title": "Inside the Daily Work of a Industrial Automation, PLC & Smart Factory Engineer",
-        "query": "Industrial Automation, PLC & Smart Factory Engineer day in the life career",
-        "embedId": null
+        "title": "PLC, SCADA, HMI, VFD, Wiring सीखो | Free PLC Software + Electrical Industrial Automation Training",
+        "url": "https://www.youtube.com/watch?v=7IiOMC2gBAo",
+        "embedId": "7IiOMC2gBAo",
+        "channel": "Electrical Dost",
+        "query": "plc programming tutorial for beginners industrial automation"
       }
     ],
     "courses": [
@@ -6609,14 +6894,18 @@ export const careersData = [
     "youtubeSearchQuery": "5g telecom rf engineer career roadmap openran",
     "featuredVideos": [
       {
-        "title": "Telecommunications, 5G/6G & Optical Fiber Engineer Complete 2026 Roadmap",
-        "query": "5g telecom rf engineer career roadmap openran roadmap",
-        "embedId": null
+        "title": "5G NR Physical Channels Explained | Complete RF Engineer Guide",
+        "url": "https://www.youtube.com/watch?v=oaW1cjl2FaA",
+        "embedId": "oaW1cjl2FaA",
+        "channel": "Haider's Classes",
+        "query": "5g telecommunications rf engineering how it works explained"
       },
       {
-        "title": "Inside the Daily Work of a Telecommunications, 5G/6G & Optical Fiber Engineer",
-        "query": "Telecommunications, 5G/6G & Optical Fiber Engineer day in the life career",
-        "embedId": null
+        "title": "How LTE & 5G Share Spectrum in Real Networks (DSS & Refarming Explained) - EP5 #3gpp #5gnr #5g",
+        "url": "https://www.youtube.com/watch?v=i-JbEICkF9A",
+        "embedId": "i-JbEICkF9A",
+        "channel": "Know The Invisible World of RF - RF Made Simple",
+        "query": "5g telecommunications rf engineering how it works explained"
       }
     ],
     "courses": [
@@ -6747,14 +7036,18 @@ export const careersData = [
     "youtubeSearchQuery": "gate exam psu executive engineer ongc ntpc preparation strategy",
     "featuredVideos": [
       {
-        "title": "PSU Executive Engineer (ONGC / NTPC / IOCL via GATE) Complete 2026 Roadmap",
-        "query": "gate exam psu executive engineer ongc ntpc preparation strategy roadmap",
-        "embedId": null
+        "title": "PSU CBT Exam Preparation and GATE 2026 Strategy with Navya Kunwar, IOCL Officer | Process by Chirag",
+        "url": "https://www.youtube.com/watch?v=ODCT7UYyC-Y",
+        "embedId": "ODCT7UYyC-Y",
+        "channel": "Process by Chirag",
+        "query": "gate exam psu job ongc ntpc iocl preparation strategy"
       },
       {
-        "title": "Inside the Daily Work of a PSU Executive Engineer (ONGC / NTPC / IOCL via GATE)",
-        "query": "PSU Executive Engineer (ONGC / NTPC / IOCL via GATE) day in the life career",
-        "embedId": null
+        "title": "HOW I SCORE IN NON TECHNICAL IN PSU CBT EXAM 🔥 || HONEST PREPARATION STATERGY || #iocl #interview ",
+        "url": "https://www.youtube.com/watch?v=FhiEv0lK9-M",
+        "embedId": "FhiEv0lK9-M",
+        "channel": "Kapil Sharma VNIT Nagpur ",
+        "query": "gate exam psu job ongc ntpc iocl preparation strategy"
       }
     ],
     "courses": [
@@ -6889,14 +7182,18 @@ export const careersData = [
     "youtubeSearchQuery": "nuclear fusion reactor engineer smr barc career roadmap",
     "featuredVideos": [
       {
-        "title": "Nuclear Reactor & Clean Fusion Systems Engineer Complete 2026 Roadmap",
-        "query": "nuclear fusion reactor engineer smr barc career roadmap roadmap",
-        "embedId": null
+        "title": "Is a Nuclear Engineering Degree Worth It?",
+        "url": "https://www.youtube.com/watch?v=T5ptjDBGcP0",
+        "embedId": "T5ptjDBGcP0",
+        "channel": "Shane Hummus",
+        "query": "nuclear engineering career explained fusion"
       },
       {
-        "title": "Inside the Daily Work of a Nuclear Reactor & Clean Fusion Systems Engineer",
-        "query": "Nuclear Reactor & Clean Fusion Systems Engineer day in the life career",
-        "embedId": null
+        "title": "Career in Nuclear Engineering | Scope for Nuclear Engineer | Career in Nuclear Science",
+        "url": "https://www.youtube.com/watch?v=7eiUq5B6LIg",
+        "embedId": "7eiUq5B6LIg",
+        "channel": "Mechanical Pantomath",
+        "query": "nuclear engineering career explained fusion"
       }
     ],
     "courses": [
@@ -7027,14 +7324,18 @@ export const careersData = [
     "youtubeSearchQuery": "esg sustainability carbon markets career roadmap",
     "featuredVideos": [
       {
-        "title": "Carbon Markets Strategist & ESG Climate Auditor Complete 2026 Roadmap",
-        "query": "esg sustainability carbon markets career roadmap roadmap",
-        "embedId": null
+        "title": "Must Know ESG & Sustainability Terms for Job Interviews 2026 Guide",
+        "url": "https://www.youtube.com/watch?v=VoAbzGKnGps",
+        "embedId": "VoAbzGKnGps",
+        "channel": "genSustainable",
+        "query": "sustainability esg analyst career guide"
       },
       {
-        "title": "Inside the Daily Work of a Carbon Markets Strategist & ESG Climate Auditor",
-        "query": "Carbon Markets Strategist & ESG Climate Auditor day in the life career",
-        "embedId": null
+        "title": "Top Sustainability Career Paths | ESG Careers | Masters in Sustainability | Top Sustainability Jobs",
+        "url": "https://www.youtube.com/watch?v=CapMQesn-3U",
+        "embedId": "CapMQesn-3U",
+        "channel": "EdYou Abroad with Bijal",
+        "query": "sustainability esg analyst career guide"
       }
     ],
     "courses": [
@@ -7164,14 +7465,18 @@ export const careersData = [
     "youtubeSearchQuery": "upsc ese ies officer salary powers preparation strategy",
     "featuredVideos": [
       {
-        "title": "Indian Engineering Services (UPSC ESE / IES Officer) Complete 2026 Roadmap",
-        "query": "upsc ese ies officer salary powers preparation strategy roadmap",
-        "embedId": null
+        "title": "How to Become an IES Officer | Syllabus, Salary, Power, Exam Pattern & Strategy | Complete Roadmap",
+        "url": "https://www.youtube.com/watch?v=KsXQ_-NzPrc",
+        "embedId": "KsXQ_-NzPrc",
+        "channel": "UPSC ESE Wallah",
+        "query": "upsc ese ies preparation strategy salary"
       },
       {
-        "title": "Inside the Daily Work of a Indian Engineering Services (UPSC ESE / IES Officer)",
-        "query": "Indian Engineering Services (UPSC ESE / IES Officer) day in the life career",
-        "embedId": null
+        "title": "What is UPSC ESE / IES? Complete Beginner’s Guide & Career Roadmap for Engineers",
+        "url": "https://www.youtube.com/watch?v=vYgtk-rwGzI",
+        "embedId": "vYgtk-rwGzI",
+        "channel": "UPSC ESE Wallah",
+        "query": "upsc ese ies preparation strategy salary"
       }
     ],
     "courses": [
@@ -7302,14 +7607,18 @@ export const careersData = [
     "youtubeSearchQuery": "rbi grade b officer salary life sebi preparation roadmap",
     "featuredVideos": [
       {
-        "title": "RBI Grade B / SEBI Financial Regulatory Officer Complete 2026 Roadmap",
-        "query": "rbi grade b officer salary life sebi preparation roadmap roadmap",
-        "embedId": null
+        "title": "FREE RBI Grade B Preparation ➤ How to Self-Prepare? | Syllabus, Channels and Mocks | Phase 1 Cleared",
+        "url": "https://www.youtube.com/watch?v=KMI9mxTvVuA",
+        "embedId": "KMI9mxTvVuA",
+        "channel": "IIT-IIM Unfiltered",
+        "query": "rbi grade b officer complete preparation strategy"
       },
       {
-        "title": "Inside the Daily Work of a RBI Grade B / SEBI Financial Regulatory Officer",
-        "query": "RBI Grade B / SEBI Financial Regulatory Officer day in the life career",
-        "embedId": null
+        "title": "RBI Grade B 2027 Preparation Strategy: Beginner Roadmap for Phase 1, Phase 2 & Interview",
+        "url": "https://www.youtube.com/watch?v=IJg7CoETR9w",
+        "embedId": "IJg7CoETR9w",
+        "channel": "EduTap - Regulatory Bodies Examinations",
+        "query": "rbi grade b officer complete preparation strategy"
       }
     ],
     "courses": [
@@ -7437,14 +7746,18 @@ export const careersData = [
     "youtubeSearchQuery": "state pcs sdm dsp powers preparation roadmap",
     "featuredVideos": [
       {
-        "title": "State Civil Services Officer (SDM / DSP / Treasury) Complete 2026 Roadmap",
-        "query": "state pcs sdm dsp powers preparation roadmap roadmap",
-        "embedId": null
+        "title": "Job के साथ तैयारी कर बने SDM 🔥 | Uppsc 2023 Topper 🎉 | Vineet Kumar | PCS की तैयारी करने वाले देखें",
+        "url": "https://www.youtube.com/watch?v=YWFPpa6mdrg",
+        "embedId": "YWFPpa6mdrg",
+        "channel": "Vibhanshu Pandey",
+        "query": "state pcs sdm dsp preparation strategy complete guide"
       },
       {
-        "title": "Inside the Daily Work of a State Civil Services Officer (SDM / DSP / Treasury)",
-        "query": "State Civil Services Officer (SDM / DSP / Treasury) day in the life career",
-        "embedId": null
+        "title": "Uppcs 2027 एकदम शुरुआत से SDM बनने तक की तैयारी कैसे करें? Complete preparation strategy by Gyan sir",
+        "url": "https://www.youtube.com/watch?v=okddJ9OKGxw",
+        "embedId": "okddJ9OKGxw",
+        "channel": "study for civil services",
+        "query": "state pcs sdm dsp preparation strategy complete guide"
       }
     ],
     "courses": [
@@ -7575,14 +7888,18 @@ export const careersData = [
     "youtubeSearchQuery": "isro scientist sc icrb drdo rac preparation roadmap",
     "featuredVideos": [
       {
-        "title": "ISRO / DRDO Defence & Space Research Scientist Complete 2026 Roadmap",
-        "query": "isro scientist sc icrb drdo rac preparation roadmap roadmap",
-        "embedId": null
+        "title": "How To Become a Scientist In ISRO? | Exam Pattern | CutOff | Syllabus | Step-by-Step Guide",
+        "url": "https://www.youtube.com/watch?v=hWiHpClK45Q",
+        "embedId": "hWiHpClK45Q",
+        "channel": "GeeksforGeeks",
+        "query": "how to join isro scientist engineer icrb preparation guide"
       },
       {
-        "title": "Inside the Daily Work of a ISRO / DRDO Defence & Space Research Scientist",
-        "query": "ISRO / DRDO Defence & Space Research Scientist day in the life career",
-        "embedId": null
+        "title": "How to join ISRO ? | How to become a Scientist in ISRO? Full Information",
+        "url": "https://www.youtube.com/watch?v=szhSdCifQgE",
+        "embedId": "szhSdCifQgE",
+        "channel": "Apna College",
+        "query": "how to join isro scientist engineer icrb preparation guide"
       }
     ],
     "courses": [
@@ -7711,14 +8028,18 @@ export const careersData = [
     "youtubeSearchQuery": "ssc cgl income tax inspector aso mea preparation strategy",
     "featuredVideos": [
       {
-        "title": "Central Revenue, Income Tax & MEA Officer (SSC CGL) Complete 2026 Roadmap",
-        "query": "ssc cgl income tax inspector aso mea preparation strategy roadmap",
-        "embedId": null
+        "title": "How i Crack SSC CGL in First Attempt 📚| Without Coaching | Self Study वाले जरूर देखें | SSC Factory",
+        "url": "https://www.youtube.com/watch?v=XhH84VA8hHI",
+        "embedId": "XhH84VA8hHI",
+        "channel": "SSC Factory Podcast ",
+        "query": "ssc cgl syllabus exam pattern strategy"
       },
       {
-        "title": "Inside the Daily Work of a Central Revenue, Income Tax & MEA Officer (SSC CGL)",
-        "query": "Central Revenue, Income Tax & MEA Officer (SSC CGL) day in the life career",
-        "embedId": null
+        "title": "SSC CGL Selection Strategy 2026 🔥 | How to Crack SSC CGL? | Aditya Ranjan Sir",
+        "url": "https://www.youtube.com/watch?v=yNHlD93wKRE",
+        "embedId": "yNHlD93wKRE",
+        "channel": "Aditya Ranjan Talks",
+        "query": "ssc cgl syllabus exam pattern strategy"
       }
     ],
     "courses": [
@@ -7843,14 +8164,18 @@ export const careersData = [
     "youtubeSearchQuery": "judicial services pcs j civil judge preparation roadmap",
     "featuredVideos": [
       {
-        "title": "Judicial Magistrate & Civil Judge (PCS-J Judiciary) Complete 2026 Roadmap",
-        "query": "judicial services pcs j civil judge preparation roadmap roadmap",
-        "embedId": null
+        "title": "How To Start Judiciary Preparation ⚖️| Civil Judge Kaise Bane? Judiciary Exam Preparation",
+        "url": "https://www.youtube.com/watch?v=jxTaGsXGn9U",
+        "embedId": "jxTaGsXGn9U",
+        "channel": "Judiciary By PW",
+        "query": "judiciary pcs j exam preparation strategy civil judge guide"
       },
       {
-        "title": "Inside the Daily Work of a Judicial Magistrate & Civil Judge (PCS-J Judiciary)",
-        "query": "Judicial Magistrate & Civil Judge (PCS-J Judiciary) day in the life career",
-        "embedId": null
+        "title": "How To Prepare for Judiciary Exams in 2026 | Civil Judge Kaise Bane? Judiciary By PW",
+        "url": "https://www.youtube.com/watch?v=9qZgc0KV7_A",
+        "embedId": "9qZgc0KV7_A",
+        "channel": "Judiciary By PW",
+        "query": "judiciary pcs j exam preparation strategy civil judge guide"
       }
     ],
     "courses": [
@@ -7978,14 +8303,18 @@ export const careersData = [
     "youtubeSearchQuery": "indian foreign service ifs diplomat career salary life",
     "featuredVideos": [
       {
-        "title": "Foreign Policy Diplomat & Global Affairs Strategist Complete 2026 Roadmap",
-        "query": "indian foreign service ifs diplomat career salary life roadmap",
-        "embedId": null
+        "title": "HOW TO BECOME IAS/IPS/IFS OFFICER | SIMPLIFIED STEP BY STEP GUIDE | CRACK UPSC",
+        "url": "https://www.youtube.com/watch?v=jSGkm7dTsH8",
+        "embedId": "jSGkm7dTsH8",
+        "channel": "Dear Sir",
+        "query": "how to become ifs officer indian foreign service"
       },
       {
-        "title": "Inside the Daily Work of a Foreign Policy Diplomat & Global Affairs Strategist",
-        "query": "Foreign Policy Diplomat & Global Affairs Strategist day in the life career",
-        "embedId": null
+        "title": "Dark realities of Indian Foreign Service - UPSC Civil Services Services Preference | Prashant Mavani",
+        "url": "https://www.youtube.com/watch?v=JhIe9PZVo7E",
+        "embedId": "JhIe9PZVo7E",
+        "channel": "Curiously Education",
+        "query": "how to become ifs officer indian foreign service"
       }
     ],
     "courses": [
@@ -8115,14 +8444,18 @@ export const careersData = [
     "youtubeSearchQuery": "marine engineer naval architect career merchant navy salary",
     "featuredVideos": [
       {
-        "title": "Marine Engineer & Naval Architect Complete 2026 Roadmap",
-        "query": "marine engineer naval architect career merchant navy salary roadmap",
-        "embedId": null
+        "title": "HOW TO JOIN MERCHANT NAVY  ⚓️🌊| DNS VS BSC VS BTECH | AFTER 10TH OR 12TH ⚓️🫂",
+        "url": "https://www.youtube.com/watch?v=XTNr2J2AExQ",
+        "embedId": "XTNr2J2AExQ",
+        "channel": "Chinmay shedge ⚓️",
+        "query": "merchant navy marine engineering naval architecture career guide"
       },
       {
-        "title": "Inside the Daily Work of a Marine Engineer & Naval Architect",
-        "query": "Marine Engineer & Naval Architect day in the life career",
-        "embedId": null
+        "title": "Marine Architect Kaise Bane | Naval Architecture Career Guide | Salary, College, Fee, Admission, Job",
+        "url": "https://www.youtube.com/watch?v=t1DK3ssYZkM",
+        "embedId": "t1DK3ssYZkM",
+        "channel": "The Genius Workers",
+        "query": "merchant navy marine engineering naval architecture career guide"
       }
     ],
     "courses": [
@@ -8251,14 +8584,18 @@ export const careersData = [
     "youtubeSearchQuery": "air traffic controller aai atc exam salary day in the life",
     "featuredVideos": [
       {
-        "title": "Air Traffic Controller (ATC) & Airspace Architect Complete 2026 Roadmap",
-        "query": "air traffic controller aai atc exam salary day in the life roadmap",
-        "embedId": null
+        "title": "Air Traffic Controller (ATC) Job in India Explained | AAI Exam, Salary, Selection Process 2025",
+        "url": "https://www.youtube.com/watch?v=Jp-NulQN7mk",
+        "embedId": "Jp-NulQN7mk",
+        "channel": "Careerwill SSC",
+        "query": "air traffic controller career salary explained"
       },
       {
-        "title": "Inside the Daily Work of a Air Traffic Controller (ATC) & Airspace Architect",
-        "query": "Air Traffic Controller (ATC) & Airspace Architect day in the life career",
-        "embedId": null
+        "title": "Air Traffic Controller Reveals Their REAL Salary",
+        "url": "https://www.youtube.com/watch?v=JfkLez5B388",
+        "embedId": "JfkLez5B388",
+        "channel": "Salary Transparent Street",
+        "query": "air traffic controller career salary explained"
       }
     ],
     "courses": [
@@ -8389,14 +8726,18 @@ export const careersData = [
     "youtubeSearchQuery": "how to become astrophysicist iucaa tifr nasa career roadmap",
     "featuredVideos": [
       {
-        "title": "Astrophysicist & Deep Space Observational Scientist Complete 2026 Roadmap",
-        "query": "how to become astrophysicist iucaa tifr nasa career roadmap roadmap",
-        "embedId": null
+        "title": "How to Become an Astrophysicist in India | Full Career Roadmap",
+        "url": "https://www.youtube.com/watch?v=WmGTWKnR8Fw",
+        "embedId": "WmGTWKnR8Fw",
+        "channel": "Vivek NISER | SciAstra",
+        "query": "how to become an astrophysicist career path"
       },
       {
-        "title": "Inside the Daily Work of a Astrophysicist & Deep Space Observational Scientist",
-        "query": "Astrophysicist & Deep Space Observational Scientist day in the life career",
-        "embedId": null
+        "title": "How to become an ASTROPHYSICIST in INDIA? COMPLETE DETAILS 🔥",
+        "url": "https://www.youtube.com/watch?v=-VzIzpqPljg",
+        "embedId": "-VzIzpqPljg",
+        "channel": "Vivek NISER | SciAstra",
+        "query": "how to become an astrophysicist career path"
       }
     ],
     "courses": [
@@ -8526,14 +8867,18 @@ export const careersData = [
     "youtubeSearchQuery": "pharmaceutical scientist drug discovery clinical research roadmap",
     "featuredVideos": [
       {
-        "title": "Pharmaceutical Drug Discovery & Clinical Trials Scientist Complete 2026 Roadmap",
-        "query": "pharmaceutical scientist drug discovery clinical research roadmap roadmap",
-        "embedId": null
+        "title": "Drug Discovery and Development - Overview | New Drug Discovery Procedure | Science Land",
+        "url": "https://www.youtube.com/watch?v=ewERE8gpqBU",
+        "embedId": "ewERE8gpqBU",
+        "channel": "Science Land",
+        "query": "pharmaceutical scientist drug discovery process explained"
       },
       {
-        "title": "Inside the Daily Work of a Pharmaceutical Drug Discovery & Clinical Trials Scientist",
-        "query": "Pharmaceutical Drug Discovery & Clinical Trials Scientist day in the life career",
-        "embedId": null
+        "title": "Drug discovery and development process",
+        "url": "https://www.youtube.com/watch?v=3Gl0gAcW8rw",
+        "embedId": "3Gl0gAcW8rw",
+        "channel": "Novartis",
+        "query": "pharmaceutical scientist drug discovery process explained"
       }
     ],
     "courses": [
@@ -8663,14 +9008,18 @@ export const careersData = [
     "youtubeSearchQuery": "forensic scientist salary cfsl nfsu career roadmap",
     "featuredVideos": [
       {
-        "title": "Forensic Scientist, DNA Analyst & Cyber-Forensics Expert Complete 2026 Roadmap",
-        "query": "forensic scientist salary cfsl nfsu career roadmap roadmap",
-        "embedId": null
+        "title": "How to Become a Forensic Scientist with Full Information? – [Hindi] – Quick Support",
+        "url": "https://www.youtube.com/watch?v=_GZLEV0Mv78",
+        "embedId": "_GZLEV0Mv78",
+        "channel": "Quick Support",
+        "query": "how to become forensic scientist in india"
       },
       {
-        "title": "Inside the Daily Work of a Forensic Scientist, DNA Analyst & Cyber-Forensics Expert",
-        "query": "Forensic Scientist, DNA Analyst & Cyber-Forensics Expert day in the life career",
-        "embedId": null
+        "title": "How to Become a Forensic Scientist with Full Information? | Best Career Option in India | Sachin sir",
+        "url": "https://www.youtube.com/watch?v=5OXhjgpyjRE",
+        "embedId": "5OXhjgpyjRE",
+        "channel": "SSP Knowledge Hub",
+        "query": "how to become forensic scientist in india"
       }
     ],
     "courses": [
@@ -8800,14 +9149,18 @@ export const careersData = [
     "youtubeSearchQuery": "biomedical engineer medical devices career roadmap",
     "featuredVideos": [
       {
-        "title": "Biomedical Imaging, Bionic Prosthetics & MedTech Engineer Complete 2026 Roadmap",
-        "query": "biomedical engineer medical devices career roadmap roadmap",
-        "embedId": null
+        "title": "What is Biomedical Engineering? | The life-changing major where engineering meets medicine",
+        "url": "https://www.youtube.com/watch?v=vxOz2Co_Rhk",
+        "embedId": "vxOz2Co_Rhk",
+        "channel": "Penn State College of Engineering",
+        "query": "what is biomedical engineering medical devices career guide"
       },
       {
-        "title": "Inside the Daily Work of a Biomedical Imaging, Bionic Prosthetics & MedTech Engineer",
-        "query": "Biomedical Imaging, Bionic Prosthetics & MedTech Engineer day in the life career",
-        "embedId": null
+        "title": "Biomedical Engineering Mein Career Kaise Banayein? | Future Scope | Best Degree Courses | Salary",
+        "url": "https://www.youtube.com/watch?v=NR14cQuPsSE",
+        "embedId": "NR14cQuPsSE",
+        "channel": "Biotecnika Hindi",
+        "query": "what is biomedical engineering medical devices career guide"
       }
     ],
     "courses": [
@@ -8937,14 +9290,18 @@ export const careersData = [
     "youtubeSearchQuery": "actuarial science career salary iai ifoa roadmap india",
     "featuredVideos": [
       {
-        "title": "Actuary & Insurance Risk Modeling Specialist Complete 2026 Roadmap",
-        "query": "actuarial science career salary iai ifoa roadmap india roadmap",
-        "embedId": null
+        "title": "Actuarial Science Full Course Details | Curriculum, Skills, Exams, and Careers",
+        "url": "https://www.youtube.com/watch?v=b-8mv1Cg9w4",
+        "embedId": "b-8mv1Cg9w4",
+        "channel": "Zell Education",
+        "query": "how to become an actuary actuarial science career guide"
       },
       {
-        "title": "Inside the Daily Work of a Actuary & Insurance Risk Modeling Specialist",
-        "query": "Actuary & Insurance Risk Modeling Specialist day in the life career",
-        "embedId": null
+        "title": "All About Actuarial Science | Career, Salary, Exams & Scope Explained",
+        "url": "https://www.youtube.com/watch?v=loNf1NgtFKE",
+        "embedId": "loNf1NgtFKE",
+        "channel": "Next Toppers - 11th Commerce",
+        "query": "how to become an actuary actuarial science career guide"
       }
     ],
     "courses": [
@@ -9072,14 +9429,18 @@ export const careersData = [
     "youtubeSearchQuery": "management consulting mckinsey bcg bain case prep roadmap",
     "featuredVideos": [
       {
-        "title": "Management & Corporate Strategy Consultant (MBB Track) Complete 2026 Roadmap",
-        "query": "management consulting mckinsey bcg bain case prep roadmap roadmap",
-        "embedId": null
+        "title": "THIS Method improved my case interview success rate by 90% | McKinsey consultant tip sharing",
+        "url": "https://www.youtube.com/watch?v=J7D04PW0xmk",
+        "embedId": "J7D04PW0xmk",
+        "channel": "MissAngieLu",
+        "query": "management consulting case interview mckinsey bcg career guide"
       },
       {
-        "title": "Inside the Daily Work of a Management & Corporate Strategy Consultant (MBB Track)",
-        "query": "Management & Corporate Strategy Consultant (MBB Track) day in the life career",
-        "embedId": null
+        "title": "How To Prepare For The Consulting Case Interview In Less Than A Week",
+        "url": "https://www.youtube.com/watch?v=JXZF31xbyz0",
+        "embedId": "JXZF31xbyz0",
+        "channel": "Ziad Shares",
+        "query": "management consulting case interview mckinsey bcg career guide"
       }
     ],
     "courses": [
@@ -9208,14 +9569,18 @@ export const careersData = [
     "youtubeSearchQuery": "how to break into venture capital private equity associate career",
     "featuredVideos": [
       {
-        "title": "Venture Capital & Private Equity Investment Associate Complete 2026 Roadmap",
-        "query": "how to break into venture capital private equity associate career roadmap",
-        "embedId": null
+        "title": "VC 101: How Venture Capital Works (No Finance Degree Needed)",
+        "url": "https://www.youtube.com/watch?v=Bu50AgK6UIw",
+        "embedId": "Bu50AgK6UIw",
+        "channel": "Tiger Sisters",
+        "query": "how venture capital works career guide"
       },
       {
-        "title": "Inside the Daily Work of a Venture Capital & Private Equity Investment Associate",
-        "query": "Venture Capital & Private Equity Investment Associate day in the life career",
-        "embedId": null
+        "title": "How To Get A Job In Venture Capital (From a Former VC!)",
+        "url": "https://www.youtube.com/watch?v=NnK-A7VQyVM",
+        "embedId": "NnK-A7VQyVM",
+        "channel": "jayhoovy",
+        "query": "how venture capital works career guide"
       }
     ],
     "courses": [
@@ -9346,14 +9711,18 @@ export const careersData = [
     "youtubeSearchQuery": "hr business partner people operations org psychology career",
     "featuredVideos": [
       {
-        "title": "People Operations & Organizational Psychologist (HRBP) Complete 2026 Roadmap",
-        "query": "hr business partner people operations org psychology career roadmap",
-        "embedId": null
+        "title": "The Reality Behind Becoming an Organizational Psychologist in India | Complete Career Roadmap",
+        "url": "https://www.youtube.com/watch?v=ji-ZiKTBx4Y",
+        "embedId": "ji-ZiKTBx4Y",
+        "channel": "The Art of Mindful Thinking",
+        "query": "human resources hrbp organizational psychology career guide"
       },
       {
-        "title": "Inside the Daily Work of a People Operations & Organizational Psychologist (HRBP)",
-        "query": "People Operations & Organizational Psychologist (HRBP) day in the life career",
-        "embedId": null
+        "title": "HOW TO BECOME AN ORGANIZATIONAL PSYCHOLOGIST IN INDIA | Industrial psychology Career, Salary & Scope",
+        "url": "https://www.youtube.com/watch?v=93u8VUrES0Q",
+        "embedId": "93u8VUrES0Q",
+        "channel": "PsychoLogic",
+        "query": "human resources hrbp organizational psychology career guide"
       }
     ],
     "courses": [
@@ -9483,14 +9852,18 @@ export const careersData = [
     "youtubeSearchQuery": "industrial product design career nid rhino 3d portfolio",
     "featuredVideos": [
       {
-        "title": "Industrial & Hardware Product Designer (CMF / Ergonomics) Complete 2026 Roadmap",
-        "query": "industrial product design career nid rhino 3d portfolio roadmap",
-        "embedId": null
+        "title": "YOUR DESIGN PORTFOLIO IS NOT ABOUT YOUR WORKS. (really) #cardesign #industrialdesign #productdesign",
+        "url": "https://www.youtube.com/watch?v=mhr5N8U3bpU",
+        "embedId": "mhr5N8U3bpU",
+        "channel": "Berk Kaplan - Designer",
+        "query": "industrial design career sketching cad portfolio"
       },
       {
-        "title": "Inside the Daily Work of a Industrial & Hardware Product Designer (CMF / Ergonomics)",
-        "query": "Industrial & Hardware Product Designer (CMF / Ergonomics) day in the life career",
-        "embedId": null
+        "title": "Everything you need to know before starting Industrial Design",
+        "url": "https://www.youtube.com/watch?v=DjEKnCIA6M4",
+        "embedId": "DjEKnCIA6M4",
+        "channel": "Design plus Morna",
+        "query": "industrial design career sketching cad portfolio"
       }
     ],
     "courses": [
@@ -9618,14 +9991,18 @@ export const careersData = [
     "youtubeSearchQuery": "culinary arts chef hotel management ihm luxury hospitality career",
     "featuredVideos": [
       {
-        "title": "Culinary Arts Director & Luxury Hospitality Strategist Complete 2026 Roadmap",
-        "query": "culinary arts chef hotel management ihm luxury hospitality career roadmap",
-        "embedId": null
+        "title": "Culinary Arts kya hai ✅ || Best Course to become a Chef || HM vs Culinary arts",
+        "url": "https://www.youtube.com/watch?v=o2jKKNXZG-Y",
+        "embedId": "o2jKKNXZG-Y",
+        "channel": "Desi Vloger",
+        "query": "hotel management culinary arts executive chef career guide"
       },
       {
-        "title": "Inside the Daily Work of a Culinary Arts Director & Luxury Hospitality Strategist",
-        "query": "Culinary Arts Director & Luxury Hospitality Strategist day in the life career",
-        "embedId": null
+        "title": "Hotel Management vs Culinary Arts🤔 || Difference & Which one Better for Chefs?",
+        "url": "https://www.youtube.com/watch?v=047Kh23kQ5c",
+        "embedId": "047Kh23kQ5c",
+        "channel": "Desi Vloger",
+        "query": "hotel management culinary arts executive chef career guide"
       }
     ],
     "courses": [
@@ -9753,14 +10130,18 @@ export const careersData = [
     "youtubeSearchQuery": "how to become university professor ugc net pmrf edtech career",
     "featuredVideos": [
       {
-        "title": "University Professor, Research Scholar & EdTech Architect Complete 2026 Roadmap",
-        "query": "how to become university professor ugc net pmrf edtech career roadmap",
-        "embedId": null
+        "title": "Step by Step process to become Assistant Professor in India | Eligibility | Age | UGC NET exam",
+        "url": "https://www.youtube.com/watch?v=7ol5wQYto9U",
+        "embedId": "7ol5wQYto9U",
+        "channel": "Poojaverse",
+        "query": "how to become assistant professor ugc net india"
       },
       {
-        "title": "Inside the Daily Work of a University Professor, Research Scholar & EdTech Architect",
-        "query": "University Professor, Research Scholar & EdTech Architect day in the life career",
-        "embedId": null
+        "title": "How to Become an Assistant Professor in India | Eligibility, Salary & UGC NET Explained",
+        "url": "https://www.youtube.com/watch?v=7egAu4Cd0uU",
+        "embedId": "7egAu4Cd0uU",
+        "channel": "JRFAdda",
+        "query": "how to become assistant professor ugc net india"
       }
     ],
     "courses": [
@@ -9889,14 +10270,18 @@ export const careersData = [
     "youtubeSearchQuery": "ios android mobile app developer roadmap kotlin swift flutter",
     "featuredVideos": [
       {
-        "title": "Mobile Apps & Cross-Platform Architect (iOS / Android) Complete 2026 Roadmap",
-        "query": "ios android mobile app developer roadmap kotlin swift flutter roadmap",
-        "embedId": null
+        "title": "Flutter Full Course for Beginners – Part 1 | Full App Development Guide",
+        "url": "https://www.youtube.com/watch?v=92h2XcvZ-vM",
+        "embedId": "92h2XcvZ-vM",
+        "channel": "WsCube AI & Tech School",
+        "query": "flutter mobile app development full course for beginners"
       },
       {
-        "title": "Inside the Daily Work of a Mobile Apps & Cross-Platform Architect (iOS / Android)",
-        "query": "Mobile Apps & Cross-Platform Architect (iOS / Android) day in the life career",
-        "embedId": null
+        "title": "Flutter Full Course For Beginners with Projects (22 Hours) | Learn Flutter App Development Tutorial",
+        "url": "https://www.youtube.com/watch?v=1bQwDO88Gyw",
+        "embedId": "1bQwDO88Gyw",
+        "channel": "WsCube Tech",
+        "query": "flutter mobile app development full course for beginners"
       }
     ],
     "courses": [
@@ -10025,14 +10410,18 @@ export const careersData = [
     "youtubeSearchQuery": "embedded systems firmware engineer c rtos stm32 roadmap",
     "featuredVideos": [
       {
-        "title": "Embedded Systems & IoT Firmware Engineer Complete 2026 Roadmap",
-        "query": "embedded systems firmware engineer c rtos stm32 roadmap roadmap",
-        "embedId": null
+        "title": "How to become an Embedded Software Engineer - 5 STEP ROADMAP to learn Embedded Software Engineering",
+        "url": "https://www.youtube.com/watch?v=IOs6QDI-2MY",
+        "embedId": "IOs6QDI-2MY",
+        "channel": "Prof. Dr. Florian Leitner-Fischer",
+        "query": "embedded systems firmware engineering roadmap full course"
       },
       {
-        "title": "Inside the Daily Work of a Embedded Systems & IoT Firmware Engineer",
-        "query": "Embedded Systems & IoT Firmware Engineer day in the life career",
-        "embedId": null
+        "title": "The Ultimate Roadmap for Embedded Systems | How to become an Embedded Engineer in 2025",
+        "url": "https://www.youtube.com/watch?v=D7L1SmjQ3fo",
+        "embedId": "D7L1SmjQ3fo",
+        "channel": "Sanchit Kulkarni",
+        "query": "embedded systems firmware engineering roadmap full course"
       }
     ],
     "courses": [
@@ -10160,14 +10549,18 @@ export const careersData = [
     "youtubeSearchQuery": "geologist petroleum mining gate upsc geoscientist career",
     "featuredVideos": [
       {
-        "title": "Petroleum, Earth Resources & Critical Minerals Geologist Complete 2026 Roadmap",
-        "query": "geologist petroleum mining gate upsc geoscientist career roadmap",
-        "embedId": null
+        "title": "Petroleum Engineering क्या है? 🔥 | Scope, Salary, Jobs, Future & Reality",
+        "url": "https://www.youtube.com/watch?v=eqqPJPCCpQo",
+        "embedId": "eqqPJPCCpQo",
+        "channel": "Career by Vikas Sir",
+        "query": "geology career petroleum engineering scope"
       },
       {
-        "title": "Inside the Daily Work of a Petroleum, Earth Resources & Critical Minerals Geologist",
-        "query": "Petroleum, Earth Resources & Critical Minerals Geologist day in the life career",
-        "embedId": null
+        "title": "Petroleum Engineering | Career & Scope | Jobs | Salary (Is A Petroleum Engineering degree worth it?)",
+        "url": "https://www.youtube.com/watch?v=qA0L_IRIvRg",
+        "embedId": "qA0L_IRIvRg",
+        "channel": "Million$ and a cent",
+        "query": "geology career petroleum engineering scope"
       }
     ],
     "courses": [
@@ -10297,14 +10690,18 @@ export const careersData = [
     "youtubeSearchQuery": "fintech product manager payments architecture upi stripe roadmap",
     "featuredVideos": [
       {
-        "title": "FinTech & Digital Banking Payments Architect Complete 2026 Roadmap",
-        "query": "fintech product manager payments architecture upi stripe roadmap roadmap",
-        "embedId": null
+        "title": "How UPI Works: Real-Time Payments in India | Paypal | Zelle",
+        "url": "https://www.youtube.com/watch?v=iI2NaN_QVTI",
+        "embedId": "iI2NaN_QVTI",
+        "channel": "ByteMonk",
+        "query": "fintech payment systems upi architecture how it works"
       },
       {
-        "title": "Inside the Daily Work of a FinTech & Digital Banking Payments Architect",
-        "query": "FinTech & Digital Banking Payments Architect day in the life career",
-        "embedId": null
+        "title": "System Design of UPI Payments",
+        "url": "https://www.youtube.com/watch?v=fqySz1Me2pI",
+        "embedId": "fqySz1Me2pI",
+        "channel": "Piyush Garg",
+        "query": "fintech payment systems upi architecture how it works"
       }
     ],
     "courses": [
@@ -10432,14 +10829,18 @@ export const careersData = [
     "youtubeSearchQuery": "public health epidemiologist biostatistician who icmr career",
     "featuredVideos": [
       {
-        "title": "Public Health Epidemiologist & Biostatistician Complete 2026 Roadmap",
-        "query": "public health epidemiologist biostatistician who icmr career roadmap",
-        "embedId": null
+        "title": "Intro to Epidemiology: Crash Course Public Health #6",
+        "url": "https://www.youtube.com/watch?v=_luU3I03JwE",
+        "embedId": "_luU3I03JwE",
+        "channel": "CrashCourse",
+        "query": "what is epidemiology public health biostatistics explained"
       },
       {
-        "title": "Inside the Daily Work of a Public Health Epidemiologist & Biostatistician",
-        "query": "Public Health Epidemiologist & Biostatistician day in the life career",
-        "embedId": null
+        "title": "Epidemiology and Biostatistics: Introduction – Epidemiology | Lecturio",
+        "url": "https://www.youtube.com/watch?v=hxF8i-t3pP0",
+        "embedId": "hxF8i-t3pP0",
+        "channel": "Lecturio Medical",
+        "query": "what is epidemiology public health biostatistics explained"
       }
     ],
     "courses": [
@@ -10571,14 +10972,18 @@ export const careersData = [
     "youtubeSearchQuery": "vfx technical director houdini maya animation career roadmap",
     "featuredVideos": [
       {
-        "title": "3D Animation, VFX & Simulation Technical Director Complete 2026 Roadmap",
-        "query": "vfx technical director houdini maya animation career roadmap roadmap",
-        "embedId": null
+        "title": "How To Create CINEMATIC & VIRAL 3D Animations! (Full Course)",
+        "url": "https://www.youtube.com/watch?v=omCMr0PlgRs",
+        "embedId": "omCMr0PlgRs",
+        "channel": "Florin Flammer",
+        "query": "3d animation blender vfx pipeline full course tutorial"
       },
       {
-        "title": "Inside the Daily Work of a 3D Animation, VFX & Simulation Technical Director",
-        "query": "3D Animation, VFX & Simulation Technical Director day in the life career",
-        "embedId": null
+        "title": "Green Screen VFX Course using Blender and After effects | Blender Full VFX Course",
+        "url": "https://www.youtube.com/watch?v=Ytr05GmPRWA",
+        "embedId": "Ytr05GmPRWA",
+        "channel": "Pank Sharma",
+        "query": "3d animation blender vfx pipeline full course tutorial"
       }
     ],
     "courses": [
@@ -10707,14 +11112,18 @@ export const careersData = [
     "youtubeSearchQuery": "international tax transfer pricing career big4 ca roadmap",
     "featuredVideos": [
       {
-        "title": "Global Corporate Tax, Transfer Pricing & Valuation Specialist Complete 2026 Roadmap",
-        "query": "international tax transfer pricing career big4 ca roadmap roadmap",
-        "embedId": null
+        "title": "CA/CMA Final Revisions NOV/DEC 26  l Transfer Pricing l CA Bhanwar Borana",
+        "url": "https://www.youtube.com/watch?v=Aw6Mrtj9Zd0",
+        "embedId": "Aw6Mrtj9Zd0",
+        "channel": "CA Bhanwar Borana",
+        "query": "international taxation transfer pricing explained ca"
       },
       {
-        "title": "Inside the Daily Work of a Global Corporate Tax, Transfer Pricing & Valuation Specialist",
-        "query": "Global Corporate Tax, Transfer Pricing & Valuation Specialist day in the life career",
-        "embedId": null
+        "title": "CA Final DT: International Tax | Transfer Pricing | BEPS | Overview of Tax | Convention | CA Jasmeet",
+        "url": "https://www.youtube.com/watch?v=v__hq5Zv0U8",
+        "embedId": "v__hq5Zv0U8",
+        "channel": "CA Final by PW",
+        "query": "international taxation transfer pricing explained ca"
       }
     ],
     "courses": [
@@ -10843,14 +11252,18 @@ export const careersData = [
     "youtubeSearchQuery": "rocket propulsion engineer aerodynamic cfd career roadmap",
     "featuredVideos": [
       {
-        "title": "Jet Propulsion & Rocket Cryogenic Engine Engineer Complete 2026 Roadmap",
-        "query": "rocket propulsion engineer aerodynamic cfd career roadmap roadmap",
-        "embedId": null
+        "title": "Cryogenic Engines | The complete physics",
+        "url": "https://www.youtube.com/watch?v=3isXaIQ3Lkk",
+        "embedId": "3isXaIQ3Lkk",
+        "channel": "Sabin Civil Engineering",
+        "query": "how rocket engines work propulsion engineering"
       },
       {
-        "title": "Inside the Daily Work of a Jet Propulsion & Rocket Cryogenic Engine Engineer",
-        "query": "Jet Propulsion & Rocket Cryogenic Engine Engineer day in the life career",
-        "embedId": null
+        "title": "How SpaceX Reinvented The Rocket Engine!",
+        "url": "https://www.youtube.com/watch?v=nP9OaYUjvdE",
+        "embedId": "nP9OaYUjvdE",
+        "channel": "The Space Race",
+        "query": "how rocket engines work propulsion engineering"
       }
     ],
     "courses": [
@@ -10979,14 +11392,18 @@ export const careersData = [
     "youtubeSearchQuery": "bioinformatics computational biology genomics career roadmap python",
     "featuredVideos": [
       {
-        "title": "Bioinformatics & Computational Genomics Scientist Complete 2026 Roadmap",
-        "query": "bioinformatics computational biology genomics career roadmap python roadmap",
-        "embedId": null
+        "title": "FREE Bioinformatics Roadmap from a Bioinformatician",
+        "url": "https://www.youtube.com/watch?v=92fjCp1TjM0",
+        "embedId": "92fjCp1TjM0",
+        "channel": "Daniel Gallegos",
+        "query": "bioinformatics full course genomics computational biology python"
       },
       {
-        "title": "Inside the Daily Work of a Bioinformatics & Computational Genomics Scientist",
-        "query": "Bioinformatics & Computational Genomics Scientist day in the life career",
-        "embedId": null
+        "title": "Career Map to Become a Bioinformatics Scientist",
+        "url": "https://www.youtube.com/watch?v=njIciIuQbv8",
+        "embedId": "njIciIuQbv8",
+        "channel": "Biotecnika",
+        "query": "bioinformatics full course genomics computational biology python"
       }
     ],
     "courses": [
@@ -11116,14 +11533,18 @@ export const careersData = [
     "youtubeSearchQuery": "urban planning transportation engineer smart city career roadmap",
     "featuredVideos": [
       {
-        "title": "Smart City, Urban Transit & Sustainable Mobility Planner Complete 2026 Roadmap",
-        "query": "urban planning transportation engineer smart city career roadmap roadmap",
-        "embedId": null
+        "title": "Every Urban Planning Concept Explained in 9 Minutes",
+        "url": "https://www.youtube.com/watch?v=Pj1vNBdQ2GA",
+        "embedId": "Pj1vNBdQ2GA",
+        "channel": "Urban Planner Explained",
+        "query": "urban planning transportation engineering career"
       },
       {
-        "title": "Inside the Daily Work of a Smart City, Urban Transit & Sustainable Mobility Planner",
-        "query": "Smart City, Urban Transit & Sustainable Mobility Planner day in the life career",
-        "embedId": null
+        "title": "Transportation Engineering | Road Development & Planning | Shiv Kumar Singh | IIMT University Meerut",
+        "url": "https://www.youtube.com/watch?v=rXA11hPIG4E",
+        "embedId": "rXA11hPIG4E",
+        "channel": "IIMT UNIVERSITY MEERUT",
+        "query": "urban planning transportation engineering career"
       }
     ],
     "courses": [
