@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useDeferredValue } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Search, ArrowRight, Bookmark, BookmarkCheck,
@@ -9,6 +9,7 @@ import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
 import { CATEGORY_META } from '../utils/categoryMeta';
 import { resolvePrimaryVideo } from '../utils/youtube';
+import { trackChromaGlow } from '../utils/pointerGlow';
 
 export default function CareersPage() {
   const { 
@@ -21,6 +22,7 @@ export default function CareersPage() {
 
   // Filters State
   const [search, setSearch] = useState('');
+  const deferredSearch = useDeferredValue(search);
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [salaryFilter, setSalaryFilter] = useState('all'); // 'all' | '10plus' | '20plus' | '35plus' | 'usd100k'
   const [workStyleFilter, setWorkStyleFilter] = useState('all'); // 'all' | 'Remote-Friendly' | 'High-Growth' | 'Global-Mobility'
@@ -40,7 +42,7 @@ export default function CareersPage() {
       const matchesCat = selectedCategory === 'All' || c.category === selectedCategory;
 
       // 2. Search query match
-      const q = search.toLowerCase().trim();
+      const q = deferredSearch.toLowerCase().trim();
       const matchesQuery = !q || (
         c.name.toLowerCase().includes(q) ||
         c.description.toLowerCase().includes(q) ||
@@ -68,7 +70,7 @@ export default function CareersPage() {
 
       return matchesCat && matchesQuery && matchesSalary && matchesStyle;
     });
-  }, [search, selectedCategory, salaryFilter, workStyleFilter]);
+  }, [deferredSearch, selectedCategory, salaryFilter, workStyleFilter]);
 
   const toggleCompare = (career) => {
     if (compareList.some(c => c.id === career.id)) {
@@ -193,9 +195,9 @@ export default function CareersPage() {
         </div>
 
         {/* ===================================================================== */}
-        {/* AIRBNB CATEGORY ICON CAROUSEL                                        */}
+        {/* AIRBNB CATEGORY ICON CAROUSEL WITH LIGHT CHROMATIC BORDER GLOW        */}
         {/* ===================================================================== */}
-        <div className="flex overflow-x-auto gap-3 pb-3 mb-8 border-b border-slate-200 no-scrollbar">
+        <div className="flex overflow-x-auto gap-3 pt-1.5 pb-3.5 mb-8 border-b border-slate-200 no-scrollbar">
           {categories.map((cat) => {
             const meta = CATEGORY_META[cat] || { icon: Sparkles, label: cat };
             const Icon = meta.icon;
@@ -205,16 +207,18 @@ export default function CareersPage() {
             return (
               <button
                 key={cat}
+                type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-2xl whitespace-nowrap transition-all duration-200 cursor-pointer min-w-[100px] ${
+                onMouseMove={trackChromaGlow}
+                className={`chroma-tab flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-2xl whitespace-nowrap cursor-pointer min-w-[104px] ${
                   isSelected
-                    ? 'bg-white border-2 border-slate-900 shadow-sm text-slate-950 font-bold'
-                    : 'bg-white/60 hover:bg-white border border-slate-200/80 text-slate-600 hover:text-slate-900'
+                    ? 'chroma-tab-active bg-white border border-transparent text-slate-950 font-bold'
+                    : 'bg-white/80 hover:bg-white border border-slate-200/80 text-slate-600 hover:text-slate-900'
                 }`}
               >
-                <Icon className={`w-5 h-5 ${isSelected ? 'text-brand-600' : 'text-slate-400'}`} />
+                <Icon className={`w-5 h-5 transition-colors duration-150 ${isSelected ? 'text-brand-600' : 'text-slate-400'}`} />
                 <span className="text-[11px] leading-tight text-center">{meta.label}</span>
-                <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono ${
+                <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono transition-colors duration-150 ${
                   isSelected ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-500'
                 }`}>
                   {count}
@@ -309,7 +313,7 @@ export default function CareersPage() {
               return (
                 <div
                   key={career.id}
-                  className="pro-card rounded-2xl p-6 flex flex-col justify-between group apple-hover"
+                  className="pro-card perf-card rounded-2xl p-6 flex flex-col justify-between group apple-hover"
                 >
                   <div>
                     {/* Header Pills */}

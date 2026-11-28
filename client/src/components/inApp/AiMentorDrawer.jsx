@@ -1,50 +1,76 @@
-import React, { useState, useRef, useEffect } from 'react';
-import { X, Send, User, RefreshCw, MessageSquare } from 'lucide-react';
+import React, { useState, useRef, useEffect, useMemo } from 'react';
+import { useLocation } from 'react-router-dom';
+import { X, Send, User, RefreshCw, MessageSquare, Sparkles } from 'lucide-react';
 import { useAssessment } from '../../context/AssessmentContext';
 import { useAuth } from '../../context/AuthContext';
 import { api } from '../../services/api';
+import { careersData } from '../../data/careersData';
+import { getCareerSuggestedQuestions } from '../../utils/mentorPrompts';
+import { trackChromaGlow } from '../../utils/pointerGlow';
 import FormattedMessage from '../common/FormattedMessage';
 import { ClearPathIcon } from '../common/ClearPathLogo';
 
 export default function AiMentorDrawer() {
-  const { isAiMentorOpen, openAiMentor, closeAiMentor, mentorCareerContext } = useAssessment();
+  const location = useLocation();
+  const {
+    isAiMentorOpen,
+    openAiMentor,
+    closeAiMentor,
+    mentorCareerContext,
+    assessmentResult,
+  } = useAssessment();
   const { user, profile } = useAuth();
 
+  const [activeCareerId, setActiveCareerId] = useState(mentorCareerContext?.id || '');
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      content: "Welcome to ClearPath Career Advisory. Ask anything about career roadmaps, college degrees, entrance exams, portfolio projects, or salary expectations in India and globally."
-    }
+      content:
+        'Welcome to ClearPath Career Advisory. Select any career focus above or ask anything about roadmaps, college degrees, entrance exams, portfolio projects, or salaries in India and globally.',
+    },
   ]);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const messagesEndRef = useRef(null);
+  const lastAnnouncedCareerRef = useRef(null);
 
-  const suggestedQuestions = mentorCareerContext
-    ? [
-        `What are the most critical skills for ${mentorCareerContext.name}?`,
-        `What entry-level projects will get me hired in this field?`,
-        `How is the 5-year salary progression in India vs Global?`,
-        `What certifications or degrees are most respected?`
-      ]
-    : [
-        "Which high-growth tech careers suit analytical minds?",
-        "How can I prepare for UPSC/Civil Services while doing college?",
-        "What is the difference between AI Engineering and Data Science?",
-        "How do I choose between corporate jobs and higher studies?"
-      ];
-
+  // Sync career focus when opened explicitly for a career or opened on a /career/:id route
   useEffect(() => {
-    if (mentorCareerContext) {
-      setMessages(prev => [
-        ...prev,
-        {
-          role: 'assistant',
-          content: `Focus Career: ${mentorCareerContext.name}\n\nI can help break down the required roadmap, salary outlook (${mentorCareerContext.averageSalaryInr || '₹8 - 25 LPA'}), recommended college degrees, or portfolio projects. What would you like to explore?`
-        }
-      ]);
+    if (mentorCareerContext?.id) {
+      setActiveCareerId(mentorCareerContext.id);
+    } else if (isAiMentorOpen && location.pathname.startsWith('/career/')) {
+      const routeSlug = decodeURIComponent(location.pathname.replace('/career/', '').split('/')[0] || '');
+      const matched = careersData.find((c) => c.id === routeSlug);
+      if (matched) setActiveCareerId(matched.id);
     }
-  }, [mentorCareerContext]);
+  }, [mentorCareerContext, isAiMentorOpen, location.pathname]);
+
+  const activeCareer = useMemo(() => {
+    if (activeCareerId) {
+      return careersData.find((c) => c.id === activeCareerId) || mentorCareerContext || null;
+    }
+    return null;
+  }, [activeCareerId, mentorCareerContext]);
+
+  const suggestedQuestions = useMemo(
+    () => getCareerSuggestedQuestions(activeCareer, assessmentResult?.topCareers),
+    [activeCareer, assessmentResult?.topCareers]
+  );
+
+  // Announce focus change cleanly once per distinct career selection
+  useEffect(() => {
+    if (!isAiMentorOpen || !activeCareer?.id) return;
+    if (lastAnnouncedCareerRef.current === activeCareer.id) return;
+    lastAnnouncedCareerRef.current = activeCareer.id;
+
+    setMessages((prev) => [
+      ...prev,
+      {
+        role: 'assistant',
+        content: `Focus Career: **${activeCareer.name}**\n\nI can help break down its 4-phase roadmap, salary outlook (${activeCareer.averageSalaryInr || '₹8 - 25 LPA'}), recommended degrees, or starter projects. Try one of the updated questions below or ask your own!`,
+      },
+    ]);
+  }, [activeCareer, isAiMentorOpen]);
 
   useEffect(() => {
     if (isAiMentorOpen) {
@@ -52,36 +78,43 @@ export default function AiMentorDrawer() {
     }
   }, [messages, loading, isAiMentorOpen]);
 
+  const handleCareerSelectChange = (newId) => {
+    setActiveCareerId(newId);
+    if (!newId) {
+      lastAnnouncedCareerRef.current = null;
+    }
+  };
+
   const handleSend = async (textToSend = input) => {
     const q = textToSend.trim();
     if (!q || loading) return;
 
     setInput('');
     const userMsg = { role: 'user', content: q };
-    setMessages(prev => [...prev, userMsg]);
+    setMessages((prev) => [...prev, userMsg]);
     setLoading(true);
 
     try {
       const res = await api.chatWithMentor(
         q,
-        mentorCareerContext?.id || null,
+        activeCareer?.id || null,
         profile,
         messages,
         user?.id || null
       );
 
       if (res?.data?.reply) {
-        setMessages(prev => [...prev, { role: 'assistant', content: res.data.reply }]);
+        setMessages((prev) => [...prev, { role: 'assistant', content: res.data.reply }]);
       } else {
         throw new Error('No reply from advisory service');
       }
-    } catch (err) {
-      setMessages(prev => [
+    } catch {
+      setMessages((prev) => [
         ...prev,
         {
           role: 'assistant',
-          content: "Unable to connect to the advisory service right now. Please try again in a moment."
-        }
+          content: 'Unable to connect to the advisory service right now. Please try again in a moment.',
+        },
       ]);
     } finally {
       setLoading(false);
@@ -95,7 +128,8 @@ export default function AiMentorDrawer() {
         <button
           type="button"
           onClick={() => openAiMentor()}
-          className="fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white shadow-lg transition-colors font-semibold text-xs sm:text-sm cursor-pointer border border-slate-700"
+          onMouseMove={trackChromaGlow}
+          className="fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white shadow-lg font-semibold text-xs sm:text-sm cursor-pointer border border-slate-700 chroma-tab"
           aria-label="Open Career Advisor"
         >
           <MessageSquare className="w-4 h-4 text-brand-400" />
@@ -105,34 +139,59 @@ export default function AiMentorDrawer() {
 
       {/* Slide-over Drawer */}
       {isAiMentorOpen && (
-        <div className="fixed inset-0 z-50 flex justify-end bg-slate-950/40 backdrop-blur-xs">
-          <div 
+        <div
+          className="fixed inset-0 z-50 flex justify-end bg-slate-950/35"
+          onClick={closeAiMentor}
+        >
+          <div
             className="w-full max-w-md h-full bg-white shadow-2xl border-l border-slate-200 flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="px-5 py-4 border-b border-slate-200 bg-white flex items-center justify-between">
-              <div className="flex items-center gap-3">
-                <div className="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center">
-                  <ClearPathIcon className="w-4 h-4" />
+            <div className="px-5 py-4 border-b border-slate-200 bg-white space-y-3">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-3 min-w-0">
+                  <div className="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0">
+                    <ClearPathIcon className="w-4 h-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-bold text-slate-900">
+                      ClearPath Career Advisor
+                    </h3>
+                    <p className="text-[11px] text-slate-500 truncate">
+                      {activeCareer ? `Focus: ${activeCareer.name}` : 'Personalized Career Guidance'}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h3 className="text-sm font-bold text-slate-900">
-                    ClearPath Career Advisor
-                  </h3>
-                  <p className="text-[11px] text-slate-500 truncate max-w-[220px]">
-                    {mentorCareerContext ? `Focus: ${mentorCareerContext.name}` : "Personalized Career Guidance"}
-                  </p>
-                </div>
+                <button
+                  type="button"
+                  onClick={closeAiMentor}
+                  className="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer shrink-0"
+                  aria-label="Close Drawer"
+                >
+                  <X className="w-5 h-5" />
+                </button>
               </div>
-              <button
-                type="button"
-                onClick={closeAiMentor}
-                className="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
-                aria-label="Close Drawer"
-              >
-                <X className="w-5 h-5" />
-              </button>
+
+              {/* Dynamic Focus Career Selector */}
+              <div className="flex items-center gap-2 bg-slate-50 p-1.5 rounded-xl border border-slate-200/80">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 px-1.5 shrink-0 flex items-center gap-1">
+                  <Sparkles className="w-3 h-3 text-brand-600" />
+                  Role:
+                </span>
+                <select
+                  value={activeCareerId}
+                  onChange={(e) => handleCareerSelectChange(e.target.value)}
+                  className="w-full bg-white border border-slate-200 rounded-lg px-2.5 py-1 text-xs font-semibold text-slate-800 focus:outline-none focus:border-brand-600 cursor-pointer"
+                >
+                  <option value="">General Career Exploration</option>
+                  {careersData.map((c) => (
+                    <option key={c.id} value={c.id}>
+                      {c.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
             </div>
 
             {/* Conversation Messages */}
@@ -182,18 +241,26 @@ export default function AiMentorDrawer() {
               <div ref={messagesEndRef} />
             </div>
 
-            {/* Suggested Prompt Chips */}
+            {/* Dynamic Career-Specific Suggested Prompt Chips */}
             <div className="px-4 py-2.5 bg-white border-t border-slate-100">
-              <p className="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-2">
-                Suggested Questions
-              </p>
-              <div className="flex flex-wrap gap-1.5 max-h-24 overflow-y-auto">
+              <div className="flex items-center justify-between mb-2">
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                  Suggested Questions
+                </p>
+                {activeCareer && (
+                  <span className="text-[10px] font-bold text-brand-700 bg-brand-50 px-2 py-0.5 rounded truncate max-w-[190px]">
+                    {activeCareer.name}
+                  </span>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto py-0.5">
                 {suggestedQuestions.map((q, qIdx) => (
                   <button
-                    key={qIdx}
+                    key={`${activeCareerId || 'general'}-${qIdx}`}
                     type="button"
                     onClick={() => handleSend(q)}
-                    className="text-[11px] text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 border border-slate-200 px-2.5 py-1 rounded-full transition-colors text-left truncate max-w-full cursor-pointer"
+                    onMouseMove={trackChromaGlow}
+                    className="chroma-tab text-[11px] text-slate-700 hover:text-slate-950 bg-slate-50 hover:bg-white border border-slate-200 px-3 py-1 rounded-full text-left truncate max-w-full cursor-pointer"
                   >
                     {q}
                   </button>
@@ -213,8 +280,12 @@ export default function AiMentorDrawer() {
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Ask about skills, exams, colleges, or salaries..."
-                className="flex-1 px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:bg-white transition-all"
+                placeholder={
+                  activeCareer
+                    ? `Ask anything about ${activeCareer.name}...`
+                    : 'Ask about skills, exams, colleges, or salaries...'
+                }
+                className="flex-1 px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:bg-white transition-colors duration-150"
               />
               <button
                 type="submit"

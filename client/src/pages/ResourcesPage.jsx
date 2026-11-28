@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useDeferredValue } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Play, Search, ExternalLink, Clock, Layers, BookOpen,
@@ -8,6 +8,7 @@ import { resourcesData } from '../data/resourcesData';
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
 import { CATEGORY_META } from '../utils/categoryMeta';
+import { trackChromaGlow } from '../utils/pointerGlow';
 import {
   resolvePrimaryVideo,
   getYoutubeWatchUrl,
@@ -25,6 +26,7 @@ const RESOURCE_TYPES = [
 export default function ResourcesPage() {
   const { openInAppVideo, openInAppRoadmap } = useAssessment();
   const [search, setSearch] = useState('');
+  const deferredSearch = useDeferredValue(search);
   const [selectedType, setSelectedType] = useState('All');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [viewLayout, setViewLayout] = useState('byCareer'); // 'byCareer' | 'cards'
@@ -135,7 +137,7 @@ export default function ResourcesPage() {
 
   // Careers filtered by category & search for the "By Career (All 4 Types)" matrix view
   const filteredCareers = useMemo(() => {
-    const q = search.toLowerCase().trim();
+    const q = deferredSearch.toLowerCase().trim();
     return careersData.filter((career) => {
       const matchesCat = selectedCategory === 'All' || career.category === selectedCategory;
       if (!matchesCat) return false;
@@ -153,11 +155,11 @@ export default function ResourcesPage() {
       const inRoadmap = (career.roadmap || []).some((p) => p.phase.toLowerCase().includes(q));
       return inCareer || inVideo || inCourses || inGuides || inRoadmap;
     });
-  }, [selectedCategory, search]);
+  }, [selectedCategory, deferredSearch]);
 
   // Flat items filtered by category, type, and search
   const filteredItems = useMemo(() => {
-    const q = search.toLowerCase().trim();
+    const q = deferredSearch.toLowerCase().trim();
     return allFlatResources.filter((item) => {
       const matchesType = selectedType === 'All' || item.type.toLowerCase() === selectedType.toLowerCase();
       const matchesCat = selectedCategory === 'All' || item.category === selectedCategory;
@@ -171,7 +173,7 @@ export default function ResourcesPage() {
         (item.url || '').toLowerCase().includes(q)
       );
     });
-  }, [allFlatResources, selectedType, selectedCategory, search]);
+  }, [allFlatResources, selectedType, selectedCategory, deferredSearch]);
 
   // Dynamic top-right YouTube search query based on active context
   const topRightYoutubeQuery = useMemo(() => {
@@ -249,9 +251,9 @@ export default function ResourcesPage() {
         </div>
 
         {/* ===================================================================== */}
-        {/* INDUSTRY-WISE CATEGORY CAROUSEL ON TOP (MATCHING CAREERS PAGE)        */}
+        {/* INDUSTRY-WISE CATEGORY CAROUSEL ON TOP WITH CHROMATIC BORDER GLOW     */}
         {/* ===================================================================== */}
-        <div className="flex overflow-x-auto gap-3 pb-3 mb-7 border-b border-slate-200 no-scrollbar">
+        <div className="flex overflow-x-auto gap-3 pt-1.5 pb-3.5 mb-7 border-b border-slate-200 no-scrollbar">
           {categories.map((cat) => {
             const meta = CATEGORY_META[cat] || { icon: Sparkles, label: cat };
             const Icon = meta.icon;
@@ -265,15 +267,16 @@ export default function ResourcesPage() {
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-2xl whitespace-nowrap transition-all duration-200 cursor-pointer min-w-[105px] ${
+                onMouseMove={trackChromaGlow}
+                className={`chroma-tab flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-2xl whitespace-nowrap cursor-pointer min-w-[105px] ${
                   isSelected
-                    ? 'bg-white border-2 border-slate-900 shadow-sm text-slate-950 font-bold'
-                    : 'bg-white/60 hover:bg-white border border-slate-200/80 text-slate-600 hover:text-slate-900'
+                    ? 'chroma-tab-active bg-white border border-transparent text-slate-950 font-bold'
+                    : 'bg-white/80 hover:bg-white border border-slate-200/80 text-slate-600 hover:text-slate-900'
                 }`}
               >
-                <Icon className={`w-5 h-5 ${isSelected ? 'text-brand-600' : 'text-slate-400'}`} />
+                <Icon className={`w-5 h-5 transition-colors duration-150 ${isSelected ? 'text-brand-600' : 'text-slate-400'}`} />
                 <span className="text-[11px] leading-tight text-center">{meta.label}</span>
-                <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono ${
+                <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono transition-colors duration-150 ${
                   isSelected ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-500'
                 }`}>
                   {count}
@@ -294,7 +297,7 @@ export default function ResourcesPage() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search career, YouTube link, course, guide..."
-              className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:bg-white transition-all"
+              className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:bg-white transition-colors duration-150"
             />
           </div>
 
@@ -310,10 +313,11 @@ export default function ResourcesPage() {
                     key={t.key}
                     type="button"
                     onClick={() => setSelectedType(t.key)}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer flex items-center gap-1.5 ${
+                    onMouseMove={trackChromaGlow}
+                    className={`chroma-tab px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer flex items-center gap-1.5 border ${
                       selectedType === t.key
-                        ? 'bg-slate-900 text-white'
-                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                        ? 'chroma-tab-active bg-slate-900 border-transparent text-white'
+                        : 'bg-slate-100 hover:bg-white text-slate-600 hover:text-slate-900 border-transparent'
                     }`}
                   >
                     <span>{t.label}</span>
@@ -388,7 +392,7 @@ export default function ResourcesPage() {
               return (
                 <div
                   key={career.id}
-                  className="bg-white rounded-3xl p-6 border border-slate-200/90 hover:border-brand-300 shadow-xs hover:shadow-soft transition-all flex flex-col justify-between gap-5"
+                  className="bg-white perf-card apple-hover rounded-3xl p-6 border border-slate-200/90 hover:border-brand-300 shadow-xs flex flex-col justify-between gap-5"
                 >
                   {/* Career Header */}
                   <div>
@@ -581,7 +585,7 @@ export default function ResourcesPage() {
               return (
                 <div
                   key={item.id}
-                  className="bg-white rounded-3xl p-6 border border-slate-200/80 hover:border-brand-300 shadow-xs hover:shadow-soft transition-all flex flex-col justify-between group"
+                  className="bg-white perf-card apple-hover rounded-3xl p-6 border border-slate-200/80 hover:border-brand-300 shadow-xs flex flex-col justify-between group"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-3">

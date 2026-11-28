@@ -10,6 +10,7 @@ import {
 import confetti from 'canvas-confetti';
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
+import { trackChromaGlow } from '../utils/pointerGlow';
 import {
   extractYoutubeId,
   getYoutubeEmbedUrl,
@@ -374,15 +375,17 @@ export default function CareerDetailPage() {
         </header>
 
         {/* ========================================================================= */}
-        {/* EDITORIAL VIEW TABS (LINEAR-INSPIRED NAVIGATION)                         */}
+        {/* EDITORIAL VIEW TABS (LINEAR-INSPIRED + LIGHT CHROMATIC BORDER)            */}
         {/* ========================================================================= */}
-        <div className="flex items-center gap-2 border-b border-stone-200 mb-8 overflow-x-auto pb-px">
+        <div className="flex items-center gap-2.5 border-b border-stone-200 mb-8 overflow-x-auto py-1.5 no-scrollbar">
           <button
+            type="button"
             onClick={() => setActiveTab('dossier')}
-            className={`pb-3 px-1 text-xs sm:text-sm font-semibold border-b-2 transition-colors flex items-center gap-2 whitespace-nowrap cursor-pointer ${
+            onMouseMove={trackChromaGlow}
+            className={`chroma-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 whitespace-nowrap cursor-pointer border ${
               activeTab === 'dossier'
-                ? 'border-stone-900 text-stone-900'
-                : 'border-transparent text-stone-400 hover:text-stone-700'
+                ? 'chroma-tab-active bg-white border-transparent text-stone-950'
+                : 'border-stone-200/80 bg-white/60 text-stone-500 hover:text-stone-900 hover:bg-white'
             }`}
           >
             <Scroll className="w-4 h-4" />
@@ -390,26 +393,30 @@ export default function CareerDetailPage() {
           </button>
 
           <button
+            type="button"
             onClick={() => setActiveTab('roadmap')}
-            className={`pb-3 px-1 text-xs sm:text-sm font-semibold border-b-2 transition-colors flex items-center gap-2 whitespace-nowrap cursor-pointer ${
+            onMouseMove={trackChromaGlow}
+            className={`chroma-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 whitespace-nowrap cursor-pointer border ${
               activeTab === 'roadmap'
-                ? 'border-stone-900 text-stone-900'
-                : 'border-transparent text-stone-400 hover:text-stone-700'
+                ? 'chroma-tab-active bg-white border-transparent text-stone-950'
+                : 'border-stone-200/80 bg-white/60 text-stone-500 hover:text-stone-900 hover:bg-white'
             }`}
           >
             <Clock className="w-4 h-4" />
             <span>4-Phase Milestone Roadmap</span>
-            <span className="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full font-bold">
+            <span className="text-[10px] bg-stone-100 text-stone-700 px-2 py-0.5 rounded-full font-bold">
               {progressPercent}%
             </span>
           </button>
 
           <button
+            type="button"
             onClick={() => setActiveTab('resources')}
-            className={`pb-3 px-1 text-xs sm:text-sm font-semibold border-b-2 transition-colors flex items-center gap-2 whitespace-nowrap cursor-pointer ${
+            onMouseMove={trackChromaGlow}
+            className={`chroma-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold flex items-center gap-2 whitespace-nowrap cursor-pointer border ${
               activeTab === 'resources'
-                ? 'border-stone-900 text-stone-900'
-                : 'border-transparent text-stone-400 hover:text-stone-700'
+                ? 'chroma-tab-active bg-white border-transparent text-stone-950'
+                : 'border-stone-200/80 bg-white/60 text-stone-500 hover:text-stone-900 hover:bg-white'
             }`}
           >
             <Library className="w-4 h-4" />
