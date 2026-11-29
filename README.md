@@ -64,54 +64,64 @@ Unlike simplistic static questionnaires, ClearPath integrates:
 ## 📁 Repository Structure
 
 ```
-SahiChayan.Com/
-├── client/                          # React + Vite Frontend
-│   ├── public/                      # Static assets & icons
+ClearPath/
+├── .github/
+│   └── workflows/
+│       └── ci.yml                   # GitHub Actions CI pipeline
+│
+├── client/                          # React 18 + Vite Frontend
+│   ├── public/                      # Static assets directory
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── common/              # Navbar, Footer, Badges
-│   │   │   └── inApp/               # VideoModal, RoadmapModal, AiMentorDrawer
-│   │   ├── context/                 # AuthContext (Supabase), AssessmentContext
-│   │   ├── data/                    # 30+ Careers, 18 Traits, Resources Data
+│   │   │   ├── common/              # ClearPathLogo, ErrorBoundary, Footer, FormattedMessage, Navbar, ScrollToTop
+│   │   │   └── inApp/               # AiMentorDrawer, FieldResourcesHub, RoadmapModal, VideoModal
+│   │   ├── context/                 # AuthContext (Supabase & OTP), AssessmentContext
+│   │   ├── data/                    # 82 Careers, 36 Traits (9 Sectors), Degrees & Resources Data
 │   │   ├── pages/
-│   │   │   ├── LandingPage.jsx      # High-conversion modern landing page
-│   │   │   ├── AssessmentPage.jsx   # 18-trait slider engine & top-10 results
-│   │   │   ├── CareersPage.jsx      # Directory with search & side-by-side compare
-│   │   │   ├── CareerDetailPage.jsx # In-app career dossier & checklist
-│   │   │   ├── ResourcesPage.jsx    # Curated video masterclasses & roadmaps
-│   │   │   ├── MentorPage.jsx       # Dedicated AI Career Counselor full-page
-│   │   │   ├── DashboardPage.jsx    # User profile & saved bookmarks
-│   │   │   ├── LoginPage.jsx        # Auth with 1-Click Demo login
-│   │   │   └── RegisterPage.jsx     # User registration
-│   │   ├── services/                # Supabase client & API services
-│   │   ├── App.jsx                  # Main router & layout shell
-│   │   ├── index.css                # Tailwind directives & aesthetic light styles
-│   │   └── main.jsx                 # Entry point
+│   │   │   ├── LandingPage.jsx      # Interactive aptitude preview & overview landing page
+│   │   │   ├── AssessmentPage.jsx   # 36-trait 9-sector matrix & top-10 career matching engine
+│   │   │   ├── CareersPage.jsx      # 82-career industry directory, filters & side-by-side compare
+│   │   │   ├── CareerDetailPage.jsx # Editorial dossier, interactive roadmap, courses & YouTube player
+│   │   │   ├── ResourcesPage.jsx    # Industry-wise videos, roadmaps, courses & guides library
+│   │   │   ├── MentorPage.jsx       # Dedicated AI Career Advisor with career-dynamic prompts
+│   │   │   ├── DashboardPage.jsx    # User profile, saved careers & assessment history
+│   │   │   ├── LoginPage.jsx        # Email/OTP & demo login authentication
+│   │   │   └── RegisterPage.jsx     # User registration with OTP verification
+│   │   ├── services/                # Axios/fetch API client & Supabase client
+│   │   ├── utils/                   # categoryMeta, mentorPrompts, pointerGlow, youtube helpers
+│   │   ├── App.jsx                  # Main router & application layout shell
+│   │   ├── index.css                # Tailwind directives & GPU chromatic interactions
+│   │   └── main.jsx                 # React application entry point
+│   ├── .env.example                 # Frontend environment variable template
 │   ├── index.html                   # HTML template with Google Fonts
+│   ├── postcss.config.js            # PostCSS configuration
 │   ├── tailwind.config.js           # Design tokens, brand colors, soft shadows
 │   ├── vite.config.js               # Dev server & proxy settings
 │   ├── vercel.json                  # Vercel SPA rewrites configuration
 │   └── package.json
 │
-├── server/                          # Production Node.js / Express Backend
-│   ├── src/
-│   │   ├── config/                  # Supabase & Gemini AI initializers
-│   │   ├── controllers/             # AI mentor, Careers, Assessment, Resources
-│   │   ├── routes/                  # Express REST route handlers
-│   │   ├── data/                    # Master career database
-│   │   └── app.js                   # Express app with CORS & health check
-│   ├── server.js                    # HTTP server entry point with graceful shutdown
-│   ├── render.yaml                  # Render cloud deployment blueprint
-│   ├── .env.example                 # Backend environment variable template
-│   └── package.json
-│
 ├── database/
-│   ├── supabase_schema.sql          # 1-Click Supabase PostgreSQL Schema with RLS
-│   └── seed_data.sql                # Pre-populated careers & resource catalog
+│   ├── seed_data.sql                # Pre-populated careers & resource catalog
+│   └── supabase_schema.sql          # Supabase PostgreSQL Schema with Row Level Security (RLS)
 │
-├── .gitignore                       # Clean enterprise gitignore
+├── server/                          # Node.js / Express REST Backend
+│   ├── src/
+│   │   ├── config/                  # env, Gemini AI & Supabase initializers
+│   │   ├── controllers/             # ai, assessment, auth, career, resource & user controllers
+│   │   ├── data/                    # defaultCareers.js (82 career profiles & resources)
+│   │   ├── middlewares/             # authMiddleware, errorMiddleware, loggerMiddleware
+│   │   ├── routes/                  # ai, assessment, auth, career, resource & user Express routes
+│   │   ├── services/                # ai, assessment, auth, career, email (Brevo), otp & user services
+│   │   ├── utils/                   # responseHandler & validators
+│   │   └── app.js                   # Express app with CORS & health check
+│   ├── .env.example                 # Backend environment variable template
+│   ├── package.json
+│   ├── render.yaml                  # Render cloud deployment blueprint
+│   └── server.js                    # HTTP server entry point with graceful shutdown
+│
+├── .gitignore                       # Git exclusion rules
 ├── package.json                     # Monorepo root scripts
-└── README.md                        # Documentation
+└── README.md                        # Project documentation
 ```
 
 ---
