@@ -172,30 +172,31 @@ class _WebShellScreenState extends State<WebShellScreen> {
                   ),
                 ),
 
-              // Branded Splash Overlay until first paint finishes
+              // Branded Dark Cosmic Splash Overlay until first paint finishes
               IgnorePointer(
                 ignoring: _initialLoadComplete,
                 child: AnimatedOpacity(
                   opacity: _initialLoadComplete ? 0.0 : 1.0,
                   duration: const Duration(milliseconds: 260),
                   child: Container(
-                    color: AppTheme.bgCanvas,
+                    color: const Color(0xFF090D26),
                     alignment: Alignment.center,
                     child: const Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         ClearPathLogo(
-                          badgeSize: 54,
-                          fontSize: 25,
+                          badgeSize: 64,
+                          fontSize: 27,
                           subtitle: AppConfig.appSubtitle,
+                          darkSurface: true,
                         ),
-                        SizedBox(height: 20),
+                        SizedBox(height: 22),
                         SizedBox(
                           width: 24,
                           height: 24,
                           child: CircularProgressIndicator(
                             strokeWidth: 2.4,
-                            color: AppTheme.brandBlue,
+                            color: Color(0xFF38BDF8),
                           ),
                         ),
                       ],
