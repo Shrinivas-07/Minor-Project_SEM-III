@@ -4,6 +4,7 @@ class AppConfig {
 
   static const String appName = 'ClearPath';
   static const String appSubtitle = 'Career Discovery & Aptitude Engine';
+  static const String webAppUrl = 'https://sahichayan.vercel.app';
   static const String apiBaseUrl = 'https://sahichayan.onrender.com';
   static const Duration apiTimeout = Duration(seconds: 30);
 
