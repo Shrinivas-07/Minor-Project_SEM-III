@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { 
   ArrowRight, Lock, Mail, User, AlertCircle, 
   CheckCircle2, GraduationCap, School, Calendar, RotateCcw, ArrowLeft
@@ -10,6 +10,8 @@ import ClearPathLogo from '../components/common/ClearPathLogo';
 
 export default function RegisterPage() {
   const navigate = useNavigate();
+  const location = useLocation();
+  const redirectTo = location.state?.from?.pathname || '/';
   const { signUp, sendOtp, verifyOtp } = useAuth();
 
   const [step, setStep] = useState(1); // 1: account details, 2: 6-digit OTP verification
@@ -135,7 +137,7 @@ export default function RegisterPage() {
         educationLevel: degree.includes('Class') ? 'Secondary' : 'Undergraduate',
       });
 
-      navigate('/dashboard');
+      navigate(redirectTo, { replace: true });
     } catch (err) {
       setError(err.message || 'Verification or registration failed.');
     } finally {
@@ -164,6 +166,20 @@ export default function RegisterPage() {
               ? 'Save your career matches, academic track, and customized learning roadmaps.'
               : `Enter the 6-digit verification code sent to ${email}`}
           </p>
+        </div>
+
+        {/* Auth Mode Switcher */}
+        <div className="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-[#080B1D] border border-white/10 mb-6">
+          <Link
+            to="/login"
+            state={location.state}
+            className="py-2 rounded-lg text-xs font-semibold text-center text-slate-300 hover:text-white hover:bg-white/5 transition-colors"
+          >
+            Sign In
+          </Link>
+          <span className="py-2 rounded-lg text-xs font-bold text-center text-white bg-brand-600 shadow-sm">
+            New User? Register
+          </span>
         </div>
 
         {/* Notifications */}
