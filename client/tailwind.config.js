@@ -27,11 +27,41 @@ export default {
         success: {
           500: '#059669',
           600: '#047857',
+        },
+        // "Mix of Both" Student Startup Palette (Warm Cream + Space Indigo + Candy Brights)
+        cream: {
+          50: '#FFFDF9',
+          100: '#FFF8EC',
+          200: '#FEF0D6',
+        },
+        cosmic: {
+          950: '#100D30',
+          900: '#16123F',
+          800: '#211C5E',
+          700: '#2E287A',
+          600: '#4338CA',
+        },
+        candy: {
+          amber: '#FFB800',
+          mint: '#10B981',
+          coral: '#FF5C8A',
+          violet: '#8B5CF6',
+          cyan: '#06B6D4',
+        },
+        canvas: {
+          paper: '#FAF8F3',
+          sand: '#F3EFE6',
+        },
+        ink: {
+          indigo: '#17153B',
+          slate: '#334155',
         }
       },
       fontFamily: {
         sans: ['Inter', 'Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
         display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+        playful: ['Fredoka', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {
         '2xs': '0 1px 2px rgba(15, 23, 42, 0.04)',

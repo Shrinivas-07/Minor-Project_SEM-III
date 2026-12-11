@@ -1,0 +1,150 @@
+import {
+  Cpu, Rocket, HeartPulse, Palette, Shield, Scale,
+  TrendingUp, Wrench, Leaf, GraduationCap, Sparkles
+} from 'lucide-react';
+
+/**
+ * 60-30-10 EdTech Color Science System
+ * - 60% Warm Paper Canvas (#FAF8F3) -> lowers glare & sustains cognitive focus
+ * - 30% Deep Academic Indigo (#17153B) -> builds trust & crisp contrast
+ * - 10% Field-Specific Dopamine Accents -> guides attention & emotional delight
+ */
+export const FIELD_THEME_MAP = {
+  'Technology & AI': {
+    short: 'Software & AI',
+    icon: Cpu,
+    accentHex: '#3B82F6',
+    secondaryHex: '#06B6D4',
+    softBg: 'bg-blue-50/90',
+    border: 'border-blue-200',
+    text: 'text-blue-700',
+    pill: 'bg-blue-50 text-blue-700 border-blue-200',
+    gradient: 'from-blue-600 to-cyan-500',
+    glow: 'rgba(59, 130, 246, 0.22)',
+  },
+  'Aviation & Aerospace': {
+    short: 'Aviation & Space',
+    icon: Rocket,
+    accentHex: '#06B6D4',
+    secondaryHex: '#38BDF8',
+    softBg: 'bg-cyan-50/90',
+    border: 'border-cyan-200',
+    text: 'text-cyan-700',
+    pill: 'bg-cyan-50 text-cyan-800 border-cyan-200',
+    gradient: 'from-cyan-500 to-sky-600',
+    glow: 'rgba(6, 182, 212, 0.22)',
+  },
+  'Healthcare & Life Sciences': {
+    short: 'Medical & Bio',
+    icon: HeartPulse,
+    accentHex: '#10B981',
+    secondaryHex: '#14B8A6',
+    softBg: 'bg-emerald-50/90',
+    border: 'border-emerald-200',
+    text: 'text-emerald-700',
+    pill: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+    gradient: 'from-emerald-500 to-teal-500',
+    glow: 'rgba(16, 185, 129, 0.22)',
+  },
+  'Design & Creative': {
+    short: 'Design & Creative',
+    icon: Palette,
+    accentHex: '#F43F5E',
+    secondaryHex: '#FB7185',
+    softBg: 'bg-rose-50/90',
+    border: 'border-rose-200',
+    text: 'text-rose-700',
+    pill: 'bg-rose-50 text-rose-700 border-rose-200',
+    gradient: 'from-rose-500 to-pink-500',
+    glow: 'rgba(244, 63, 94, 0.22)',
+  },
+  'Government & Public Policy': {
+    short: 'Govt & Defence',
+    icon: Shield,
+    accentHex: '#F59E0B',
+    secondaryHex: '#F97316',
+    softBg: 'bg-amber-50/90',
+    border: 'border-amber-200',
+    text: 'text-amber-800',
+    pill: 'bg-amber-50 text-amber-800 border-amber-200',
+    gradient: 'from-amber-500 to-orange-500',
+    glow: 'rgba(245, 158, 11, 0.22)',
+  },
+  'Civil Services & Law': {
+    short: 'Law & Governance',
+    icon: Scale,
+    accentHex: '#D97706',
+    secondaryHex: '#F59E0B',
+    softBg: 'bg-amber-50/90',
+    border: 'border-amber-200',
+    text: 'text-amber-800',
+    pill: 'bg-amber-50 text-amber-800 border-amber-200',
+    gradient: 'from-amber-600 to-yellow-500',
+    glow: 'rgba(217, 119, 6, 0.22)',
+  },
+  'Finance & Business': {
+    short: 'Finance & Quant',
+    icon: TrendingUp,
+    accentHex: '#8B5CF6',
+    secondaryHex: '#6366F1',
+    softBg: 'bg-violet-50/90',
+    border: 'border-violet-200',
+    text: 'text-violet-700',
+    pill: 'bg-violet-50 text-violet-700 border-violet-200',
+    gradient: 'from-violet-600 to-indigo-500',
+    glow: 'rgba(139, 92, 246, 0.22)',
+  },
+  'Engineering & Manufacturing': {
+    short: 'Core Engineering',
+    icon: Wrench,
+    accentHex: '#EA580C',
+    secondaryHex: '#F59E0B',
+    softBg: 'bg-orange-50/90',
+    border: 'border-orange-200',
+    text: 'text-orange-700',
+    pill: 'bg-orange-50 text-orange-700 border-orange-200',
+    gradient: 'from-orange-500 to-amber-500',
+    glow: 'rgba(234, 88, 12, 0.22)',
+  },
+  'Engineering & Green Tech': {
+    short: 'Green Tech',
+    icon: Leaf,
+    accentHex: '#16A34A',
+    secondaryHex: '#10B981',
+    softBg: 'bg-green-50/90',
+    border: 'border-green-200',
+    text: 'text-green-700',
+    pill: 'bg-green-50 text-green-700 border-green-200',
+    gradient: 'from-green-600 to-emerald-500',
+    glow: 'rgba(22, 163, 74, 0.22)',
+  },
+  'Education & Research': {
+    short: 'Academic & R&D',
+    icon: GraduationCap,
+    accentHex: '#6366F1',
+    secondaryHex: '#8B5CF6',
+    softBg: 'bg-indigo-50/90',
+    border: 'border-indigo-200',
+    text: 'text-indigo-700',
+    pill: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+    gradient: 'from-indigo-600 to-violet-500',
+    glow: 'rgba(99, 102, 241, 0.22)',
+  },
+};
+
+export function getFieldTheme(category) {
+  return (
+    FIELD_THEME_MAP[category] || {
+      short: category || 'Career Track',
+      icon: Sparkles,
+      accentHex: '#2563EB',
+      secondaryHex: '#38BDF8',
+      softBg: 'bg-slate-50',
+      border: 'border-slate-200',
+      text: 'text-slate-700',
+      pill: 'bg-slate-50 text-slate-700 border-slate-200',
+      gradient: 'from-brand-600 to-sky-500',
+      glow: 'rgba(37, 99, 235, 0.18)',
+    }
+  );
+}

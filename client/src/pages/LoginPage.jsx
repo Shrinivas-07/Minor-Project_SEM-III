@@ -144,17 +144,17 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 py-12">
-      <div className="w-full max-w-md bg-white rounded-2xl p-8 sm:p-10 border border-slate-200 shadow-soft">
+    <div className="min-h-screen bg-[#070918] bg-subtle-grid flex items-center justify-center p-4 py-12 text-slate-100">
+      <div className="w-full max-w-md pro-card rounded-2xl p-8 sm:p-10">
         {/* Header */}
         <div className="text-center mb-8">
-          <Link to="/" className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-900 text-white mb-4 hover:bg-brand-600 transition-colors">
+          <Link to="/" className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand-600 text-white mb-4 hover:bg-brand-500 transition-colors">
             <ClearPathIcon className="w-5 h-5" />
           </Link>
-          <h1 className="text-2xl font-extrabold text-slate-900 tracking-tight">
+          <h1 className="text-2xl font-extrabold text-white tracking-tight">
             {mode === 'login' ? 'Sign in to ClearPath' : mode === 'forgot_email' ? 'Reset your password' : 'Enter verification code'}
           </h1>
-          <p className="text-sm text-slate-500 mt-1.5">
+          <p className="text-sm text-slate-300 mt-1.5">
             {mode === 'login'
               ? 'Access your saved careers, assessment score, and roadmaps.'
               : mode === 'forgot_email'
@@ -165,21 +165,21 @@ export default function LoginPage() {
 
         {/* Notifications */}
         {error && (
-          <div className="mb-5 p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs flex items-center gap-2.5">
-            <AlertCircle className="w-4 h-4 shrink-0 text-rose-600" />
+          <div className="mb-5 p-3.5 rounded-xl bg-rose-500/15 border border-rose-400/35 text-rose-200 text-xs flex items-center gap-2.5">
+            <AlertCircle className="w-4 h-4 shrink-0 text-rose-400" />
             <span className="leading-snug">{error}</span>
           </div>
         )}
 
         {successMsg && (
-          <div className="mb-5 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-600" />
+          <div className="mb-5 p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-400/35 text-emerald-200 text-xs flex items-center gap-2.5">
+            <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-400" />
             <span className="leading-snug">{successMsg}</span>
           </div>
         )}
 
         {devOtpHint && (
-          <div className="mb-5 p-3 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-mono flex items-center justify-between">
+          <div className="mb-5 p-3 rounded-xl bg-amber-500/15 border border-amber-400/35 text-amber-200 text-xs font-mono flex items-center justify-between">
             <span>{devOtpHint}</span>
             <button 
               type="button" 
@@ -187,7 +187,7 @@ export default function LoginPage() {
                 const code = devOtpHint.replace(/\D/g, '').slice(0, 6);
                 if (code.length === 6) setOtp(code.split(''));
               }}
-              className="font-sans font-semibold underline text-amber-900 hover:text-amber-700"
+              className="font-sans font-semibold underline text-amber-200 hover:text-white"
             >
               Auto-fill
             </button>
@@ -198,7 +198,7 @@ export default function LoginPage() {
         {mode === 'login' && (
           <form onSubmit={handleSignIn} className="space-y-5">
             <div>
-              <label className="text-xs font-semibold text-slate-700 block mb-1.5">Email address</label>
+              <label className="text-xs font-semibold text-slate-200 block mb-1.5">Email address</label>
               <div className="relative">
                 <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
@@ -206,7 +206,7 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="name@university.edu"
-                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 transition-all"
+                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#080B1D] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 transition-all"
                   required
                 />
               </div>
@@ -214,7 +214,7 @@ export default function LoginPage() {
 
             <div>
               <div className="flex items-center justify-between mb-1.5">
-                <label className="text-xs font-semibold text-slate-700">Password</label>
+                <label className="text-xs font-semibold text-slate-200">Password</label>
                 <button
                   type="button"
                   onClick={() => {
@@ -222,7 +222,7 @@ export default function LoginPage() {
                     setSuccessMsg('');
                     setMode('forgot_email');
                   }}
-                  className="text-xs font-semibold text-brand-600 hover:text-brand-700 transition-colors"
+                  className="text-xs font-semibold text-sky-400 hover:text-sky-300 transition-colors"
                 >
                   Forgot password?
                 </button>
@@ -234,13 +234,13 @@ export default function LoginPage() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full pl-10 pr-10 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 transition-all"
+                  className="w-full pl-10 pr-10 py-2.5 rounded-xl bg-[#080B1D] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 transition-all"
                   required
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-200"
                   aria-label="Toggle password visibility"
                 >
                   {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -251,7 +251,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-50 shadow-xs"
+              className="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-50 border-b-2 border-brand-800 tactile-btn"
             >
               <span>{loading ? 'Signing in...' : 'Sign In'}</span>
               <ArrowRight className="w-4 h-4" />
@@ -263,7 +263,7 @@ export default function LoginPage() {
         {mode === 'forgot_email' && (
           <form onSubmit={handleSendResetOtp} className="space-y-5">
             <div>
-              <label className="text-xs font-semibold text-slate-700 block mb-1.5">Registered email</label>
+              <label className="text-xs font-semibold text-slate-200 block mb-1.5">Registered email</label>
               <div className="relative">
                 <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
@@ -271,7 +271,7 @@ export default function LoginPage() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="name@university.edu"
-                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-600/15 transition-all"
+                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#080B1D] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 transition-all"
                   required
                 />
               </div>
@@ -280,7 +280,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-50"
+              className="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-50"
             >
               <span>{loading ? 'Sending code...' : 'Send Verification Code'}</span>
               <KeyRound className="w-4 h-4" />
@@ -292,7 +292,7 @@ export default function LoginPage() {
                 setError('');
                 setMode('login');
               }}
-              className="w-full py-2 text-xs font-medium text-slate-500 hover:text-slate-900 flex items-center justify-center gap-1.5 transition-colors"
+              className="w-full py-2 text-xs font-medium text-slate-300 hover:text-white flex items-center justify-center gap-1.5 transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Back to Sign In</span>
@@ -304,7 +304,7 @@ export default function LoginPage() {
         {mode === 'forgot_otp' && (
           <form onSubmit={handleResetPassword} className="space-y-5">
             <div>
-              <label className="text-xs font-semibold text-slate-700 block mb-2 text-center">
+              <label className="text-xs font-semibold text-slate-200 block mb-2 text-center">
                 6-digit verification code
               </label>
               <div className="flex justify-center gap-2" onPaste={handleOtpPaste}>
@@ -317,17 +317,17 @@ export default function LoginPage() {
                     value={digit}
                     onChange={(e) => handleOtpChange(e.target.value, idx)}
                     onKeyDown={(e) => handleOtpKeyDown(e, idx)}
-                    className="w-11 h-12 text-center text-lg font-mono font-bold rounded-xl bg-slate-50 border border-slate-300 text-slate-900 focus:outline-none focus:border-brand-600 focus:bg-white focus:ring-2 focus:ring-brand-600/15 transition-all"
+                    className="w-11 h-12 text-center text-lg font-mono font-bold rounded-xl bg-[#080B1D] border border-white/20 text-white focus:outline-none focus:border-sky-400 transition-all"
                   />
                 ))}
               </div>
               <div className="flex items-center justify-between mt-3 px-1">
-                <span className="text-xs text-slate-500">Didn't receive code?</span>
+                <span className="text-xs text-slate-400">Didn't receive code?</span>
                 <button
                   type="button"
                   disabled={resendTimer > 0 || loading}
                   onClick={handleSendResetOtp}
-                  className="text-xs font-semibold text-brand-600 hover:text-brand-700 disabled:text-slate-400 transition-colors flex items-center gap-1"
+                  className="text-xs font-semibold text-sky-400 hover:text-sky-300 disabled:text-slate-500 transition-colors flex items-center gap-1"
                 >
                   <RotateCcw className="w-3 h-3" />
                   <span>{resendTimer > 0 ? `Resend in ${resendTimer}s` : 'Resend Code'}</span>
@@ -336,7 +336,7 @@ export default function LoginPage() {
             </div>
 
             <div>
-              <label className="text-xs font-semibold text-slate-700 block mb-1.5">New password</label>
+              <label className="text-xs font-semibold text-slate-200 block mb-1.5">New password</label>
               <div className="relative">
                 <Lock className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
@@ -344,14 +344,14 @@ export default function LoginPage() {
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="Minimum 6 characters"
-                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 transition-all"
+                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#080B1D] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 transition-all"
                   required
                 />
               </div>
             </div>
 
             <div>
-              <label className="text-xs font-semibold text-slate-700 block mb-1.5">Confirm new password</label>
+              <label className="text-xs font-semibold text-slate-200 block mb-1.5">Confirm new password</label>
               <div className="relative">
                 <ShieldCheck className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
@@ -359,7 +359,7 @@ export default function LoginPage() {
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
                   placeholder="Repeat new password"
-                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 transition-all"
+                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#080B1D] border border-white/15 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 transition-all"
                   required
                 />
               </div>
@@ -368,7 +368,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-50"
+              className="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-50"
             >
               <span>{loading ? 'Updating Password...' : 'Verify & Reset Password'}</span>
               <CheckCircle2 className="w-4 h-4" />
@@ -380,7 +380,7 @@ export default function LoginPage() {
                 setError('');
                 setMode('login');
               }}
-              className="w-full py-2 text-xs font-medium text-slate-500 hover:text-slate-900 flex items-center justify-center gap-1.5 transition-colors"
+              className="w-full py-2 text-xs font-medium text-slate-300 hover:text-white flex items-center justify-center gap-1.5 transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               <span>Back to Sign In</span>
@@ -389,10 +389,10 @@ export default function LoginPage() {
         )}
 
         {/* Footer Link */}
-        <div className="mt-8 pt-6 border-t border-slate-100 text-center">
-          <p className="text-xs text-slate-500">
+        <div className="mt-8 pt-6 border-t border-white/10 text-center">
+          <p className="text-xs text-slate-300">
             New to ClearPath?{' '}
-            <Link to="/register" className="font-semibold text-brand-600 hover:text-brand-700 transition-colors">
+            <Link to="/register" className="font-semibold text-sky-400 hover:text-sky-300 transition-colors">
               Create a student account
             </Link>
           </p>
