@@ -5,7 +5,7 @@ import {
   KeyRound, CheckCircle2, RotateCcw, ShieldCheck, ArrowLeft, Eye, EyeOff
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import { ClearPathIcon } from '../components/common/ClearPathLogo';
+import ClearPathLogo from '../components/common/ClearPathLogo';
 
 export default function LoginPage() {
   const navigate = useNavigate();
@@ -148,8 +148,8 @@ export default function LoginPage() {
       <div className="w-full max-w-md pro-card rounded-2xl p-8 sm:p-10">
         {/* Header */}
         <div className="text-center mb-8">
-          <Link to="/" className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand-600 text-white mb-4 hover:bg-brand-500 transition-colors">
-            <ClearPathIcon className="w-5 h-5" />
+          <Link to="/" className="inline-block group mb-4">
+            <ClearPathLogo variant="dark" size="md" />
           </Link>
           <h1 className="text-2xl font-extrabold text-white tracking-tight">
             {mode === 'login' ? 'Sign in to ClearPath' : mode === 'forgot_email' ? 'Reset your password' : 'Enter verification code'}

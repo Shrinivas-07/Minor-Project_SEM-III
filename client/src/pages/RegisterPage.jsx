@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { DEGREE_CATEGORIES } from '../data/degreesData';
-import { ClearPathIcon } from '../components/common/ClearPathLogo';
+import ClearPathLogo from '../components/common/ClearPathLogo';
 
 export default function RegisterPage() {
   const navigate = useNavigate();
@@ -148,8 +148,8 @@ export default function RegisterPage() {
       <div className="w-full max-w-lg pro-card rounded-2xl p-8 sm:p-10">
         {/* Header */}
         <div className="text-center mb-8">
-          <Link to="/" className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand-600 text-white mb-4 hover:bg-brand-500 transition-colors">
-            <ClearPathIcon className="w-5 h-5" />
+          <Link to="/" className="inline-block group mb-4">
+            <ClearPathLogo variant="dark" size="md" />
           </Link>
           <div className="mb-2">
             <span className="inline-block px-2.5 py-0.5 rounded-full bg-white/10 border border-white/15 text-[11px] font-semibold text-sky-300">
