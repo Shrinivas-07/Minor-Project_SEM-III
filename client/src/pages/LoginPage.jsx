@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { 
   ArrowRight, Lock, Mail, AlertCircle, 
   KeyRound, CheckCircle2, RotateCcw, ShieldCheck, ArrowLeft, Eye, EyeOff
@@ -9,6 +9,8 @@ import ClearPathLogo from '../components/common/ClearPathLogo';
 
 export default function LoginPage() {
   const navigate = useNavigate();
+  const location = useLocation();
+  const redirectTo = location.state?.from?.pathname || '/';
   const { signIn, sendOtp, resetPassword } = useAuth();
 
   const [mode, setMode] = useState('login'); // 'login' | 'forgot_email' | 'forgot_otp'
@@ -71,7 +73,7 @@ export default function LoginPage() {
 
     try {
       await signIn(email, password);
-      navigate('/dashboard');
+      navigate(redirectTo, { replace: true });
     } catch (err) {
       setError(err.message || 'Login failed. Please verify your email and password.');
     } finally {
@@ -129,7 +131,7 @@ export default function LoginPage() {
       setTimeout(async () => {
         try {
           await signIn(email, newPassword);
-          navigate('/dashboard');
+          navigate(redirectTo, { replace: true });
         } catch {
           setMode('login');
           setPassword(newPassword);
@@ -161,6 +163,20 @@ export default function LoginPage() {
               ? 'Enter your email address to receive a 6-digit security code.'
               : `Enter the 6-digit code sent to ${email}`}
           </p>
+        </div>
+
+        {/* Auth Mode Switcher */}
+        <div className="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-[#080B1D] border border-white/10 mb-6">
+          <span className="py-2 rounded-lg text-xs font-bold text-center text-white bg-brand-600 shadow-sm">
+            Sign In
+          </span>
+          <Link
+            to="/register"
+            state={location.state}
+            className="py-2 rounded-lg text-xs font-semibold text-center text-slate-300 hover:text-white hover:bg-white/5 transition-colors"
+          >
+            New User? Register
+          </Link>
         </div>
 
         {/* Notifications */}
