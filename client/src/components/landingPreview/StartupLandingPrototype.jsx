@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 import { useAssessment } from '../../context/AssessmentContext';
 import { soundEngine } from '../../utils/soundEngine';
-import { ClearPathIcon } from '../common/ClearPathLogo';
+import ClearPathLogo from '../common/ClearPathLogo';
 import LandingPage from '../../pages/LandingPage';
 import AssessmentPage from '../../pages/AssessmentPage';
 import CareersPage from '../../pages/CareersPage';
@@ -76,19 +76,9 @@ export default function StartupLandingPrototype({
               soundEngine.playPop();
               setScreen('home');
             }}
-            className="flex items-center gap-2.5 group shrink-0 cursor-pointer"
+            className="group shrink-0 cursor-pointer text-left"
           >
-            <div className="w-9 h-9 rounded-xl bg-brand-600/20 border border-brand-400/30 flex items-center justify-center text-white shadow-sm group-hover:scale-105 transition-transform">
-              <ClearPathIcon className="w-5 h-5 text-sky-400" />
-            </div>
-            <div className="flex flex-col text-left">
-              <span className="font-display font-extrabold text-lg tracking-tight text-white leading-none">
-                Clear<span className="text-brand-400">Path</span>
-              </span>
-              <span className="text-[10px] font-medium text-slate-400 mt-0.5 leading-none">
-                Career Architecture
-              </span>
-            </div>
+            <ClearPathLogo variant="dark" size="md" subtitle="Career Guidance Platform" />
           </button>
 
           {!isCompact && (
@@ -311,10 +301,9 @@ export default function StartupLandingPrototype({
       {/* Dark Footer */}
       <footer className="bg-[#050714] text-slate-300 py-10 px-4 sm:px-6 lg:px-8 border-t border-white/10 pb-24">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-          <div className="flex items-center gap-2.5">
-            <ClearPathIcon className="w-5 h-5 text-sky-400" />
-            <span className="font-display font-bold text-white text-sm">ClearPath</span>
-            <span className="text-slate-400">Career Discovery &amp; Educational Roadmaps</span>
+          <div className="flex items-center gap-3">
+            <ClearPathLogo variant="dark" size="sm" />
+            <span className="text-slate-400 hidden sm:inline">Career Discovery &amp; Educational Roadmaps</span>
           </div>
           <div className="flex flex-wrap items-center gap-4 font-semibold">
             {APP_SCREENS.map((s) => (

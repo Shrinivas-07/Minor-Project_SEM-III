@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
 import {
   ArrowRight, Play, TrendingUp, BookOpen,
-  MessageSquare, Sliders, CheckCircle2, Layers, Sparkles
+  MessageSquare, Sliders, CheckCircle2, Layers
 } from 'lucide-react';
 import { careersData } from '../data/careersData';
 import { useAssessment } from '../context/AssessmentContext';
@@ -86,19 +86,6 @@ export default function LandingPage() {
         />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          {/* Top Kicker Label */}
-          <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.35 }}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#13183A] border border-white/15 text-slate-200 text-xs font-semibold mb-6 tracking-wide shadow-sm"
-          >
-            <Sparkles className="w-3.5 h-3.5 text-sky-400" />
-            <span className="uppercase tracking-widest text-[10.5px] text-slate-100">Intelligent Career Architecture</span>
-            <span className="w-1 h-1 rounded-full bg-slate-500" />
-            <span className="text-sky-300 font-medium">ClearPath 2.0</span>
-          </motion.div>
-
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left Column: Bold Typography & Action Controls */}
             <motion.div

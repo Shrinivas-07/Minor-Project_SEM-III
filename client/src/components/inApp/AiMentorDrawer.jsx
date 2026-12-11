@@ -151,8 +151,8 @@ export default function AiMentorDrawer() {
             <div className="px-5 py-4 border-b border-white/10 bg-[#0D122C] space-y-3">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3 min-w-0">
-                  <div className="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0">
-                    <ClearPathIcon className="w-4 h-4" />
+                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#19245B] via-[#10163E] to-[#080B22] border border-sky-400/35 shadow-[0_2px_12px_rgba(56,189,248,0.35)] flex items-center justify-center shrink-0">
+                    <ClearPathIcon className="w-7 h-7" />
                   </div>
                   <div className="min-w-0">
                     <h3 className="text-sm font-bold text-white">
