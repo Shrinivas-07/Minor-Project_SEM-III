@@ -1,0 +1,26 @@
+<svg width="240" height="240" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M22 24 L25 31 L32 34 L25 37 L22 44 L19 37 L12 34 L19 31 Z" fill="#FFB800"/>
+  <path d="M116 20 L118 25 L123 27 L118 29 L116 34 L114 29 L109 27 L114 25 Z" fill="#10B981"/>
+  <circle cx="122" cy="84" r="4" fill="#FF5C8A"/>
+  <path d="M35 39 C29 22 45 19 52 30 Z" fill="#2563EB"/>
+  <path d="M37 32 C34 25 42 23 46 28 Z" fill="#FFB800"/>
+  <path d="M105 39 C111 22 95 19 88 30 Z" fill="#2563EB"/>
+  <path d="M103 32 C106 25 98 23 94 28 Z" fill="#FFB800"/>
+  <path d="M26 64 C11 54 15 80 30 88 Z" fill="#1D4ED8" stroke="#100D30" stroke-width="3"/>
+  <path d="M114 64 C129 54 125 80 110 88 Z" fill="#1D4ED8" stroke="#100D30" stroke-width="3"/>
+  <rect x="30" y="28" width="80" height="88" rx="40" fill="#2563EB" stroke="#100D30" stroke-width="3.5"/>
+  <rect x="42" y="74" width="56" height="36" rx="22" fill="#FFFDF9"/>
+  <circle cx="70" cy="92" r="13" fill="#16123F"/>
+  <path d="M64 98 C66 94 70 90 76 85 M71 85 H76 V90" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="98" r="2" fill="#FFB800"/>
+  <rect x="37" y="38" width="66" height="36" rx="18" fill="#16123F" stroke="#60A5FA" stroke-width="2.5"/>
+  <path d="M49 58 Q55 49 61 58" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M79 58 Q85 49 91 58" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="45" cy="63" rx="4.5" ry="2.5" fill="#FF5C8A" opacity="0.85"/>
+  <ellipse cx="95" cy="63" rx="4.5" ry="2.5" fill="#FF5C8A" opacity="0.85"/>
+  <path d="M66 59 L74 59 L70 65 Z" fill="#FFB800" stroke="#100D30" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="70" y1="28" x2="70" y2="17" stroke="#100D30" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="70" cy="14" r="5.5" fill="#FFB800" stroke="#100D30" stroke-width="2.5"/>
+  <rect x="49" y="113" width="14" height="8" rx="4" fill="#FFB800" stroke="#100D30" stroke-width="2.5"/>
+  <rect x="77" y="113" width="14" height="8" rx="4" fill="#FFB800" stroke="#100D30" stroke-width="2.5"/>
+</svg>

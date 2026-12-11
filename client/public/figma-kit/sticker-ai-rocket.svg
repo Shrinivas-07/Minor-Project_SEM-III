@@ -1,0 +1,8 @@
+<svg width="160" height="80" viewBox="0 0 160 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="10" width="152" height="62" rx="31" fill="#100D30"/>
+  <rect x="4" y="4" width="152" height="62" rx="31" fill="#FFB800" stroke="#100D30" stroke-width="3"/>
+  <circle cx="34" cy="35" r="18" fill="#16123F"/>
+  <path d="M34 22 L37 31 L46 34 L37 37 L34 46 L31 37 L22 34 L31 31 Z" fill="#38BDF8"/>
+  <text x="60" y="32" fill="#100D30" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="13">96% FIT</text>
+  <text x="60" y="48" fill="#16123F" font-family="Inter, sans-serif" font-weight="700" font-size="10">TOP MATCH</text>
+</svg>

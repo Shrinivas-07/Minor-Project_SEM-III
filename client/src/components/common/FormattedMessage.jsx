@@ -56,7 +56,7 @@ function renderInline(text, isDark = false) {
  * Eliminates raw '###', '**', '---' and renders clear topic headings,
  * sub-topics, numbered lists, bullet points, and tables.
  */
-export default function FormattedMessage({ content = '', isDark = false }) {
+export default function FormattedMessage({ content = '', isDark = true }) {
   if (!content) return null;
 
   const lines = content.split('\n');

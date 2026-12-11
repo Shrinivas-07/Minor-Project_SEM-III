@@ -95,25 +95,25 @@ export default function MentorPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 py-8">
+    <div className="min-h-screen bg-[#070918] bg-subtle-grid text-slate-100 py-8">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-semibold mb-2">
-              <MessageSquare className="w-3.5 h-3.5 text-brand-600" /> ClearPath Career Advisor
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#13183A] border border-white/15 text-slate-200 text-xs font-semibold mb-2">
+              <MessageSquare className="w-3.5 h-3.5 text-sky-400" /> ClearPath Career Advisor
             </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
               Personalized Career Advisory
             </h1>
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="text-xs text-slate-500 font-medium">Focus Career:</span>
+            <span className="text-xs text-slate-300 font-medium">Focus Career:</span>
             <select
               value={selectedCareerId}
               onChange={(e) => handleCareerChange(e.target.value)}
-              className="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-semibold text-slate-800 focus:outline-none focus:border-brand-600 cursor-pointer"
+              className="px-3 py-1.5 rounded-lg bg-[#111635] border border-white/15 text-xs font-semibold text-white focus:outline-none focus:border-sky-400 cursor-pointer"
             >
               <option value="">General Career Exploration</option>
               {careersData.map((c) => (
@@ -124,8 +124,8 @@ export default function MentorPage() {
         </div>
 
         {/* Chat Container */}
-        <div className="bg-white rounded-2xl border border-slate-200 shadow-soft overflow-hidden flex flex-col h-[72vh]">
-          <div className="flex-1 overflow-y-auto p-6 space-y-5 bg-slate-50/50">
+        <div className="pro-card rounded-2xl overflow-hidden flex flex-col h-[72vh]">
+          <div className="flex-1 overflow-y-auto p-6 space-y-5 bg-[#080B1D]/80">
             {messages.map((msg, idx) => {
               const isAdvisor = msg.role === 'assistant';
               return (
@@ -135,7 +135,7 @@ export default function MentorPage() {
                 >
                   <div
                     className={`w-8 h-8 rounded-lg flex items-center justify-center text-xs shrink-0 ${
-                      isAdvisor ? 'bg-slate-900 text-white' : 'bg-brand-600 text-white'
+                      isAdvisor ? 'bg-[#171E47] border border-white/15 text-sky-300' : 'bg-brand-600 text-white'
                     }`}
                   >
                     {isAdvisor ? <ClearPathIcon className="w-4 h-4" /> : <User className="w-4 h-4" />}
@@ -144,12 +144,12 @@ export default function MentorPage() {
                   <div
                     className={`max-w-[88%] rounded-2xl p-4 sm:p-5 text-xs sm:text-sm leading-relaxed ${
                       isAdvisor
-                        ? 'bg-white text-slate-800 border border-slate-200 shadow-card'
-                        : 'bg-slate-900 text-white'
+                        ? 'bg-[#111635] text-slate-100 border border-white/15 shadow-card'
+                        : 'bg-brand-600 text-white'
                     }`}
                   >
                     {isAdvisor ? (
-                      <FormattedMessage content={msg.content} />
+                      <FormattedMessage content={msg.content} isDark={true} />
                     ) : (
                       <div className="whitespace-pre-line">{msg.content}</div>
                     )}
@@ -160,12 +160,12 @@ export default function MentorPage() {
 
             {loading && (
               <div className="flex items-start gap-3">
-                <div className="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center">
+                <div className="w-8 h-8 rounded-lg bg-[#171E47] border border-white/15 text-sky-300 flex items-center justify-center">
                   <ClearPathIcon className="w-4 h-4" />
                 </div>
-                <div className="bg-white border border-slate-200 rounded-xl px-4 py-3 shadow-card flex items-center gap-2.5">
-                  <RefreshCw className="w-4 h-4 text-brand-600 animate-spin" />
-                  <span className="text-xs font-medium text-slate-500">
+                <div className="bg-[#111635] border border-white/15 rounded-xl px-4 py-3 shadow-card flex items-center gap-2.5">
+                  <RefreshCw className="w-4 h-4 text-sky-400 animate-spin" />
+                  <span className="text-xs font-medium text-slate-300">
                     Consulting ClearPath Advisor...
                   </span>
                 </div>
@@ -175,9 +175,9 @@ export default function MentorPage() {
           </div>
 
           {/* Dynamic Career-Specific Starter Prompts */}
-          <div className="px-6 py-3 bg-white border-t border-slate-100 space-y-1.5">
+          <div className="px-6 py-3 bg-[#0E1330] border-t border-white/10 space-y-1.5">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[11px] font-semibold text-slate-400">
+              <span className="text-[11px] font-semibold text-slate-300">
                 Suggested{selectedCareer ? ` for ${selectedCareer.name}` : ''}:
               </span>
             </div>
@@ -188,7 +188,7 @@ export default function MentorPage() {
                   type="button"
                   onClick={() => handleSend(p)}
                   onMouseMove={trackChromaGlow}
-                  className="chroma-tab text-xs text-slate-700 hover:text-slate-950 bg-slate-50 hover:bg-white border border-slate-200 px-3 py-1.5 rounded-full whitespace-nowrap cursor-pointer"
+                  className="chroma-tab text-xs text-slate-200 hover:text-white bg-white/5 hover:bg-white/10 border border-white/15 px-3 py-1.5 rounded-full whitespace-nowrap cursor-pointer"
                 >
                   {p}
                 </button>
@@ -202,7 +202,7 @@ export default function MentorPage() {
               e.preventDefault();
               handleSend();
             }}
-            className="p-4 bg-white border-t border-slate-200 flex items-center gap-3"
+            className="p-4 bg-[#0B0F26] border-t border-white/10 flex items-center gap-3"
           >
             <input
               type="text"
@@ -213,12 +213,12 @@ export default function MentorPage() {
                   ? `Ask about ${selectedCareer.name} skills, exams, or salary...`
                   : 'Ask about college degrees, entrance exams, roadmaps, or salaries...'
               }
-              className="flex-1 px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:bg-white transition-colors duration-150"
+              className="flex-1 px-4 py-3 rounded-xl bg-[#13183A] border border-white/15 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 transition-colors duration-150"
             />
             <button
               type="submit"
               disabled={!input.trim() || loading}
-              className="px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 disabled:opacity-50 text-white font-semibold text-xs sm:text-sm transition-colors flex items-center gap-2 shrink-0 cursor-pointer"
+              className="px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-500 disabled:opacity-50 text-white font-semibold text-xs sm:text-sm transition-colors flex items-center gap-2 shrink-0 cursor-pointer"
             >
               <span>Send</span>
               <Send className="w-4 h-4" />

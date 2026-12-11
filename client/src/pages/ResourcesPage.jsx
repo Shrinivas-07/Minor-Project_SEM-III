@@ -207,41 +207,38 @@ export default function ResourcesPage() {
   const showGroupedMatrix = selectedType === 'All' && viewLayout === 'byCareer';
 
   return (
-    <div className="min-h-screen bg-slate-50 py-10">
+    <div className="min-h-screen bg-[#070918] bg-subtle-grid text-slate-100 py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* ===================================================================== */}
-        {/* HEADER WITH TOP-RIGHT "SEARCH ON YOUTUBE" SECTION                     */}
-        {/* ===================================================================== */}
+        {/* HEADER WITH TOP-RIGHT "SEARCH ON YOUTUBE" SECTION */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-700 text-xs font-semibold mb-3">
-              <span className="w-1.5 h-1.5 rounded-full bg-brand-600 animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#13183A] border border-white/15 text-slate-200 text-xs font-semibold mb-3">
+              <span className="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse" />
               <span>Learning Directory • All {careersData.length} Industry Pathways Covered</span>
             </div>
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-1">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mt-1">
               Guides, roadmaps, courses &amp; verified video library
             </h1>
-            <p className="text-slate-600 text-sm mt-2 leading-relaxed">
+            <p className="text-slate-300 text-sm mt-2 leading-relaxed">
               Browse every industry field and access each career&apos;s verified in-app YouTube video link, 4-phase roadmap, university courses, and official guides.
             </p>
           </div>
 
-          {/* Top-Right Search on YouTube Section (matching Career Page resource section) */}
-          <div className="bg-white rounded-2xl p-4 border border-slate-200 shadow-card flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end justify-between gap-2.5 shrink-0 lg:max-w-xs w-full lg:w-auto">
+          <div className="pro-card rounded-2xl p-4 flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end justify-between gap-2.5 shrink-0 lg:max-w-xs w-full lg:w-auto">
             <div className="lg:text-right">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-rose-600 flex items-center lg:justify-end gap-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-rose-400 flex items-center lg:justify-end gap-1">
                 <Youtube className="w-3.5 h-3.5" /> Live YouTube Exploration
               </span>
-              <p className="text-[11px] text-slate-500 mt-0.5 truncate max-w-[260px]">
-                Topic: <strong className="text-slate-700">{search.trim() || (selectedCategory !== 'All' ? selectedCategory : 'All Career Fields')}</strong>
+              <p className="text-[11px] text-slate-300 mt-0.5 truncate max-w-[260px]">
+                Topic: <strong className="text-white">{search.trim() || (selectedCategory !== 'All' ? selectedCategory : 'All Career Fields')}</strong>
               </p>
             </div>
             <a
               href={getYoutubeSearchUrl(topRightYoutubeQuery)}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-bold transition-colors shrink-0"
+              className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 text-rose-200 border border-rose-400/35 text-xs font-bold transition-colors shrink-0"
             >
               <Search className="w-3.5 h-3.5" />
               <span>Search on YouTube</span>
@@ -250,10 +247,8 @@ export default function ResourcesPage() {
           </div>
         </div>
 
-        {/* ===================================================================== */}
-        {/* INDUSTRY-WISE CATEGORY CAROUSEL ON TOP WITH CHROMATIC BORDER GLOW     */}
-        {/* ===================================================================== */}
-        <div className="flex overflow-x-auto gap-3 pt-1.5 pb-3.5 mb-7 border-b border-slate-200 no-scrollbar">
+        {/* INDUSTRY-WISE CATEGORY CAROUSEL */}
+        <div className="flex overflow-x-auto gap-3 pt-1.5 pb-3.5 mb-7 border-b border-white/10 no-scrollbar">
           {categories.map((cat) => {
             const meta = CATEGORY_META[cat] || { icon: Sparkles, label: cat };
             const Icon = meta.icon;
@@ -270,15 +265,17 @@ export default function ResourcesPage() {
                 onMouseMove={trackChromaGlow}
                 className={`chroma-tab flex flex-col items-center justify-center gap-1.5 px-4 py-3 rounded-2xl whitespace-nowrap cursor-pointer min-w-[105px] ${
                   isSelected
-                    ? 'chroma-tab-active bg-white border border-transparent text-slate-950 font-bold'
-                    : 'bg-white/80 hover:bg-white border border-slate-200/80 text-slate-600 hover:text-slate-900'
+                    ? 'chroma-tab-active bg-[#171E47] border border-sky-400/50 text-white font-bold'
+                    : 'bg-[#101534]/85 hover:bg-[#151C42] border border-white/10 text-slate-300 hover:text-white'
                 }`}
               >
-                <Icon className={`w-5 h-5 transition-colors duration-150 ${isSelected ? 'text-brand-600' : 'text-slate-400'}`} />
+                <Icon className={`w-5 h-5 transition-colors duration-150 ${isSelected ? 'text-sky-400' : 'text-slate-400'}`} />
                 <span className="text-[11px] leading-tight text-center">{meta.label}</span>
-                <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono transition-colors duration-150 ${
-                  isSelected ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-500'
-                }`}>
+                <span
+                  className={`text-[10px] px-1.5 py-0.5 rounded-full font-mono transition-colors duration-150 ${
+                    isSelected ? 'bg-brand-600 text-white' : 'bg-white/10 text-slate-300'
+                  }`}
+                >
                   {count}
                 </span>
               </button>
@@ -286,10 +283,8 @@ export default function ResourcesPage() {
           })}
         </div>
 
-        {/* ===================================================================== */}
-        {/* FILTER & TYPE CONTROLS                                                */}
-        {/* ===================================================================== */}
-        <div className="bg-white rounded-2xl p-4 border border-slate-200 shadow-card mb-6 flex flex-col lg:flex-row gap-4 items-center justify-between">
+        {/* FILTER & TYPE CONTROLS */}
+        <div className="pro-card rounded-2xl p-4 mb-6 flex flex-col lg:flex-row gap-4 items-center justify-between">
           <div className="relative w-full lg:w-80">
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
@@ -297,7 +292,7 @@ export default function ResourcesPage() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search career, YouTube link, course, guide..."
-              className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-brand-600 focus:bg-white transition-colors duration-150"
+              className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#080B1D] border border-white/15 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 transition-colors duration-150"
             />
           </div>
 
@@ -316,14 +311,16 @@ export default function ResourcesPage() {
                     onMouseMove={trackChromaGlow}
                     className={`chroma-tab px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer flex items-center gap-1.5 border ${
                       selectedType === t.key
-                        ? 'chroma-tab-active bg-slate-900 border-transparent text-white'
-                        : 'bg-slate-100 hover:bg-white text-slate-600 hover:text-slate-900 border-transparent'
+                        ? 'chroma-tab-active bg-brand-600 border-sky-400/40 text-white'
+                        : 'bg-[#0A0E24] hover:bg-[#13183A] text-slate-300 hover:text-white border-white/10'
                     }`}
                   >
                     <span>{t.label}</span>
-                    <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${
-                      selectedType === t.key ? 'bg-white/20 text-white' : 'bg-white text-slate-500'
-                    }`}>
+                    <span
+                      className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono ${
+                        selectedType === t.key ? 'bg-white/25 text-white' : 'bg-white/10 text-slate-300'
+                      }`}
+                    >
                       {countForType}
                     </span>
                   </button>
@@ -332,14 +329,13 @@ export default function ResourcesPage() {
             </div>
 
             {selectedType === 'All' && (
-              <div className="bg-slate-100 p-1 rounded-xl flex items-center ml-auto lg:ml-2">
+              <div className="bg-[#080B1D] border border-white/10 p-1 rounded-xl flex items-center ml-auto lg:ml-2">
                 <button
                   type="button"
                   onClick={() => setViewLayout('byCareer')}
                   className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold flex items-center gap-1 cursor-pointer transition-colors ${
-                    viewLayout === 'byCareer' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-500 hover:text-slate-800'
+                    viewLayout === 'byCareer' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'
                   }`}
-                  title="Show Video, Roadmap, Course & Guide together per career"
                 >
                   <Layers className="w-3.5 h-3.5" />
                   <span>Per Career</span>
@@ -348,9 +344,8 @@ export default function ResourcesPage() {
                   type="button"
                   onClick={() => setViewLayout('cards')}
                   className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold flex items-center gap-1 cursor-pointer transition-colors ${
-                    viewLayout === 'cards' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-500 hover:text-slate-800'
+                    viewLayout === 'cards' ? 'bg-brand-600 text-white' : 'text-slate-300 hover:text-white'
                   }`}
-                  title="Show flat resource cards grid"
                 >
                   <LayoutGrid className="w-3.5 h-3.5" />
                   <span>All Cards</span>
@@ -361,25 +356,23 @@ export default function ResourcesPage() {
         </div>
 
         {/* Status Bar */}
-        <div className="flex items-center justify-between mb-6 text-xs text-slate-600 font-medium">
+        <div className="flex items-center justify-between mb-6 text-xs text-slate-300 font-medium">
           <span>
             {showGroupedMatrix ? (
               <>
-                Showing complete resources (Video, Roadmap, Courses &amp; Guides) for <strong className="text-slate-900">{filteredCareers.length}</strong> careers
-                {selectedCategory !== 'All' && <> in <strong className="text-brand-600">{selectedCategory}</strong></>}
+                Showing complete resources (Video, Roadmap, Courses &amp; Guides) for <strong className="text-white">{filteredCareers.length}</strong> careers
+                {selectedCategory !== 'All' && <> in <strong className="text-sky-400">{selectedCategory}</strong></>}
               </>
             ) : (
               <>
-                Showing <strong className="text-slate-900">{filteredItems.length}</strong> {selectedType === 'All' ? 'resources' : `${selectedType} resources`}
-                {selectedCategory !== 'All' && <> in <strong className="text-brand-600">{selectedCategory}</strong></>}
+                Showing <strong className="text-white">{filteredItems.length}</strong> {selectedType === 'All' ? 'resources' : `${selectedType} resources`}
+                {selectedCategory !== 'All' && <> in <strong className="text-sky-400">{selectedCategory}</strong></>}
               </>
             )}
           </span>
         </div>
 
-        {/* ===================================================================== */}
-        {/* VIEW 1: ALL-CAREER RESOURCE MATRIX (VIDEO + ROADMAP + COURSE + GUIDE) */}
-        {/* ===================================================================== */}
+        {/* VIEW 1: ALL-CAREER RESOURCE MATRIX */}
         {showGroupedMatrix ? (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {filteredCareers.map((career) => {
@@ -392,38 +385,37 @@ export default function ResourcesPage() {
               return (
                 <div
                   key={career.id}
-                  className="bg-white perf-card apple-hover rounded-3xl p-6 border border-slate-200/90 hover:border-brand-300 shadow-xs flex flex-col justify-between gap-5"
+                  className="pro-card perf-card apple-hover rounded-3xl p-6 flex flex-col justify-between gap-5"
                 >
-                  {/* Career Header */}
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-2">
-                      <span className="text-[11px] font-bold text-brand-700 bg-brand-50 border border-brand-100 px-2.5 py-0.5 rounded-md">
+                      <span className="text-[11px] font-bold text-sky-300 bg-sky-500/15 border border-sky-400/25 px-2.5 py-0.5 rounded-md">
                         {career.category}
                       </span>
                       <Link
                         to={`/career/${career.id}`}
-                        className="text-[11px] font-semibold text-slate-500 hover:text-brand-600 flex items-center gap-1"
+                        className="text-[11px] font-semibold text-slate-300 hover:text-sky-300 flex items-center gap-1"
                       >
                         <span>Full Dossier</span>
                         <ArrowRight className="w-3 h-3" />
                       </Link>
                     </div>
-                    <h2 className="text-lg font-extrabold text-slate-900">
-                      <Link to={`/career/${career.id}`} className="hover:text-brand-600 transition-colors">
+                    <h2 className="text-lg font-extrabold text-white">
+                      <Link to={`/career/${career.id}`} className="hover:text-sky-300 transition-colors">
                         {career.name}
                       </Link>
                     </h2>
-                    <p className="text-xs text-slate-500 mt-1 line-clamp-2">{career.tagline}</p>
+                    <p className="text-xs text-slate-300 mt-1 line-clamp-2">{career.tagline}</p>
                   </div>
 
-                  {/* 1. Video Block with Exact Direct YouTube Link Shown on Frontend */}
-                  <div className="rounded-2xl bg-rose-50/60 border border-rose-200/80 p-4 space-y-2.5">
+                  {/* 1. Video Block */}
+                  <div className="rounded-2xl bg-rose-500/10 border border-rose-400/25 p-4 space-y-2.5">
                     <div className="flex items-start justify-between gap-3">
                       <div className="min-w-0">
-                        <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-rose-700">
+                        <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-rose-300">
                           <Youtube className="w-3.5 h-3.5" /> Video Lecture
                         </span>
-                        <h3 className="text-xs sm:text-sm font-bold text-slate-900 mt-0.5 line-clamp-1">
+                        <h3 className="text-xs sm:text-sm font-bold text-white mt-0.5 line-clamp-1">
                           {primaryVid.title}
                         </h3>
                       </div>
@@ -437,13 +429,12 @@ export default function ResourcesPage() {
                       </button>
                     </div>
 
-                    {/* Exact pasted YouTube URL visible right on frontend card */}
-                    <div className="flex items-center justify-between gap-2 bg-white rounded-xl px-3 py-1.5 border border-rose-200/70">
+                    <div className="flex items-center justify-between gap-2 bg-[#080B1D] rounded-xl px-3 py-1.5 border border-white/10">
                       <a
                         href={watchUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-[11px] font-mono text-brand-700 hover:text-brand-800 underline truncate"
+                        className="text-[11px] font-mono text-sky-300 hover:text-sky-200 underline truncate"
                         title={watchUrl}
                       >
                         {watchUrl}
@@ -452,16 +443,16 @@ export default function ResourcesPage() {
                         <button
                           type="button"
                           onClick={() => handleCopyUrl(copyKey, watchUrl)}
-                          className="p-1 rounded-md hover:bg-slate-100 text-slate-500 hover:text-slate-800 cursor-pointer"
+                          className="p-1 rounded-md hover:bg-white/10 text-slate-300 hover:text-white cursor-pointer"
                           title="Copy direct YouTube link"
                         >
-                          {copiedId === copyKey ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
+                          {copiedId === copyKey ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
                         </button>
                         <a
                           href={watchUrl}
                           target="_blank"
                           rel="noreferrer"
-                          className="p-1 rounded-md hover:bg-rose-50 text-rose-600"
+                          className="p-1 rounded-md hover:bg-rose-500/20 text-rose-300"
                           title="Open this video on YouTube"
                         >
                           <ExternalLink className="w-3.5 h-3.5" />
@@ -470,42 +461,40 @@ export default function ResourcesPage() {
                     </div>
                   </div>
 
-                  {/* 2, 3, 4: Roadmap, Course & Guide Quick Links Grid */}
+                  {/* 2, 3, 4: Roadmap, Course & Guide Quick Links */}
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                    {/* Roadmap */}
                     <button
                       type="button"
                       onClick={() => openInAppRoadmap(career)}
-                      className="text-left p-3 rounded-2xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition-colors cursor-pointer flex flex-col justify-between gap-2"
+                      className="text-left p-3 rounded-2xl bg-[#080B1D] hover:bg-[#141A3B] border border-white/10 transition-colors cursor-pointer flex flex-col justify-between gap-2"
                     >
-                      <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-600">
-                        <Layers className="w-3.5 h-3.5 text-brand-600" />
+                      <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-300">
+                        <Layers className="w-3.5 h-3.5 text-sky-400" />
                         <span>Roadmap</span>
                       </div>
-                      <p className="text-xs font-semibold text-slate-800 line-clamp-2">
+                      <p className="text-xs font-semibold text-white line-clamp-2">
                         {career.roadmap?.length || 4}-Phase Syllabus Track
                       </p>
-                      <span className="text-[11px] font-bold text-brand-600 inline-flex items-center gap-1">
+                      <span className="text-[11px] font-bold text-sky-400 inline-flex items-center gap-1">
                         Open Roadmap <ArrowRight className="w-3 h-3" />
                       </span>
                     </button>
 
-                    {/* Course */}
                     {firstCourse ? (
                       <a
                         href={firstCourse.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="p-3 rounded-2xl bg-brand-50/50 hover:bg-brand-50 border border-brand-200/70 transition-colors flex flex-col justify-between gap-2"
+                        className="p-3 rounded-2xl bg-blue-500/10 hover:bg-blue-500/15 border border-blue-400/25 transition-colors flex flex-col justify-between gap-2"
                       >
-                        <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-brand-700">
+                        <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-sky-300">
                           <BookOpen className="w-3.5 h-3.5" />
                           <span>Course ({career.courses?.length || 1})</span>
                         </div>
-                        <p className="text-xs font-semibold text-slate-800 line-clamp-2">
+                        <p className="text-xs font-semibold text-white line-clamp-2">
                           {firstCourse.name}
                         </p>
-                        <span className="text-[11px] font-bold text-brand-700 inline-flex items-center gap-1">
+                        <span className="text-[11px] font-bold text-sky-300 inline-flex items-center gap-1">
                           {firstCourse.platform} <ExternalLink className="w-3 h-3" />
                         </span>
                       </a>
@@ -513,45 +502,43 @@ export default function ResourcesPage() {
                       <button
                         type="button"
                         onClick={() => handleWatchCareerVideo(career)}
-                        className="text-left p-3 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between gap-2 cursor-pointer"
+                        className="text-left p-3 rounded-2xl bg-[#080B1D] border border-white/10 flex flex-col justify-between gap-2 cursor-pointer"
                       >
-                        <span className="text-[10px] font-bold uppercase text-slate-500">Course</span>
-                        <span className="text-xs font-semibold text-slate-800">Open All Courses</span>
+                        <span className="text-[10px] font-bold uppercase text-slate-400">Course</span>
+                        <span className="text-xs font-semibold text-white">Open All Courses</span>
                       </button>
                     )}
 
-                    {/* Official Guide */}
                     {firstGuide ? (
                       <a
                         href={firstGuide.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="p-3 rounded-2xl bg-emerald-50/50 hover:bg-emerald-50 border border-emerald-200/70 transition-colors flex flex-col justify-between gap-2"
+                        className="p-3 rounded-2xl bg-emerald-500/10 hover:bg-emerald-500/15 border border-emerald-400/25 transition-colors flex flex-col justify-between gap-2"
                       >
-                        <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-emerald-700">
+                        <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
                           <Globe className="w-3.5 h-3.5" />
                           <span>Guide ({career.knowledge?.length || 1})</span>
                         </div>
-                        <p className="text-xs font-semibold text-slate-800 line-clamp-2">
+                        <p className="text-xs font-semibold text-white line-clamp-2">
                           {firstGuide.title}
                         </p>
-                        <span className="text-[11px] font-bold text-emerald-700 inline-flex items-center gap-1">
+                        <span className="text-[11px] font-bold text-emerald-300 inline-flex items-center gap-1">
                           Open Guide <ExternalLink className="w-3 h-3" />
                         </span>
                       </a>
                     ) : (
                       <Link
                         to={`/career/${career.id}`}
-                        className="p-3 rounded-2xl bg-emerald-50/50 hover:bg-emerald-50 border border-emerald-200/70 transition-colors flex flex-col justify-between gap-2"
+                        className="p-3 rounded-2xl bg-emerald-500/10 hover:bg-emerald-500/15 border border-emerald-400/25 transition-colors flex flex-col justify-between gap-2"
                       >
-                        <span className="text-[10px] font-bold uppercase text-emerald-700">Guide</span>
-                        <span className="text-xs font-semibold text-slate-800">Read Career Guide</span>
+                        <span className="text-[10px] font-bold uppercase text-emerald-300">Guide</span>
+                        <span className="text-xs font-semibold text-white">Read Career Guide</span>
                       </Link>
                     )}
                   </div>
 
-                  {/* Quick button if career has >1 course or >1 guide */}
-                  <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[11px]">
+                  <div className="pt-3 border-t border-white/10 flex items-center justify-between text-[11px]">
                     <span className="text-slate-400">
                       {career.courses?.length || 0} courses • {career.knowledge?.length || 0} guides • {career.roadmap?.length || 4} phases
                     </span>
@@ -566,7 +553,7 @@ export default function ResourcesPage() {
                         career,
                         'courses'
                       )}
-                      className="text-brand-600 hover:text-brand-700 font-semibold cursor-pointer"
+                      className="text-sky-400 hover:text-sky-300 font-semibold cursor-pointer"
                     >
                       View All Courses &amp; Guides
                     </button>
@@ -576,20 +563,18 @@ export default function ResourcesPage() {
             })}
           </div>
         ) : (
-          /* ===================================================================== */
-          /* VIEW 2: FILTERED RESOURCE CARDS GRID (VIDEO / ROADMAP / COURSE / GUIDE) */
-          /* ===================================================================== */
+          /* VIEW 2: FILTERED RESOURCE CARDS GRID */
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredItems.map((item) => {
               const copyKey = `flat-${item.id}`;
               return (
                 <div
                   key={item.id}
-                  className="bg-white perf-card apple-hover rounded-3xl p-6 border border-slate-200/80 hover:border-brand-300 shadow-xs flex flex-col justify-between group"
+                  className="pro-card perf-card apple-hover rounded-3xl p-6 flex flex-col justify-between group"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-3">
-                      <span className="text-[11px] font-bold text-brand-600 bg-brand-50 px-2.5 py-1 rounded-md truncate">
+                      <span className="text-[11px] font-bold text-sky-300 bg-sky-500/15 border border-sky-400/25 px-2.5 py-1 rounded-md truncate">
                         {item.category}
                       </span>
                       <span className="text-xs font-semibold uppercase text-slate-400 tracking-wider shrink-0">
@@ -598,26 +583,25 @@ export default function ResourcesPage() {
                     </div>
 
                     {item.careerName && (
-                      <span className="text-[11px] font-semibold text-slate-500 block mb-1">
+                      <span className="text-[11px] font-semibold text-slate-300 block mb-1">
                         {item.careerName}
                       </span>
                     )}
 
-                    <h3 className="text-base font-bold text-slate-900 group-hover:text-brand-600 transition-colors">
+                    <h3 className="text-base font-bold text-white group-hover:text-sky-300 transition-colors">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-slate-500 mt-2 line-clamp-3 leading-relaxed">
+                    <p className="text-xs text-slate-300 mt-2 line-clamp-3 leading-relaxed">
                       {item.description}
                     </p>
 
-                    {/* Visible direct YouTube video link on every Video Card */}
                     {item.type === 'video' && item.url && (
-                      <div className="mt-3 p-2.5 rounded-xl bg-rose-50/70 border border-rose-200/80 flex items-center justify-between gap-2">
+                      <div className="mt-3 p-2.5 rounded-xl bg-[#080B1D] border border-rose-400/25 flex items-center justify-between gap-2">
                         <a
                           href={item.url}
                           target="_blank"
                           rel="noreferrer"
-                          className="text-[11px] font-mono text-brand-700 hover:text-brand-800 underline truncate"
+                          className="text-[11px] font-mono text-sky-300 hover:text-sky-200 underline truncate"
                           title={item.url}
                         >
                           {item.url}
@@ -626,16 +610,16 @@ export default function ResourcesPage() {
                           <button
                             type="button"
                             onClick={() => handleCopyUrl(copyKey, item.url)}
-                            className="p-1 rounded hover:bg-white text-slate-500 hover:text-slate-800 cursor-pointer"
+                            className="p-1 rounded hover:bg-white/10 text-slate-300 hover:text-white cursor-pointer"
                             title="Copy direct YouTube URL"
                           >
-                            {copiedId === copyKey ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
+                            {copiedId === copyKey ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
                           </button>
                           <a
                             href={item.url}
                             target="_blank"
                             rel="noreferrer"
-                            className="p-1 rounded hover:bg-white text-rose-600"
+                            className="p-1 rounded hover:bg-white/10 text-rose-300"
                             title="Open video on YouTube"
                           >
                             <ExternalLink className="w-3.5 h-3.5" />
@@ -645,7 +629,7 @@ export default function ResourcesPage() {
                     )}
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+                  <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
                     <span className="text-xs text-slate-400 font-medium flex items-center gap-1 truncate">
                       <Clock className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                       <span className="truncate">{item.duration || 'Self-paced'}</span>
@@ -672,7 +656,7 @@ export default function ResourcesPage() {
                       <button
                         type="button"
                         onClick={() => openInAppRoadmap(item.career)}
-                        className="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
+                        className="px-4 py-2 bg-brand-600 hover:bg-brand-500 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
                       >
                         <Layers className="w-3.5 h-3.5" />
                         <span>Open Roadmap</span>
@@ -682,7 +666,7 @@ export default function ResourcesPage() {
                         href={item.url}
                         target="_blank"
                         rel="noreferrer"
-                        className="px-4 py-2 bg-slate-100 hover:bg-brand-50 text-slate-700 hover:text-brand-600 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
+                        className="px-4 py-2 bg-white/10 hover:bg-brand-600 text-slate-100 hover:text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0 border border-white/10"
                       >
                         <span>{item.type === 'course' ? 'Start Course' : 'Open Guide'}</span>
                         <ExternalLink className="w-3.5 h-3.5" />
@@ -697,10 +681,10 @@ export default function ResourcesPage() {
 
         {/* Empty State */}
         {((showGroupedMatrix && filteredCareers.length === 0) || (!showGroupedMatrix && filteredItems.length === 0)) && (
-          <div className="bg-white rounded-3xl p-12 text-center border border-slate-200 mt-6">
-            <ListFilter className="w-8 h-8 text-slate-300 mx-auto mb-3" />
-            <h3 className="text-base font-bold text-slate-900">No matching resources found</h3>
-            <p className="text-xs text-slate-500 mt-1">Try resetting your search query or switching back to All Industries.</p>
+          <div className="pro-card rounded-3xl p-12 text-center mt-6">
+            <ListFilter className="w-8 h-8 text-slate-400 mx-auto mb-3" />
+            <h3 className="text-base font-bold text-white">No matching resources found</h3>
+            <p className="text-xs text-slate-300 mt-1">Try resetting your search query or switching back to All Industries.</p>
             <button
               type="button"
               onClick={() => {
@@ -708,7 +692,7 @@ export default function ResourcesPage() {
                 setSelectedCategory('All');
                 setSelectedType('All');
               }}
-              className="mt-4 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold cursor-pointer hover:bg-slate-800"
+              className="mt-4 px-4 py-2 rounded-xl bg-brand-600 text-white text-xs font-semibold cursor-pointer hover:bg-brand-500"
             >
               Reset All Filters
             </button>

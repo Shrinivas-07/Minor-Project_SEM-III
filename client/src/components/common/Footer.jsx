@@ -17,7 +17,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-slate-950 text-slate-400 border-t border-slate-800 mt-auto">
+    <footer className="bg-[#050714] text-slate-300 border-t border-white/10 mt-auto pb-16 sm:pb-8">
       {/* Upper Newsletter Bar */}
       <div className="border-b border-slate-800/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-6">
