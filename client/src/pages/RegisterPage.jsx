@@ -86,9 +86,10 @@ export default function RegisterPage() {
     setLoading(true);
 
     try {
-      const res = await sendOtp(email.trim().toLowerCase(), 'registration');
-      if (res?.devOtp) {
-        setDevOtpHint(`Developer preview code: ${res.devOtp}`);
+      const res = await sendOtp(email.trim().toLowerCase(), fullName.trim(), 'registration');
+      const previewCode = res?.data?.previewOtp || res?.previewOtp || res?.devOtp;
+      if (previewCode) {
+        setDevOtpHint(`Developer preview code: ${previewCode}`);
       }
       setStep(2);
       setResendTimer(45);
@@ -104,9 +105,10 @@ export default function RegisterPage() {
     setError('');
     setLoading(true);
     try {
-      const res = await sendOtp(email.trim().toLowerCase(), 'registration');
-      if (res?.devOtp) {
-        setDevOtpHint(`Developer preview code: ${res.devOtp}`);
+      const res = await sendOtp(email.trim().toLowerCase(), fullName.trim(), 'registration');
+      const previewCode = res?.data?.previewOtp || res?.previewOtp || res?.devOtp;
+      if (previewCode) {
+        setDevOtpHint(`Developer preview code: ${previewCode}`);
       }
       setResendTimer(45);
     } catch (err) {

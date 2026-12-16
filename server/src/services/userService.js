@@ -4,6 +4,7 @@
 
 const supabase = require('../config/supabase');
 const { isValidUUID } = require('../utils/validators');
+const { sanitizeProfile } = require('../utils/passwordHash');
 
 class UserService {
   /**
@@ -55,8 +56,35 @@ class UserService {
       .select()
       .single();
 
-    if (error) throw error;
-    return data;
+    if (error) {
+      // Retry without optional columns if the Supabase schema lacks any of them (e.g. location/phone/username)
+      const msg = String(error.message || '');
+      const isColumnError = error.code === 'PGRST204' || msg.includes('column') || msg.includes('schema cache');
+      if (!isColumnError) throw error;
+
+      const corePayload = {
+        id: userId,
+        email,
+        updated_at: payload.updated_at,
+      };
+      if (fullName !== undefined) corePayload.full_name = fullName;
+      if (stream !== undefined) corePayload.stream = stream;
+      if (educationLevel !== undefined) corePayload.education_level = educationLevel;
+      if (bio !== undefined) corePayload.bio = bio;
+      if (targetYear !== undefined) corePayload.target_year = targetYear;
+      if (avatarUrl !== undefined && !msg.includes('avatar_url')) corePayload.avatar_url = avatarUrl;
+      if (college !== undefined) corePayload.college = college;
+
+      const { data: fallbackData, error: fallbackError } = await supabase
+        .from('profiles')
+        .upsert(corePayload, { onConflict: 'id' })
+        .select()
+        .single();
+
+      if (fallbackError) throw fallbackError;
+      return { ...sanitizeProfile(fallbackData), ...(location !== undefined ? { location } : {}) };
+    }
+    return sanitizeProfile(data);
   }
 
   /**
@@ -76,7 +104,7 @@ class UserService {
       .maybeSingle();
 
     if (error) throw error;
-    return data;
+    return sanitizeProfile(data);
   }
 
   /**

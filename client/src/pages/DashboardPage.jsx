@@ -98,6 +98,21 @@ export default function DashboardPage() {
     avatar_url: profile?.avatar_url || AVATAR_PRESETS[0].url,
   });
 
+  // Keep formData synchronized when profile hydrates asynchronously on page refresh
+  useEffect(() => {
+    if (!isEditModalOpen && profile) {
+      setFormData({
+        full_name: profile.full_name || '',
+        bio: profile.bio || '',
+        stream: profile.stream || 'B.Tech / B.E. (Computer Science & AI)',
+        college: profile.college || '',
+        target_year: profile.target_year || '2027',
+        location: profile.location || 'India',
+        avatar_url: profile.avatar_url || AVATAR_PRESETS[0].url,
+      });
+    }
+  }, [profile, isEditModalOpen]);
+
   // Sync stages to storage
   useEffect(() => {
     try {
@@ -876,7 +891,7 @@ export default function DashboardPage() {
                   <span className="text-[11px] font-medium text-slate-400 block">Password &amp; Security</span>
                   <div className="flex items-center gap-2 mt-0.5">
                     <span className="text-sm font-mono tracking-widest text-slate-200">••••••••••••</span>
-                    <span className="text-xs text-slate-400">• Argon2 Encrypted</span>
+                    <span className="text-xs text-slate-400">• Scrypt + Supabase Encrypted</span>
                   </div>
                 </div>
                 <div className="flex items-center gap-2">
@@ -885,7 +900,7 @@ export default function DashboardPage() {
                     <span>Protected</span>
                   </span>
                   <Link
-                    to="/login"
+                    to="/login?mode=forgot"
                     className="px-3 py-1 rounded-lg bg-brand-600 hover:bg-brand-500 text-xs font-medium text-white transition-colors"
                   >
                     Reset Password
