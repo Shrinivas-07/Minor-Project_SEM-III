@@ -13,7 +13,8 @@ export default function LoginPage() {
   const redirectTo = location.state?.from?.pathname || '/';
   const { signIn, sendOtp, resetPassword } = useAuth();
 
-  const [mode, setMode] = useState('login'); // 'login' | 'forgot_email' | 'forgot_otp'
+  const initialMode = new URLSearchParams(location.search).get('mode') === 'forgot' ? 'forgot_email' : 'login';
+  const [mode, setMode] = useState(initialMode); // 'login' | 'forgot_email' | 'forgot_otp'
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [newPassword, setNewPassword] = useState('');
@@ -92,10 +93,12 @@ export default function LoginPage() {
     setLoading(true);
 
     try {
-      const res = await sendOtp(email, 'reset_password');
+      const normalizedEmail = email.trim().toLowerCase();
+      const res = await sendOtp(normalizedEmail, '', 'reset');
       setSuccessMsg('A 6-digit verification code has been sent to your email.');
-      if (res?.devOtp) {
-        setDevOtpHint(`Developer preview code: ${res.devOtp}`);
+      const previewCode = res?.data?.previewOtp || res?.previewOtp || res?.devOtp;
+      if (previewCode) {
+        setDevOtpHint(`Developer preview code: ${previewCode}`);
       }
       setMode('forgot_otp');
       setResendTimer(45);
@@ -126,11 +129,12 @@ export default function LoginPage() {
     setLoading(true);
 
     try {
-      await resetPassword({ email, otp: fullOtp, newPassword });
+      const normalizedEmail = email.trim().toLowerCase();
+      await resetPassword(normalizedEmail, fullOtp, newPassword);
       setSuccessMsg('Password updated successfully. Signing you in...');
       setTimeout(async () => {
         try {
-          await signIn(email, newPassword);
+          await signIn(normalizedEmail, newPassword);
           navigate(redirectTo, { replace: true });
         } catch {
           setMode('login');

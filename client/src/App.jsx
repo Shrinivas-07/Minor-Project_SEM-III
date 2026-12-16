@@ -37,8 +37,9 @@ function ProtectedRoute({ children }) {
 function PublicOnlyRoute({ children }) {
   const { user } = useAuth();
   const location = useLocation();
+  const isForgotMode = location.pathname === '/login' && new URLSearchParams(location.search).get('mode') === 'forgot';
 
-  if (user) {
+  if (user && !isForgotMode) {
     const from = location.state?.from?.pathname || '/';
     return <Navigate to={from} replace />;
   }

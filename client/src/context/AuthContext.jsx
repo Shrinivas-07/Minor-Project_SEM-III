@@ -42,13 +42,14 @@ export function AuthProvider({ children }) {
       return;
     }
 
-    const effectiveProfile = profileData || userData;
+    const rawProfile = profileData || userData;
+    const { password: _omitted, ...safeProfile } = rawProfile || {};
     setUser(userData);
-    setProfile(effectiveProfile);
+    setProfile(safeProfile);
 
     try {
       localStorage.setItem('clearpath_active_user', JSON.stringify(userData));
-      localStorage.setItem('clearpath_active_profile', JSON.stringify(effectiveProfile));
+      localStorage.setItem('clearpath_active_profile', JSON.stringify(safeProfile));
       if (token) {
         localStorage.setItem('clearpath_auth_token', token);
       }
@@ -58,14 +59,16 @@ export function AuthProvider({ children }) {
   };
 
   useEffect(() => {
-    // Check Supabase session if configured
+    // Hydrate profile from Supabase or backend API on mount/refresh without clobbering saved local edits
     if (isSupabaseConfigured && supabase) {
       supabase.auth.getSession().then(({ data: { session } }) => {
         if (session?.user) {
           const u = session.user;
           const token = session.access_token;
           fetchProfile(u.id).then((p) => {
-            persistSession(u, p || u, token);
+            const localExisting = getInitialProfile();
+            const merged = p || (localExisting?.id === u.id ? localExisting : null) || u;
+            persistSession(u, merged, token);
           });
         }
       });
@@ -75,30 +78,60 @@ export function AuthProvider({ children }) {
           persistSession(null);
         } else if (session?.user) {
           fetchProfile(session.user.id).then((p) => {
-            persistSession(session.user, p || session.user, session.access_token);
+            const localExisting = getInitialProfile();
+            const merged = p || (localExisting?.id === session.user.id ? localExisting : null) || session.user;
+            persistSession(session.user, merged, session.access_token);
           });
         }
       });
 
       return () => subscription.unsubscribe();
+    } else if (user?.id) {
+      fetchProfile(user.id);
     }
   }, []);
 
   const fetchProfile = async (userId) => {
     if (!userId) return null;
+    const localExisting = getInitialProfile();
+    const sameUserLocal = localExisting?.id === userId ? localExisting : null;
+    let remoteProfile = null;
+
     try {
       if (supabase) {
         const { data } = await supabase.from('profiles').select('*').eq('id', userId).maybeSingle();
-        if (data) {
-          setProfile(data);
-          localStorage.setItem('clearpath_active_profile', JSON.stringify(data));
-          return data;
-        }
+        if (data) remoteProfile = data;
       }
     } catch (err) {
       console.warn('Profile fetch notice:', err.message);
     }
-    return null;
+
+    if (!remoteProfile) {
+      try {
+        const res = await api.getProfile(userId);
+        if (res?.success && res?.data) {
+          remoteProfile = res.data;
+        }
+      } catch (err) {
+        console.warn('Backend profile fetch notice:', err.message);
+      }
+    }
+
+    if (remoteProfile) {
+      const { password: _omitted, ...safeRemote } = remoteProfile;
+      // Preserve any local fields (e.g. location/avatar_url) if DB schema lacks those columns
+      const merged = {
+        ...(sameUserLocal || {}),
+        ...Object.fromEntries(Object.entries(safeRemote).filter(([, v]) => v !== null && v !== undefined)),
+      };
+      setProfile(merged);
+      try {
+        localStorage.setItem('clearpath_active_profile', JSON.stringify(merged));
+      } catch {}
+      return merged;
+    }
+
+    return sameUserLocal;
   };
 
   // Sign in with email/password
@@ -122,14 +155,6 @@ export function AuthProvider({ children }) {
         const { data, error } = await supabase.auth.signInWithPassword({ email, password });
         if (error) throw error;
         if (data?.user) {
-          try {
-            await supabase.from('profiles').upsert({
-              id: data.user.id,
-              email: data.user.email,
-              password: password,
-            });
-          } catch (e) {}
-
           const p = await fetchProfile(data.user.id);
           persistSession(data.user, p || data.user, data.session?.access_token);
         }
@@ -152,11 +177,10 @@ export function AuthProvider({ children }) {
             });
           } catch (e) {}
         }
-        const newProfile = {
+        const newProfile = result.profile || {
           id: result.user.id,
           email: result.user.email,
           full_name: fullName,
-          password: password,
           stream: extra.stream || 'Computer Science & Technology',
           education_level: extra.educationLevel || 'Undergraduate',
           college: extra.college || '',
@@ -181,7 +205,6 @@ export function AuthProvider({ children }) {
             await supabase.from('profiles').upsert({
               id: data.user.id,
               email: data.user.email,
-              password: password,
               full_name: fullName,
               stream: extra.stream || 'Computer Science & Technology',
               education_level: extra.educationLevel || 'Undergraduate',
@@ -195,7 +218,6 @@ export function AuthProvider({ children }) {
             id: data.user.id,
             email: data.user.email,
             full_name: fullName,
-            password: password,
             stream: extra.stream || 'Computer Science & Technology',
             education_level: extra.educationLevel || 'Undergraduate',
             college: extra.college || '',
@@ -220,9 +242,16 @@ export function AuthProvider({ children }) {
     return await api.verifyOtp(email, otp, purpose);
   };
 
-  // Reset password with verified Brevo OTP
-  const resetPassword = async (email, otp, newPassword) => {
-    return await api.resetPassword(email, otp, newPassword);
+  // Reset password with verified Brevo OTP (supports both positional args and object payload)
+  const resetPassword = async (emailOrPayload, otp, newPassword) => {
+    if (emailOrPayload && typeof emailOrPayload === 'object') {
+      return await api.resetPassword(
+        emailOrPayload.email,
+        emailOrPayload.otp,
+        emailOrPayload.newPassword
+      );
+    }
+    return await api.resetPassword(emailOrPayload, otp, newPassword);
   };
 
   // Update user profile (Bio, Pursuing Degree, College, Target Year, Avatar)
@@ -232,29 +261,56 @@ export function AuthProvider({ children }) {
     const updatedProfile = {
       ...profile,
       ...updates,
+      id: user.id,
       userId: user.id,
       email: user.email,
     };
 
     // Update local state immediately
     setProfile(updatedProfile);
-    localStorage.setItem('clearpath_active_profile', JSON.stringify(updatedProfile));
+    try {
+      localStorage.setItem('clearpath_active_profile', JSON.stringify(updatedProfile));
+    } catch {}
 
     // Sync to backend / Supabase
     try {
-      await api.syncProfile({
+      const syncRes = await api.syncProfile({
         userId: user.id,
         email: user.email,
-        fullName: updates.full_name || profile?.full_name,
-        stream: updates.stream || profile?.stream,
-        educationLevel: updates.education_level || profile?.education_level,
+        fullName: updates.full_name !== undefined ? updates.full_name : profile?.full_name,
+        stream: updates.stream !== undefined ? updates.stream : profile?.stream,
+        educationLevel: updates.education_level !== undefined ? updates.education_level : profile?.education_level,
         bio: updates.bio !== undefined ? updates.bio : profile?.bio,
-        targetYear: updates.target_year || profile?.target_year,
+        targetYear: updates.target_year !== undefined ? updates.target_year : profile?.target_year,
         college: updates.college !== undefined ? updates.college : profile?.college,
         location: updates.location !== undefined ? updates.location : profile?.location,
         phone: updates.phone !== undefined ? updates.phone : profile?.phone,
-        avatarUrl: updates.avatar_url || profile?.avatar_url,
+        avatarUrl: updates.avatar_url !== undefined ? updates.avatar_url : profile?.avatar_url,
       });
+
+      if (syncRes?.success && syncRes?.data) {
+        const merged = { ...updatedProfile, ...syncRes.data };
+        setProfile(merged);
+        try {
+          localStorage.setItem('clearpath_active_profile', JSON.stringify(merged));
+        } catch {}
+        return merged;
+      }
+
+      // Direct Supabase fallback if backend API was unreachable
+      if (isSupabaseConfigured && supabase) {
+        await supabase.from('profiles').upsert({
+          id: user.id,
+          email: user.email,
+          full_name: updatedProfile.full_name,
+          stream: updatedProfile.stream,
+          education_level: updatedProfile.education_level,
+          bio: updatedProfile.bio,
+          target_year: updatedProfile.target_year,
+          college: updatedProfile.college,
+          updated_at: new Date().toISOString(),
+        }, { onConflict: 'id' });
+      }
     } catch (err) {
       console.warn('Profile sync warning:', err.message);
     }

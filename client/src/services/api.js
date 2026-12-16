@@ -237,7 +237,19 @@ export const api = {
     }
   },
 
-  // Profile Sync
+  // Profile Sync & Fetch
+  async getProfile(userId) {
+    if (!userId) return { success: false, data: null };
+    try {
+      const headers = await getHeaders();
+      const res = await fetch(`${API_BASE}/api/users/profile/${userId}`, { headers });
+      if (!res.ok) throw new Error('Failed to fetch profile');
+      return await res.json();
+    } catch (err) {
+      return { success: false, data: null, message: err.message };
+    }
+  },
+
   async syncProfile(payload) {
     try {
       const headers = await getHeaders();

@@ -7,6 +7,7 @@
 const supabase = require('../config/supabase');
 const otpService = require('./otpService');
 const { isValidEmail } = require('../utils/validators');
+const { hashPassword, isHashedPassword, sanitizeProfile } = require('../utils/passwordHash');
 
 class AuthService {
   /**
@@ -80,13 +81,14 @@ class AuthService {
       authSession = data.session;
     }
 
-    // 3. Persist profile with plain text password in public.profiles table
+    // 3. Persist profile with hashed password in public.profiles table
     if (authUser) {
       try {
+        const hashedPassword = hashPassword(password);
         await supabase.from('profiles').upsert({
           id: authUser.id,
           email: authUser.email,
-          password: password, // Plain text for evaluation & viva inspection
+          password: hashedPassword,
           full_name: fullName || email.split('@')[0],
           stream,
           education_level: educationLevel,
@@ -96,13 +98,24 @@ class AuthService {
           updated_at: new Date().toISOString(),
         }, { onConflict: 'id' });
       } catch (profileErr) {
-        console.warn('⚠️ Could not save profile password:', profileErr.message);
+        console.warn('⚠️ Could not save profile:', profileErr.message);
       }
+    }
+
+    let createdProfile = null;
+    if (authUser) {
+      const { data: profileData } = await supabase
+        .from('profiles')
+        .select('*')
+        .eq('id', authUser.id)
+        .maybeSingle();
+      createdProfile = sanitizeProfile(profileData);
     }
 
     return {
       user: authUser,
       session: authSession,
+      profile: createdProfile,
       message: 'Registration successful! Your professional profile has been created.',
     };
   }
@@ -132,30 +145,31 @@ class AuthService {
       throw error;
     }
 
-    // Sync plain password into public.profiles for visibility in Supabase Table Editor
-    if (data.user) {
-      try {
-        await supabase.from('profiles').upsert({
-          id: data.user.id,
-          email: data.user.email,
-          password: password,
-          updated_at: new Date().toISOString(),
-        }, { onConflict: 'id' });
-      } catch (err) {
-        // Silently continue
-      }
-    }
-
-    // Fetch complete user profile
+    // Ensure profile row exists and upgrade any legacy plaintext password to scrypt hash
     let profile = null;
     if (data.user) {
-      const { data: profileData } = await supabase
+      const { data: existingProfile } = await supabase
         .from('profiles')
         .select('*')
         .eq('id', data.user.id)
         .maybeSingle();
 
-      profile = profileData;
+      if (!existingProfile || !isHashedPassword(existingProfile.password)) {
+        try {
+          const hashedPassword = hashPassword(password);
+          const { data: synced } = await supabase.from('profiles').upsert({
+            id: data.user.id,
+            email: data.user.email,
+            password: hashedPassword,
+            updated_at: new Date().toISOString(),
+          }, { onConflict: 'id' }).select('*').maybeSingle();
+          profile = sanitizeProfile(synced || existingProfile);
+        } catch (err) {
+          profile = sanitizeProfile(existingProfile);
+        }
+      } else {
+        profile = sanitizeProfile(existingProfile);
+      }
     }
 
     return {
@@ -226,11 +240,12 @@ class AuthService {
       }
     }
 
-    // 4. Update password in profiles table
+    // 4. Update hashed password in profiles table
+    const hashedPassword = hashPassword(newPassword);
     await supabase.from('profiles').upsert({
       id: userId,
       email: email.toLowerCase(),
-      password: newPassword,
+      password: hashedPassword,
       updated_at: new Date().toISOString(),
     }, { onConflict: 'id' });
 
@@ -254,7 +269,7 @@ class AuthService {
         .eq('id', user.id)
         .maybeSingle();
 
-      profile = data;
+      profile = sanitizeProfile(data);
     }
 
     return {
