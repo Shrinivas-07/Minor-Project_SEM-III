@@ -17,12 +17,15 @@ CREATE TABLE IF NOT EXISTS public.profiles (
   education_level TEXT DEFAULT 'Undergraduate', -- '10th', '12th', 'Undergraduate', 'Postgraduate', 'Working'
   stream TEXT DEFAULT 'Computer Science',       -- 'Science PCM', 'Science PCB', 'Commerce', 'Arts/Humanities'
   bio TEXT,
+  college TEXT,
   target_year TEXT,
   phone TEXT,
   location TEXT,
   created_at TIMESTAMPTZ DEFAULT NOW(),
   updated_at TIMESTAMPTZ DEFAULT NOW()
 );
+
+ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS college TEXT;
 
 -- Trigger to create profile automatically on auth.users sign up
 CREATE OR REPLACE FUNCTION public.handle_new_user()

@@ -50,41 +50,38 @@ class UserService {
     if (phone !== undefined) payload.phone = phone;
     if (username !== undefined) payload.username = username;
 
-    const { data, error } = await supabase
-      .from('profiles')
-      .upsert(payload, { onConflict: 'id' })
-      .select()
-      .single();
-
-    if (error) {
-      // Retry without optional columns if the Supabase schema lacks any of them (e.g. location/phone/username)
-      const msg = String(error.message || '');
-      const isColumnError = error.code === 'PGRST204' || msg.includes('column') || msg.includes('schema cache');
-      if (!isColumnError) throw error;
-
-      const corePayload = {
-        id: userId,
-        email,
-        updated_at: payload.updated_at,
-      };
-      if (fullName !== undefined) corePayload.full_name = fullName;
-      if (stream !== undefined) corePayload.stream = stream;
-      if (educationLevel !== undefined) corePayload.education_level = educationLevel;
-      if (bio !== undefined) corePayload.bio = bio;
-      if (targetYear !== undefined) corePayload.target_year = targetYear;
-      if (avatarUrl !== undefined && !msg.includes('avatar_url')) corePayload.avatar_url = avatarUrl;
-      if (college !== undefined) corePayload.college = college;
-
-      const { data: fallbackData, error: fallbackError } = await supabase
+    // Retry automatically if Supabase schema lacks any optional column (e.g. college, username)
+    let attemptPayload = { ...payload };
+    for (let attempt = 0; attempt < 6; attempt++) {
+      const { data, error } = await supabase
         .from('profiles')
-        .upsert(corePayload, { onConflict: 'id' })
+        .upsert(attemptPayload, { onConflict: 'id' })
         .select()
         .single();
 
-      if (fallbackError) throw fallbackError;
-      return { ...sanitizeProfile(fallbackData), ...(location !== undefined ? { location } : {}) };
+      if (!error) {
+        return {
+          ...sanitizeProfile(data),
+          ...(college !== undefined && data?.college === undefined ? { college } : {}),
+          ...(location !== undefined && data?.location === undefined ? { location } : {}),
+        };
+      }
+
+      const msg = String(error.message || '');
+      const match =
+        msg.match(/Could not find the '([^']+)' column/i) ||
+        msg.match(/column "([^"]+)" of relation "profiles" does not exist/i) ||
+        msg.match(/column '([^']+)'/i);
+
+      if (match && match[1] && Object.prototype.hasOwnProperty.call(attemptPayload, match[1])) {
+        delete attemptPayload[match[1]];
+        continue;
+      }
+
+      throw error;
     }
-    return sanitizeProfile(data);
+
+    throw new Error('Failed to sync profile after schema fallback.');
   }
 
   /**
