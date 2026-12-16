@@ -65,7 +65,7 @@ export function AuthProvider({ children }) {
         if (session?.user) {
           const u = session.user;
           const token = session.access_token;
-          fetchProfile(u.id).then((p) => {
+          fetchProfile(u.id, u).then((p) => {
             const localExisting = getInitialProfile();
             const merged = p || (localExisting?.id === u.id ? localExisting : null) || u;
             persistSession(u, merged, token);
@@ -77,7 +77,7 @@ export function AuthProvider({ children }) {
         if (event === 'SIGNED_OUT') {
           persistSession(null);
         } else if (session?.user) {
-          fetchProfile(session.user.id).then((p) => {
+          fetchProfile(session.user.id, session.user).then((p) => {
             const localExisting = getInitialProfile();
             const merged = p || (localExisting?.id === session.user.id ? localExisting : null) || session.user;
             persistSession(session.user, merged, session.access_token);
@@ -91,10 +91,11 @@ export function AuthProvider({ children }) {
     }
   }, []);
 
-  const fetchProfile = async (userId) => {
+  const fetchProfile = async (userId, authUser = null) => {
     if (!userId) return null;
     const localExisting = getInitialProfile();
     const sameUserLocal = localExisting?.id === userId ? localExisting : null;
+    const meta = authUser?.user_metadata || {};
     let remoteProfile = null;
 
     try {
@@ -117,12 +118,33 @@ export function AuthProvider({ children }) {
       }
     }
 
-    if (remoteProfile) {
-      const { password: _omitted, ...safeRemote } = remoteProfile;
-      // Preserve any local fields (e.g. location/avatar_url) if DB schema lacks those columns
+    if (remoteProfile || Object.keys(meta).length > 0) {
+      const { password: _omitted, ...safeRemote } = remoteProfile || {};
+      const cleanRemote = Object.fromEntries(
+        Object.entries(safeRemote).filter(([, v]) => v !== null && v !== undefined && v !== '')
+      );
+      const cleanMeta = Object.fromEntries(
+        Object.entries({
+          full_name: meta.full_name,
+          stream: meta.stream,
+          education_level: meta.education_level,
+          bio: meta.bio,
+          target_year: meta.target_year,
+          college: meta.college,
+          location: meta.location,
+          avatar_url: meta.avatar_url,
+        }).filter(([, v]) => v !== null && v !== undefined && v !== '')
+      );
       const merged = {
         ...(sameUserLocal || {}),
-        ...Object.fromEntries(Object.entries(safeRemote).filter(([, v]) => v !== null && v !== undefined)),
+        ...cleanMeta,
+        ...cleanRemote,
+        // Prefer user_metadata avatar_url/bio/location/target_year/college when profiles lacks them or holds stale default
+        ...(cleanMeta.college && !cleanRemote.college ? { college: cleanMeta.college } : {}),
+        ...(cleanMeta.location && !cleanRemote.location ? { location: cleanMeta.location } : {}),
+        ...(cleanMeta.avatar_url && (!cleanRemote.avatar_url || String(cleanRemote.avatar_url).includes('api.dicebear.com'))
+          ? { avatar_url: cleanMeta.avatar_url }
+          : {}),
       };
       setProfile(merged);
       try {
@@ -254,7 +276,7 @@ export function AuthProvider({ children }) {
     return await api.resetPassword(emailOrPayload, otp, newPassword);
   };
 
-  // Update user profile (Bio, Pursuing Degree, College, Target Year, Avatar)
+  // Update user profile (Bio, Pursuing Degree, College, Target Year, Location, Avatar)
   const updateProfile = async (updates) => {
     if (!user?.id) throw new Error('You must be logged in to update your profile.');
 
@@ -265,6 +287,7 @@ export function AuthProvider({ children }) {
       userId: user.id,
       email: user.email,
     };
+    delete updatedProfile.password;
 
     // Update local state immediately
     setProfile(updatedProfile);
@@ -272,7 +295,61 @@ export function AuthProvider({ children }) {
       localStorage.setItem('clearpath_active_profile', JSON.stringify(updatedProfile));
     } catch {}
 
-    // Sync to backend / Supabase
+    // 1. Persist directly to Supabase Auth user_metadata & public.profiles (works even if Render backend is stale)
+    if (isSupabaseConfigured && supabase) {
+      try {
+        await supabase.auth.updateUser({
+          data: {
+            full_name: updatedProfile.full_name,
+            stream: updatedProfile.stream,
+            education_level: updatedProfile.education_level,
+            bio: updatedProfile.bio,
+            target_year: updatedProfile.target_year,
+            college: updatedProfile.college,
+            location: updatedProfile.location,
+            avatar_url: updatedProfile.avatar_url,
+          },
+        });
+      } catch (metaErr) {
+        console.warn('Auth metadata update notice:', metaErr.message);
+      }
+
+      try {
+        const directPayload = {
+          id: user.id,
+          email: user.email,
+          full_name: updatedProfile.full_name,
+          stream: updatedProfile.stream,
+          education_level: updatedProfile.education_level,
+          bio: updatedProfile.bio,
+          target_year: updatedProfile.target_year,
+          college: updatedProfile.college,
+          location: updatedProfile.location,
+          avatar_url: updatedProfile.avatar_url,
+          updated_at: new Date().toISOString(),
+        };
+        for (let attempt = 0; attempt < 5; attempt++) {
+          const { error: upsertErr } = await supabase
+            .from('profiles')
+            .upsert(directPayload, { onConflict: 'id' });
+          if (!upsertErr) break;
+          const msg = String(upsertErr.message || '');
+          const match =
+            msg.match(/Could not find the '([^']+)' column/i) ||
+            msg.match(/column "([^"]+)" of relation "profiles" does not exist/i) ||
+            msg.match(/column '([^']+)'/i);
+          if (match && match[1] && Object.prototype.hasOwnProperty.call(directPayload, match[1])) {
+            delete directPayload[match[1]];
+            continue;
+          }
+          break;
+        }
+      } catch (directErr) {
+        console.warn('Direct Supabase profile sync notice:', directErr.message);
+      }
+    }
+
+    // 2. Also sync via backend API
     try {
       const syncRes = await api.syncProfile({
         userId: user.id,
@@ -289,27 +366,15 @@ export function AuthProvider({ children }) {
       });
 
       if (syncRes?.success && syncRes?.data) {
-        const merged = { ...updatedProfile, ...syncRes.data };
+        const cleanServerData = Object.fromEntries(
+          Object.entries(syncRes.data).filter(([k, v]) => k !== 'password' && v !== null && v !== undefined)
+        );
+        const merged = { ...cleanServerData, ...updatedProfile };
         setProfile(merged);
         try {
           localStorage.setItem('clearpath_active_profile', JSON.stringify(merged));
         } catch {}
         return merged;
-      }
-
-      // Direct Supabase fallback if backend API was unreachable
-      if (isSupabaseConfigured && supabase) {
-        await supabase.from('profiles').upsert({
-          id: user.id,
-          email: user.email,
-          full_name: updatedProfile.full_name,
-          stream: updatedProfile.stream,
-          education_level: updatedProfile.education_level,
-          bio: updatedProfile.bio,
-          target_year: updatedProfile.target_year,
-          college: updatedProfile.college,
-          updated_at: new Date().toISOString(),
-        }, { onConflict: 'id' });
       }
     } catch (err) {
       console.warn('Profile sync warning:', err.message);
